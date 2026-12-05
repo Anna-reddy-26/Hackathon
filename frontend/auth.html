@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In / Register — CivicConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo" aria-hidden="true">CC</div>
+        <div>
+          <div class="brand-title">CivicConnect</div>
+          <div class="brand-subtitle" data-i18n="brandSubtitle">Hyper-Local Civic &amp; Welfare Navigator</div>
+        </div>
+      </a>
+      <div class="nav-controls">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a class="nav-link" href="index.html" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="profile.html" data-i18n="navCheck">Check Eligibility</a>
+          <a class="nav-link" href="results.html" data-i18n="navResults">Results</a>
+          <a class="nav-link" href="about.html" data-i18n="navAbout">About</a>
+          <a class="nav-link active" id="nav-auth-link" href="auth.html" data-i18n="navAuth">Sign In / Register</a>
+          <div id="nav-user-menu" class="nav-user-menu" style="display: none;">
+            <span id="nav-user-name" class="nav-user-pill"></span>
+            <button type="button" id="nav-logout-btn" class="nav-link nav-logout-btn" data-i18n="navLogout">Sign Out</button>
+          </div>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container auth-container">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="authHeading">Citizen Account</h2>
+          <p class="section-subtitle" data-i18n="authSubheading">
+            Sign in or register to save your citizen eligibility profile across visits. No Aadhaar or sensitive IDs required.
+          </p>
+        </div>
+      </div>
+
+      <div id="auth-signed-in-card" class="form-card" style="display: none;">
+        <div class="result-meta" style="margin-bottom: 12px;">
+          <span class="badge badge-match" data-i18n="authSignedInBadge">Signed In</span>
+        </div>
+        <h3 id="account-welcome-name" style="color: var(--primary); font-size: 1.35rem; margin-bottom: 6px;"></h3>
+        <p id="account-email-text" style="color: var(--text-muted); margin-bottom: 18px;"></p>
+
+        <div id="account-saved-profile-box" class="manual-note" style="display: none; margin-bottom: 18px;">
+          <strong data-i18n="authSavedProfileTitle">Saved Eligibility Profile:</strong>
+          <div id="account-saved-profile-chips" class="profile-chips" style="margin-top: 8px;"></div>
+        </div>
+
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="profile.html" class="btn btn-primary" data-i18n="navCheck">Check Eligibility</a>
+          <button type="button" id="load-saved-results-btn" class="btn btn-navy" style="display: none;" data-i18n="authViewSavedResults">
+            View My Eligibility Results
+          </button>
+          <button type="button" id="account-logout-btn" class="btn btn-secondary" data-i18n="navLogout">Sign Out</button>
+        </div>
+      </div>
+
+      <div id="auth-forms-card" class="form-card">
+        <div id="auth-return-notice" class="notice-banner" style="display: none; margin-top: 0; margin-bottom: 18px;">
+          Sign in or create an account to continue to the eligibility check. You’ll return to your profile form after authentication.
+        </div>
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" data-auth-tab="login" data-i18n="authTabLogin">Sign In</button>
+          <button type="button" class="auth-tab" data-auth-tab="register" data-i18n="authTabRegister">Create Account</button>
+        </div>
+
+        <div id="auth-feedback" class="notice-banner" style="display: none; margin-top: 0; margin-bottom: 18px;"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label for="login-email" data-i18n="authLabelEmail">Email or Mobile / Username</label>
+            <input type="text" id="login-email" required data-i18n-placeholder="authPlaceholderEmail" placeholder="e.g. citizen@example.com or 9876543210" />
+          </div>
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label for="login-password" data-i18n="authLabelPassword">Password</label>
+            <input type="password" id="login-password" required data-i18n-placeholder="authPlaceholderPassword" placeholder="Enter your password" />
+          </div>
+          <div class="form-actions" style="margin-top: 10px;">
+            <span class="field-hint" data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+            <button type="submit" id="login-submit-btn" class="btn btn-primary" data-i18n="authLoginBtn">Sign In</button>
+          </div>
+        </form>
+
+        <form id="register-form" style="display: none;" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="reg-name" data-i18n="authLabelName">Full Name</label>
+              <input type="text" id="reg-name" required data-i18n-placeholder="authPlaceholderName" placeholder="e.g. Anitha Reddy" />
+            </div>
+            <div class="form-group">
+              <label for="reg-state" data-i18n="labelState">State / UT</label>
+              <select id="reg-state">
+                <option value="" data-i18n="selectPlaceholder">-- Select --</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Other">Other Indian State / UT</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reg-email" data-i18n="authLabelEmail">Email or Mobile / Username</label>
+              <input type="text" id="reg-email" required data-i18n-placeholder="authPlaceholderEmail" placeholder="e.g. citizen@example.com or 9876543210" />
+            </div>
+            <div class="form-group">
+              <label for="reg-phone">Mobile number (for WhatsApp or SMS)</label>
+              <input type="tel" id="reg-phone" autocomplete="tel" placeholder="e.g. 9876543210" />
+            </div>
+            <div class="form-group">
+              <label for="reg-password" data-i18n="authLabelPasswordMin">Password (min 6 characters)</label>
+              <input type="password" id="reg-password" required minlength="6" data-i18n-placeholder="authPlaceholderPasswordMin" placeholder="At least 6 characters" />
+            </div>
+          </div>
+          <div class="form-actions">
+            <span class="field-hint" data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+            <button type="submit" id="register-submit-btn" class="btn btn-primary" data-i18n="authRegisterBtn">Create Account</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">CivicConnect MVP • Transparent Civic &amp; Welfare Navigator</span>
+      <span data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

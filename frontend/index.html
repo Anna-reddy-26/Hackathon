@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicConnect — Hyper-Local Civic & Welfare Navigator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo" aria-hidden="true">CC</div>
+        <div>
+          <div class="brand-title">CivicConnect</div>
+          <div class="brand-subtitle" data-i18n="brandSubtitle">Hyper-Local Civic &amp; Welfare Navigator</div>
+        </div>
+      </a>
+      <div class="nav-controls">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a class="nav-link active" href="index.html" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="profile.html" data-i18n="navCheck">Check Eligibility</a>
+          <a class="nav-link" href="results.html" data-i18n="navResults">Results</a>
+          <a class="nav-link" href="about.html" data-i18n="navAbout">About</a>
+          <a class="nav-link" id="nav-auth-link" href="auth.html" data-i18n="navAuth">Sign In / Register</a>
+          <div id="nav-user-menu" class="nav-user-menu" style="display: none;">
+            <span id="nav-user-name" class="nav-user-pill"></span>
+            <button type="button" id="nav-logout-btn" class="nav-link nav-logout-btn" data-i18n="navLogout">Sign Out</button>
+          </div>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div>
+          <span class="hero-badge" data-i18n="heroBadge">Transparent Rule-Based Welfare Screening</span>
+          <h1 data-i18n="heroTitle">Find government schemes you may qualify for</h1>
+          <p data-i18n="heroDesc">
+            Enter basic citizen details to check potential eligibility across verified central and Telangana welfare schemes, see missing criteria, and view required documents.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="profile.html" data-i18n="heroStartBtn">Start Eligibility Check</a>
+            <a class="btn btn-ghost" href="#schemes-catalogue" data-i18n="heroBrowseBtn">Browse Verified Schemes</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3 data-i18n="heroCardTitle">What CivicConnect Checks</h3>
+          <ul class="hero-list">
+            <li><span>✓</span><span data-i18n="heroPoint1">Age, gender, state &amp; district location</span></li>
+            <li><span>✓</span><span data-i18n="heroPoint2">Annual family income &amp; rural/urban rules</span></li>
+            <li><span>✓</span><span data-i18n="heroPoint3">Occupation, exclusions &amp; missing information</span></li>
+            <li><span>✓</span><span data-i18n="heroPoint4">Official application portals &amp; document checklists</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="how-heading">
+        <div class="section-header">
+          <div>
+            <h2 id="how-heading" data-i18n="howTitle">How It Works</h2>
+            <p class="section-subtitle" data-i18n="howSubtitle">Simple 3-step transparent rule evaluation — no guesswork.</p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-number">1</div>
+            <h3 data-i18n="step1Title">1. Enter Citizen Profile</h3>
+            <p data-i18n="step1Desc">Share basic socio-economic details such as age, state, income, and occupation. No Aadhaar number is collected.</p>
+          </div>
+          <div class="card">
+            <div class="step-number">2</div>
+            <h3 data-i18n="step2Title">2. Rule-Based Checking</h3>
+            <p data-i18n="step2Desc">Our Python engine checks each scheme's official conditions one by one and highlights any missing details.</p>
+          </div>
+          <div class="card">
+            <div class="step-number">3</div>
+            <h3 data-i18n="step3Title">3. Review &amp; Apply Officially</h3>
+            <p data-i18n="step3Desc">Get clear explanations, required documents, and direct links to official government portals.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="schemes-catalogue" aria-labelledby="schemes-heading">
+        <div class="section-header">
+          <div>
+            <h2 id="schemes-heading" data-i18n="schemesTitle">Verified Scheme Catalogue</h2>
+            <p class="section-subtitle" data-i18n="schemesSubtitle">Loaded live from the CivicConnect SQLite database</p>
+          </div>
+          <span id="home-schemes-count" class="scheme-count-pill" style="display: none;"></span>
+        </div>
+        <div class="catalogue-controls">
+          <input type="text" id="home-search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search schemes by name, benefit, or document..." />
+          <select id="home-region-filter" aria-label="Filter by region">
+            <option value="all" data-i18n="allRegionsOption">All Regions</option>
+          </select>
+          <select id="home-category-filter" aria-label="Filter by category">
+            <option value="all" data-i18n="allCategoriesOption">All Categories</option>
+          </select>
+        </div>
+        <div id="home-schemes-list" class="scheme-catalogue-grid">
+          <div class="card"><p>Loading schemes...</p></div>
+        </div>
+      </section>
+
+      <section id="about-overview" class="card about-home-card" aria-labelledby="about-home-heading">
+        <div class="section-header" style="margin-bottom: 12px;">
+          <div>
+            <h2 id="about-home-heading" data-i18n="aboutTitle">About CivicConnect</h2>
+            <p class="section-subtitle" data-i18n="aboutMissionSub">
+              Bridging the awareness gap between citizens and verified government welfare entitlements.
+            </p>
+          </div>
+          <a href="about.html" class="btn btn-secondary btn-sm" data-i18n="aboutLearnMore">Learn More →</a>
+        </div>
+        <p style="color: var(--text-muted);" data-i18n="aboutLead">
+          CivicConnect helps citizens across India discover central and state welfare schemes they may qualify for, understand every eligibility rule in plain language, and prepare required application documents before visiting government portals or service centres.
+        </p>
+      </section>
+
+      <div class="notice-banner notice-warning" data-i18n="disclaimerText">
+        Important: CivicConnect provides indicative screening only and never issues official approval. Always verify final eligibility with the concerned government department.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">CivicConnect MVP • Transparent Civic &amp; Welfare Navigator</span>
+      <span data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

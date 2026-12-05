@@ -1,0 +1,3436 @@
+[
+  {
+    "id": 1,
+    "name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "name_te": "ఇందిరా గాంధీ జాతీయ వృద్ధాప్య పెన్షన్ పథకం (IGNOAPS)",
+    "category_tag": "Senior Citizen Pension",
+    "category_tag_te": "వృద్ధుల పెన్షన్",
+    "region": "All India",
+    "description": "Central government social assistance pension under NSAP providing monthly financial support to senior citizens belonging to Below Poverty Line (BPL) households.",
+    "description_te": "దారిద్య్రరేఖకు దిగువన (BPL) ఉన్న కుటుంబాలలోని వృద్ధులకు నెలవారీ ఆర్థిక సహాయం అందించే కేంద్ర ప్రభుత్వ సామాజిక భద్రతా పెన్షన్ పథకం (NSAP).",
+    "eligibility_rules": {
+      "min_age": 60,
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant household must be listed under Below Poverty Line (BPL) as per State/Central criteria.",
+        "Applicant must not be receiving any other Central Government pension."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు కుటుంబం రాష్ట్ర/కేంద్ర ప్రభుత్వ నిబంధనల ప్రకారం BPL జాబితాలో ఉండాలి.",
+        "దరఖాస్తుదారు మరే ఇతర కేంద్ర ప్రభుత్వ పెన్షన్ పొందుతూ ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक परिवार का नाम राज्य/केंद्र के मानदंडों के अनुसार BPL सूची में होना चाहिए।",
+        "आवेदक को कोई अन्य केंद्र सरकार की पेंशन नहीं मिलनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Central assistance of ₹200/month for beneficiaries aged 60–79 years",
+      "Central assistance of ₹500/month for beneficiaries aged 80 years and above",
+      "Many states provide an additional state top-up amount over the central share"
+    ],
+    "benefits_te": [
+      "60–79 సంవత్సరాల వయసు వారికి కేంద్రం నుండి నెలకు ₹200 ఆర్థిక సహాయం",
+      "80 సంవత్సరాలు మరియు అంతకంటే ఎక్కువ వయసు వారికి నెలకు ₹500 ఆర్థిక సహాయం",
+      "చాలా రాష్ట్రాలు కేంద్ర వాటాకు అదనంగా రాష్ట్ర ప్రభుత్వ టాప్-అప్ మొత్తాన్ని అందిస్తాయి"
+    ],
+    "documents": [
+      "Proof of Age (Voter ID, Birth Certificate, or Aadhaar for verification)",
+      "BPL Card / BPL List Inclusion Certificate",
+      "Address Proof",
+      "Bank or Post Office Passbook (linked for DBT)",
+      "Passport-size photographs"
+    ],
+    "documents_te": [
+      "వయసు ధృవీకరణ పత్రం (ఓటర్ ఐడీ, జనన ధృవీకరణ పత్రం లేదా ఆధార్)",
+      "BPL కార్డు / BPL జాబితా ధృవీకరణ పత్రం",
+      "నివాస చిరునామా రుజువు",
+      "బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ పాస్‌బుక్ (DBT కోసం లింక్ చేయబడినది)",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు"
+    ],
+    "official_url": "https://nsap.dord.gov.in/",
+    "source_url": "https://nsap.dord.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Final eligibility depends on BPL status verification by the local Gram Panchayat / Municipal Office. State pension top-ups may carry separate state rules.",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना (IGNOAPS)",
+    "category_tag_hi": "वरिष्ठ नागरिक पेंशन",
+    "description_hi": "गरीबी रेखा से नीचे (BPL) के परिवारों के वरिष्ठ नागरिकों को मासिक वित्तीय सहायता प्रदान करने वाली केंद्र सरकार की सामाजिक सुरक्षा पेंशन योजना (NSAP)।",
+    "benefits_hi": [
+      "60–79 वर्ष की आयु के लाभार्थियों के लिए ₹200/माह केंद्रीय सहायता",
+      "80 वर्ष और उससे अधिक आयु के लाभार्थियों के लिए ₹500/माह केंद्रीय सहायता",
+      "कई राज्य केंद्रीय हिस्से के अतिरिक्त राज्य टॉप-अप राशि प्रदान करते हैं"
+    ],
+    "documents_hi": [
+      "आयु प्रमाण (मतदाता पहचान पत्र, जन्म प्रमाण पत्र, या सत्यापन के लिए आधार)",
+      "BPL कार्ड / BPL सूची में शामिल होने का प्रमाण पत्र",
+      "पता प्रमाण",
+      "बैंक या डाकघर पासबुक (DBT के लिए लिंक)",
+      "पासपोर्ट आकार के फोटो"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Telangana Aasara / Cheyutha Old Age Pension",
+    "name_te": "తెలంగాణ ఆసరా / చేయూత వృద్ధాప్య పెన్షన్",
+    "category_tag": "Senior Citizen Pension",
+    "category_tag_te": "వృద్ధుల పెన్షన్",
+    "region": "Telangana",
+    "description": "Telangana state social security pension providing regular monthly financial assistance to elderly citizens aged 57 years and above from low-income households.",
+    "description_te": "తెలంగాణ రాష్ట్రంలో తక్కువ ఆదాయ కుటుంబాలకు చెందిన 57 సంవత్సరాలు మరియు అంతకంటే ఎక్కువ వయసు గల వృద్ధులకు నెలవారీ ఆర్థిక సహాయం అందించే రాష్ట్ర ప్రభుత్వ పెన్షన్ పథకం.",
+    "eligibility_rules": {
+      "min_age": 57,
+      "state": "Telangana",
+      "max_income_rural": 150000,
+      "max_income_urban": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a permanent resident of Telangana.",
+        "Family agricultural landholding must not exceed 3 acres of wet land or 7.5 acres of dry land.",
+        "Applicant must not be an income tax payee or recipient of another government pension."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు తెలంగాణ రాష్ట్ర శాశ్వత నివాసి అయి ఉండాలి.",
+        "కుటుంబ వ్యవసాయ భూమి 3 ఎకరాల తరి లేదా 7.5 ఎకరాల ఖుష్కీ భూమికి మించకూడదు.",
+        "ఆదాయపు పన్ను చెల్లింపుదారుగా లేదా ఇతర ప్రభుత్వ పెన్షన్ లబ్ధిదారుగా ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक तेलंगाना का स्थायी निवासी होना चाहिए।",
+        "परिवार की कृषि भूमि 3 एकड़ सिंचित या 7.5 एकड़ असिंचित भूमि से अधिक नहीं होनी चाहिए।",
+        "आवेदक आयकरदाता या किसी अन्य सरकारी पेंशन का प्राप्तकर्ता नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Monthly financial pension credited directly via Direct Benefit Transfer (DBT)",
+      "Supports daily living and healthcare needs for senior citizens aged 57+"
+    ],
+    "benefits_te": [
+      "డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ (DBT) ద్వారా నేరుగా బ్యాంకు ఖాతాలోకి నెలవారీ పెన్షన్",
+      "57 ఏళ్లు పైబడిన వృద్ధుల రోజువారీ అవసరాలు మరియు ఆరోగ్య ఖర్చులకు ఆర్థిక భరోసా"
+    ],
+    "documents": [
+      "Age proof (Voter ID, Birth Certificate, or SSC Memo)",
+      "Telangana Residence Proof / Ration Card",
+      "Income Certificate",
+      "Bank / Post Office Passbook",
+      "Passport-size photograph"
+    ],
+    "documents_te": [
+      "వయసు ధృవీకరణ పత్రం (ఓటర్ ఐడీ, జనన పత్రం లేదా SSC మెమో)",
+      "తెలంగాణ నివాస రుజువు / రేషన్ కార్డు",
+      "ఆదాయ ధృవీకరణ పత్రం",
+      "బ్యాంక్ / పోస్ట్ ఆఫీస్ పాస్‌బుక్",
+      "పాస్‌పోర్ట్ సైజు ఫోటో"
+    ],
+    "official_url": "https://www.aasara.telangana.gov.in/",
+    "source_url": "https://cheyutha.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Rural households have an annual income cap of ₹1,50,000 while urban households have an annual income cap of ₹2,00,000. Landholding limits and non-taxpayer checks apply.",
+    "name_hi": "तेलंगाना आसरा / चेयुता वृद्धावस्था पेंशन",
+    "category_tag_hi": "वरिष्ठ नागरिक पेंशन",
+    "description_hi": "तेलंगाना राज्य में कम आय वाले परिवारों के 57 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों को नियमित मासिक वित्तीय सहायता प्रदान करने वाली राज्य सामाजिक सुरक्षा पेंशन।",
+    "benefits_hi": [
+      "डायरेक्ट बेनिफिट ट्रांसफर (DBT) के माध्यम से सीधे बैंक खाते में मासिक पेंशन",
+      "57+ वर्ष के वरिष्ठ नागरिकों के दैनिक जीवन और स्वास्थ्य देखभाल की जरूरतों में सहायता"
+    ],
+    "documents_hi": [
+      "आयु प्रमाण (मतदाता पहचान पत्र, जन्म प्रमाण पत्र, या SSC मेमो)",
+      "तेलंगाना निवास प्रमाण / राशन कार्ड",
+      "आय प्रमाण पत्र",
+      "बैंक / डाकघर पासबुक",
+      "पासपोर्ट आकार का फोटो"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "name_te": "ప్రధానమంత్రి కిసాన్ సమ్మాన్ నిధి (PM-KISAN)",
+    "category_tag": "Agriculture & Farmers",
+    "category_tag_te": "వ్యవసాయం & రైతులు",
+    "region": "All India",
+    "description": "Central sector income support scheme providing ₹6,000 per year to eligible landholding farmer families across India in three equal installments.",
+    "description_te": "దేశవ్యాప్తంగా అర్హత గల భూమి ఉన్న రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000 చొప్పున మూడు సమాన విడతల్లో ఆర్థిక సహాయం అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "occupation": [
+        "Farmer"
+      ],
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Farmer family must own cultivable land as per State/UT land records.",
+        "Family members must not be income tax payees, institutional landholders, or serving/retired higher-grade government officers or professionals (doctors, engineers, lawyers, CAs)."
+      ],
+      "manual_verification_notes_te": [
+        "రాష్ట్ర భూ రికార్డుల ప్రకారం రైతు కుటుంబానికి సాగు భూమి ఉండాలి.",
+        "కుటుంబ సభ్యులు ఆదాయపు పన్ను చెల్లింపుదారులు, ప్రభుత్వ ఉన్నతాధికారులు లేదా నమోదైన వృత్తి నిపుణులు కాకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "राज्य/केंद्रशासित प्रदेश के भूमि रिकॉर्ड के अनुसार किसान परिवार के पास कृषि योग्य भूमि होनी चाहिए।",
+        "परिवार के सदस्य आयकरदाता, संस्थागत भूमिधारक या उच्च श्रेणी के सरकारी अधिकारी/पेशेवर नहीं होने चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹6,000 annual income support per eligible landholding farmer family",
+      "Disbursed in 3 equal installments of ₹2,000 every 4 months via DBT"
+    ],
+    "benefits_te": [
+      "అర్హత గల ప్రతి రైతు కుటుంబానికి సంవత్సరానికి ₹6,000 ఆర్థిక సహాయం",
+      "ప్రతి 4 నెలలకు ₹2,000 చొప్పున సంవత్సరానికి 3 విడతల్లో DBT ద్వారా జమ"
+    ],
+    "documents": [
+      "Land Ownership Records (Pattadar Passbook / Khasra-Khatauni)",
+      "Bank Passbook (Aadhaar-seeded for DBT)",
+      "Active Mobile Number for mandatory eKYC",
+      "Identity Proof"
+    ],
+    "documents_te": [
+      "భూమి యాజమాన్య పత్రాలు (పట్టాదారు పాస్‌బుక్ / ఖస్రా-ఖతౌనీ)",
+      "బ్యాంక్ పాస్‌బుక్ (DBT కోసం ఆధార్ లింక్ అయినది)",
+      "తప్పనిసరి eKYC కోసం యాక్టివ్ మొబైల్ నంబర్",
+      "గుర్తింపు కార్డు"
+    ],
+    "official_url": "https://pmkisan.gov.in/",
+    "source_url": "https://pmkisan.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Mandatory eKYC on pmkisan.gov.in or CSC is required to receive installments. Tenant farmers without land title in state records are excluded under central PM-KISAN norms.",
+    "name_hi": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN)",
+    "category_tag_hi": "कृषि एवं किसान",
+    "description_hi": "भारत भर के पात्र भूमिधारक किसान परिवारों को तीन समान किस्तों में प्रति वर्ष ₹6,000 की आय सहायता प्रदान करने वाली केंद्रीय योजना।",
+    "benefits_hi": [
+      "प्रत्येक पात्र भूमिधारक किसान परिवार को ₹6,000 वार्षिक आय सहायता",
+      "हर 4 महीने में DBT के माध्यम से ₹2,000 की 3 समान किस्तों में भुगतान"
+    ],
+    "documents_hi": [
+      "भूमि स्वामित्व रिकॉर्ड (पट्टादार पासबुक / खसरा-खतौनी)",
+      "बैंक पासबुक (DBT के लिए आधार-सीडेड)",
+      "अनिवार्य eKYC के लिए सक्रिय मोबाइल नंबर",
+      "पहचान प्रमाण"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "name_te": "ఆయుష్మాన్ భారత్ – ప్రధానమంత్రి జన్ ఆరోగ్య యోజన (PM-JAY)",
+    "category_tag": "Healthcare",
+    "category_tag_te": "ఆరోగ్య సంరక్షణ",
+    "region": "All India",
+    "description": "National public health assurance scheme offering cashless hospitalization coverage up to ₹5 lakh per family per year, plus universal coverage for all citizens aged 70+.",
+    "description_te": "కుటుంబానికి సంవత్సరానికి ₹5 లక్షల వరకు నగదు రహిత ఆసుపత్రి చికిత్స బీమా అందించే జాతీయ ఆరోగ్య పథకం. 70 ఏళ్లు పైబడిన అందరు పౌరులకు ఆదాయ పరిమితి లేకుండా వర్తిస్తుంది.",
+    "eligibility_rules": {
+      "max_income": 250000,
+      "universal_age_override": 70,
+      "manual_verification_notes": [
+        "Citizens aged 70+ are universally eligible regardless of income.",
+        "For citizens under 70, household must qualify under SECC 2011 rural deprivation / urban vulnerable worker categories or state-linked ration card databases (e.g., Aarogyasri convergence in Telangana)."
+      ],
+      "manual_verification_notes_te": [
+        "70 ఏళ్లు మరియు అంతకంటే ఎక్కువ వయసు గల పౌరులు ఆదాయంతో సంబంధం లేకుండా అర్హులు.",
+        "70 ఏళ్లలోపు వారు SECC 2011 గ్రామీణ/పట్టణ అర్హత జాబితా లేదా రాష్ట్ర రేషన్ కార్డు డేటాబేస్‌లో ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "70+ वर्ष के नागरिक आय की परवाह किए बिना सार्वभौमिक रूप से पात्र हैं।",
+        "70 से कम उम्र के नागरिकों के लिए परिवार SECC 2011 या राज्य-लिंक्ड राशन कार्ड डेटाबेस में योग्य होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Health coverage up to ₹5,00,000 per family per year for secondary and tertiary hospitalization",
+      "Cashless and paperless treatment at empanelled public and private hospitals across India",
+      "Dedicated ₹5,00,000 top-up cover for senior citizens aged 70 and above",
+      "Covers pre-existing conditions from day one"
+    ],
+    "benefits_te": [
+      "ద్వితీయ మరియు తృతీయ స్థాయి ఆసుపత్రి చికిత్సకు కుటుంబానికి ఏటా ₹5,00,000 వరకు ఆరోగ్య బీమా",
+      "దేశవ్యాప్తంగా ఎంపానెల్ చేయబడిన ప్రభుత్వ, ప్రైవేట్ ఆసుపత్రుల్లో నగదు రహిత చికిత్స",
+      "70 ఏళ్లు పైబడిన వృద్ధులకు ప్రత్యేకంగా ₹5,00,000 వరకు ఆరోగ్య కవరేజీ",
+      "ముందుగా ఉన్న వ్యాధులకు మొదటి రోజు నుండే కవరేజీ"
+    ],
+    "documents": [
+      "Identity & Age Proof (for 70+ universal senior card)",
+      "Ration Card / Family Identification Document",
+      "Registered Mobile Number for PM-JAY 'Am I Eligible' OTP check"
+    ],
+    "documents_te": [
+      "గుర్తింపు మరియు వయసు ధృవీకరణ పత్రం (70+ సీనియర్ కార్డు కోసం)",
+      "రేషన్ కార్డు / కుటుంబ గుర్తింపు పత్రం",
+      "PM-JAY 'Am I Eligible' పోర్టల్ OTP పరిశీలన కోసం మొబైల్ నంబర్"
+    ],
+    "official_url": "https://pmjay.gov.in/",
+    "source_url": "https://pmjay.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Under-70 eligibility must be verified on the official PM-JAY portal via SECC 2011 or State Food Security / Aarogyasri linkage. All citizens aged 70+ qualify irrespective of income.",
+    "name_hi": "आयुष्मान भारत – प्रधानमंत्री जन आरोग्य योजना (AB PM-JAY)",
+    "category_tag_hi": "स्वास्थ्य सेवा",
+    "description_hi": "प्रति परिवार प्रति वर्ष ₹5 लाख तक का कैशलेस अस्पताल उपचार कवरेज प्रदान करने वाली राष्ट्रीय स्वास्थ्य योजना, साथ ही 70+ वर्ष के सभी नागरिकों के लिए सार्वभौमिक कवरेज।",
+    "benefits_hi": [
+      "द्वितीयक और तृतीयक अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5,00,000 तक स्वास्थ्य कवरेज",
+      "भारत भर के सूचीबद्ध सरकारी और निजी अस्पतालों में कैशलेस और पेपरलेस उपचार",
+      "70 वर्ष और उससे अधिक के वरिष्ठ नागरिकों के लिए ₹5,00,000 का समर्पित टॉप-अप कवर",
+      "पहले दिन से ही पूर्व-मौजूदा बीमारियों को कवर करता है"
+    ],
+    "documents_hi": [
+      "पहचान और आयु प्रमाण (70+ सार्वभौमिक वरिष्ठ कार्ड के लिए)",
+      "राशन कार्ड / परिवार पहचान दस्तावेज",
+      "PM-JAY 'Am I Eligible' OTP जांच के लिए पंजीकृत मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pradhan Mantri Awaas Yojana – Gramin (PMAY-G)",
+    "name_te": "ప్రధానమంత్రి ఆవాస్ యోజన – గ్రామీణ (PMAY-G)",
+    "category_tag": "Rural Housing",
+    "category_tag_te": "గ్రామీణ గృహ నిర్మాణం",
+    "region": "All India",
+    "description": "Ministry of Rural Development housing scheme providing financial assistance to rural houseless families or those living in kutcha/dilapidated houses to construct a pucca house.",
+    "description_te": "గ్రామీణ ప్రాంతాల్లో ఇల్లు లేని లేదా కచ్చా ఇళ్లలో నివసించే కుటుంబాలకు పక్కా ఇల్లు నిర్మించుకోవడానికి ఆర్థిక సహాయం అందించే కేంద్ర గ్రామీణాభివృద్ధి శాఖ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "residence": [
+        "Rural"
+      ],
+      "max_income": 120000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Household must be houseless or living in a 0, 1, or 2 room kutcha house in SECC 2011 / Awaas+ waitlist.",
+        "Households owning motorized vehicles, mechanized farm equipment, refrigerators, or paying income tax are excluded."
+      ],
+      "manual_verification_notes_te": [
+        "కుటుంబం SECC 2011 / Awaas+ జాబితాలో ఇల్లు లేనివారు లేదా 0/1/2 గదుల కచ్చా ఇంట్లో నివసించేవారై ఉండాలి.",
+        "మోటారు వాహనాలు, ట్రాక్టర్, ఫ్రిడ్జ్ ఉన్నవారు లేదా ఆదాయపు పన్ను చెల్లించేవారు అనర్హులు."
+      ],
+      "manual_verification_notes_hi": [
+        "परिवार SECC 2011 / Awaas+ प्रतीक्षा सूची में बेघर या 0/1/2 कमरे के कच्चे घर में रहने वाला होना चाहिए।",
+        "मोटर वाहन, मशीनीकृत कृषि उपकरण, फ्रिज रखने वाले या आयकर देने वाले परिवार अपात्र हैं।"
+      ]
+    },
+    "benefits": [
+      "Financial assistance for constructing a pucca house with basic amenities (₹1.20 lakh in plains; ₹1.30 lakh in hilly/difficult areas)",
+      "Convergence with MGNREGS for up to 90–95 person-days of unskilled labor wages",
+      "Assistance for household toilet construction via Swachh Bharat Mission convergence"
+    ],
+    "benefits_te": [
+      "ప్రాథమిక సౌకర్యాలతో పక్కా ఇల్లు నిర్మించుకోవడానికి ఆర్థిక సహాయం (సాధారణ ప్రాంతాల్లో ₹1.20 లక్షలు)",
+      "MGNREGS కింద 90–95 రోజుల కూలీ పని దినాల అనుసంధానం",
+      "స్వచ్ఛ భారత్ మిషన్ ద్వారా మరుగుదొడ్డి నిర్మాణానికి సహాయం"
+    ],
+    "documents": [
+      "SECC / Awaas+ Beneficiary Listing Verification",
+      "Bank Passbook linked for DBT installments",
+      "Job Card (MGNREGS) if available",
+      "Land/House Site Document or Affidavit",
+      "Identity & Rural Residence Proof"
+    ],
+    "documents_te": [
+      "SECC / Awaas+ లబ్ధిదారు జాబితా ధృవీకరణ",
+      "DBT విడతల కోసం బ్యాంక్ పాస్‌బుక్",
+      "ఉపాధి హామీ జాబ్ కార్డు (అందుబాటులో ఉంటే)",
+      "ఇంటి స్థలం పత్రం లేదా అఫిడవిట్",
+      "గుర్తింపు మరియు గ్రామీణ నివాస రుజువు"
+    ],
+    "official_url": "https://pmayg.dord.gov.in/",
+    "source_url": "https://pmayg.dord.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Priority is given to SC, ST, minorities, and vulnerable households. Actual allotment depends on inclusion in the Gram Sabha-verified SECC/Awaas+ permanent waitlist.",
+    "name_hi": "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G)",
+    "category_tag_hi": "ग्रामीण आवास",
+    "description_hi": "ग्रामीण क्षेत्रों में बेघर परिवारों या कच्चे/जर्जर घरों में रहने वाले परिवारों को पक्का घर बनाने के लिए वित्तीय सहायता प्रदान करने वाली ग्रामीण विकास मंत्रालय की आवास योजना।",
+    "benefits_hi": [
+      "बुनियादी सुविधाओं के साथ पक्का घर बनाने के लिए वित्तीय सहायता (मैदानी इलाकों में ₹1.20 लाख; पहाड़ी क्षेत्रों में ₹1.30 लाख)",
+      "MGNREGS के साथ 90–95 मानव-दिवस की अकुशल मजदूरी का अभिसरण",
+      "स्वच्छ भारत मिशन के माध्यम से शौचालय निर्माण के लिए सहायता"
+    ],
+    "documents_hi": [
+      "SECC / Awaas+ लाभार्थी सूची सत्यापन",
+      "DBT किस्तों के लिए लिंक बैंक पासबुक",
+      "जॉब कार्ड (MGNREGS) यदि उपलब्ध हो",
+      "भूमि/मकान साइट दस्तावेज या शपथ पत्र",
+      "पहचान एवं ग्रामीण निवास प्रमाण"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS)",
+    "name_te": "మహాత్మా గాంధీ జాతీయ గ్రామీణ ఉపాధి హామీ పథకం (MGNREGS)",
+    "category_tag": "Employment & Livelihood",
+    "category_tag_te": "ఉపాధి & జీవనోపాధి",
+    "region": "All India",
+    "description": "Rights-based rural employment guarantee ensuring at least 100 days of wage employment per financial year to rural households whose adult members volunteer for unskilled manual work.",
+    "description_te": "గ్రామీణ ప్రాంతాల్లో శారీరక శ్రమ చేయడానికి సిద్ధంగా ఉన్న వయోజన సభ్యులు గల ప్రతి కుటుంబానికి ఆర్థిక సంవత్సరంలో కనీసం 100 రోజుల వేతన ఉపాధిని హామీ ఇచ్చే చట్టబద్ధమైన పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "residence": [
+        "Rural"
+      ],
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Adult household members must be willing to perform unskilled manual labor.",
+        "Must register with the local Gram Panchayat to obtain an MGNREGA Job Card."
+      ],
+      "manual_verification_notes_te": [
+        "కుటుంబంలోని వయోజన సభ్యులు నైపుణ్యం అవసరం లేని శారీరక శ్రమ చేయడానికి సిద్ధంగా ఉండాలి.",
+        "MGNREGA జాబ్ కార్డు పొందడానికి స్థానిక గ్రామ పంచాయతీలో నమోదు చేసుకోవాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "परिवार के वयस्क सदस्य अकुशल शारीरिक श्रम करने के लिए इच्छुक होने चाहिए।",
+        "MGNREGA जॉब कार्ड प्राप्त करने के लिए स्थानीय ग्राम पंचायत में पंजीकरण कराना होगा।"
+      ]
+    },
+    "benefits": [
+      "At least 100 days of guaranteed wage employment per rural household per financial year",
+      "Work allocated within 15 days of demand, else entitlement to unemployment allowance",
+      "Equal statutory minimum wages for men and women credited via DBT",
+      "Work provided ideally within 5 km of the village (10% extra travel allowance if farther)"
+    ],
+    "benefits_te": [
+      "ప్రతి గ్రామీణ కుటుంబానికి ఆర్థిక సంవత్సరంలో కనీసం 100 రోజుల హామీ వేతన ఉపాధి",
+      "దరఖాస్తు చేసిన 15 రోజుల్లో పని కల్పన, లేని పక్షంలో నిరుద్యోగ భృతి హక్కు",
+      "స్త్రీ, పురుషులకు సమాన కనీస వేతనం నేరుగా బ్యాంక్ ఖాతాలోకి DBT ద్వారా జమ",
+      "గ్రామానికి 5 కి.మీ లోపు పని (దూరమైతే 10% అదనపు ప్రయాణ భత్యం)"
+    ],
+    "documents": [
+      "Proof of Age and Rural Residence (Voter ID, Ration Card, etc.)",
+      "Passport-size photographs of adult household members",
+      "Bank or Post Office Passbook for wage DBT",
+      "Gram Panchayat Registration Application for Job Card"
+    ],
+    "documents_te": [
+      "వయసు మరియు గ్రామీణ నివాస రుజువు (ఓటర్ ఐడీ, రేషన్ కార్డు మొదలైనవి)",
+      "కుటుంబ వయోజన సభ్యుల పాస్‌పోర్ట్ సైజు ఫోటోలు",
+      "వేతన DBT కోసం బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ పాస్‌బుక్",
+      "జాబ్ కార్డు కోసం గ్రామ పంచాయతీలో దరఖాస్తు"
+    ],
+    "official_url": "https://nrega.nic.in/",
+    "source_url": "https://nrega.nic.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Open to all rural households regardless of income or caste category, provided adult members volunteer for unskilled manual labor.",
+    "name_hi": "महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी योजना (MGNREGS)",
+    "category_tag_hi": "रोजगार एवं आजीविका",
+    "description_hi": "ग्रामीण परिवारों को एक वित्तीय वर्ष में कम से कम 100 दिनों के मजदूरी रोजगार की गारंटी देने वाला अधिकार-आधारित कानून, जिनके वयस्क सदस्य अकुशल शारीरिक श्रम करने को तैयार हैं।",
+    "benefits_hi": [
+      "प्रति ग्रामीण परिवार प्रति वित्तीय वर्ष कम से कम 100 दिनों का गारंटीकृत मजदूरी रोजगार",
+      "मांग के 15 दिनों के भीतर कार्य आवंटन, अन्यथा बेरोजगारी भत्ते का अधिकार",
+      "DBT के माध्यम से पुरुषों और महिलाओं को समान न्यूनतम मजदूरी",
+      "आदर्श रूप से गांव के 5 किमी के भीतर काम (अधिक दूरी पर 10% अतिरिक्त यात्रा भत्ता)"
+    ],
+    "documents_hi": [
+      "आयु और ग्रामीण निवास का प्रमाण (मतदाता पहचान पत्र, राशन कार्ड आदि)",
+      "परिवार के वयस्क सदस्यों के पासपोर्ट आकार के फोटो",
+      "मजदूरी DBT के लिए बैंक या डाकघर पासबुक",
+      "जॉब कार्ड के लिए ग्राम पंचायत पंजीकरण आवेदन"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Telangana Mahalakshmi Scheme (Six Guarantees)",
+    "name_te": "తెలంగాణ మహాలక్ష్మి పథకం (ఆరు గ్యారంటీలు)",
+    "category_tag": "Women Empowerment",
+    "category_tag_te": "మహిళా సాధికారత",
+    "region": "Telangana",
+    "description": "Telangana flagship women welfare programme offering free zero-ticket travel on TGSRTC buses across the state and ₹500 subsidized LPG cylinders (plus ₹2,500 monthly assistance rollout) for eligible White Ration Card households.",
+    "description_te": "తెలంగాణలో మహిళలకు TGSRTC బస్సుల్లో ఉచిత ప్రయాణం మరియు అర్హత గల తెల్ల రేషన్ కార్డు కుటుంబాలకు ₹500కే వంట గ్యాస్ సిలిండర్ (మరియు ₹2,500 ఆర్థిక సహాయం) అందించే ప్రధాన మహిళా సంక్షేమ పథకం.",
+    "eligibility_rules": {
+      "state": "Telangana",
+      "gender": [
+        "Female",
+        "Other"
+      ],
+      "max_income": 200000,
+      "manual_verification_notes": [
+        "Free TGSRTC bus travel applies to all female and transgender residents of Telangana with valid ID (no income cap for bus travel).",
+        "₹500 LPG cylinder subsidy and ₹2,500 monthly assistance require a valid Telangana White Ration Card (BPL/Food Security Card) and Praja Palana verification."
+      ],
+      "manual_verification_notes_te": [
+        "ఉచిత TGSRTC బస్సు ప్రయాణం తెలంగాణలోని మహిళలు మరియు ట్రాన్స్‌జెండర్ వ్యక్తులందరికీ ఆదాయ పరిమితి లేకుండా వర్తిస్తుంది.",
+        "₹500 గ్యాస్ సిలిండర్ మరియు ₹2,500 సహాయానికి తెలంగాణ తెల్ల రేషన్ కార్డు మరియు ప్రజా పాలన ధృవీకరణ అవసరం."
+      ],
+      "manual_verification_notes_hi": [
+        "मुफ्त TGSRTC बस यात्रा वैध आईडी वाले तेलंगाना के सभी महिला और ट्रांसजेंडर निवासियों के लिए लागू है (कोई आय सीमा नहीं)।",
+        "₹500 एलपीजी सब्सिडी और ₹2,500 मासिक सहायता के लिए वैध तेलंगाना सफेद राशन कार्ड और प्रजा पालन सत्यापन आवश्यक है।"
+      ]
+    },
+    "benefits": [
+      "Free zero-fare bus travel on TGSRTC Palle Velugu, Express, and City Ordinary/Metro Express buses within Telangana",
+      "Domestic LPG cylinders at ₹500 (subsidy credited via DBT) for eligible White Ration Card holders",
+      "Proposed ₹2,500 monthly financial assistance for eligible women heads of BPL households"
+    ],
+    "benefits_te": [
+      "తెలంగాణ వ్యాప్తంగా TGSRTC పల్లె వెలుగు, ఎక్స్‌ప్రెస్ మరియు సిటీ బస్సుల్లో ఉచిత జీరో-టికెట్ ప్రయాణం",
+      "తెల్ల రేషన్ కార్డు గల అర్హులైన కుటుంబాలకు ₹500కే వంట గ్యాస్ సిలిండర్ (DBT ద్వారా రాయితీ)",
+      "అర్హులైన BPL కుటుంబ మహిళా పెద్దలకు నెలకు ₹2,500 ఆర్థిక సహాయం"
+    ],
+    "documents": [
+      "Telangana Residence Identity Proof (for free TGSRTC bus travel)",
+      "White Ration Card / Food Security Card (for LPG subsidy & cash support)",
+      "Domestic LPG Consumer Number & Aadhaar-linked Bank Account",
+      "Praja Palana Application Acknowledgement"
+    ],
+    "documents_te": [
+      "తెలంగాణ నివాస గుర్తింపు కార్డు (ఉచిత బస్సు ప్రయాణం కోసం)",
+      "తెల్ల రేషన్ కార్డు / ఆహార భద్రతా కార్డు (గ్యాస్ రాయితీ & ఆర్థిక సహాయం కోసం)",
+      "గృహ LPG కన్స్యూమర్ నంబర్ & ఆధార్ లింక్ బ్యాంక్ ఖాతా",
+      "ప్రజా పాలన దరఖాస్తు రసీదు"
+    ],
+    "official_url": "https://prajapalana.telangana.gov.in/",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Free TGSRTC bus travel has no income barrier for Telangana women/transgender residents; however, ₹500 LPG subsidy requires a White Ration Card and Praja Palana verification.",
+    "name_hi": "तेलंगाना महालक्ष्मी योजना (छह गारंटी)",
+    "category_tag_hi": "महिला सशक्तिकरण",
+    "description_hi": "तेलंगाना की प्रमुख महिला कल्याण योजना, जो राज्य भर में TGSRTC बसों में मुफ्त शून्य-टिकट यात्रा और पात्र सफेद राशन कार्ड परिवारों को ₹500 में एलपीजी सिलेंडर (तथा ₹2,500 मासिक सहायता) प्रदान करती है।",
+    "benefits_hi": [
+      "तेलंगाना में TGSRTC पल्ले वेलुगु, एक्सप्रेस और सिटी बसों में मुफ्त शून्य-किराया बस यात्रा",
+      "पात्र सफेद राशन कार्ड धारकों के लिए ₹500 में घरेलू एलपीजी सिलेंडर (DBT सब्सिडी)",
+      "पात्र BPL परिवारों की महिला मुखियाओं के लिए ₹2,500 मासिक वित्तीय सहायता"
+    ],
+    "documents_hi": [
+      "तेलंगाना निवास पहचान प्रमाण (मुफ्त TGSRTC बस यात्रा के लिए)",
+      "सफेद राशन कार्ड / खाद्य सुरक्षा कार्ड (LPG सब्सिडी और नकद सहायता के लिए)",
+      "घरेलू LPG उपभोक्ता संख्या और आधार-लिंक्ड बैंक खाता",
+      "प्रजा पालन आवेदन पावती"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "name_te": "ఇందిరా గాంధీ జాతీయ వితంతు పెన్షన్ పథకం (IGNWPS)",
+    "category_tag": "Women & Social Security",
+    "category_tag_te": "మహిళలు & సామాజిక భద్రత",
+    "region": "All India",
+    "description": "Central assistance pension scheme under NSAP providing monthly financial support to widows aged 40–79 years belonging to Below Poverty Line (BPL) households.",
+    "description_te": "దారిద్య్రరేఖకు దిగువన (BPL) ఉన్న 40–79 సంవత్సరాల వయసు గల వితంతువులకు నెలవారీ ఆర్థిక సహాయం అందించే కేంద్ర ప్రభుత్వ సామాజిక భద్రతా పథకం.",
+    "eligibility_rules": {
+      "min_age": 40,
+      "max_age": 79,
+      "gender": [
+        "Female"
+      ],
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a widow belonging to a BPL household.",
+        "Upon reaching age 80, beneficiary transitions to the higher ₹500/month IGNOAPS slab."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు BPL కుటుంబానికి చెందిన వితంతువై ఉండాలి.",
+        "80 ఏళ్లు నిండిన తర్వాత IGNOAPS కింద నెలకు ₹500 పెన్షన్ శ్లాబ్‌కు మారుతారు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक BPL परिवार से संबंधित विधवा होनी चाहिए।",
+        "80 वर्ष की आयु पूरी करने पर लाभार्थी उच्च ₹500/माह IGNOAPS स्लैब में स्थानांतरित हो जाती हैं।"
+      ]
+    },
+    "benefits": [
+      "Central assistance of ₹300 per month via Direct Benefit Transfer",
+      "Additional state top-up provided by several state governments"
+    ],
+    "benefits_te": [
+      "డైరెక్ట్ బెనిఫిట్ ట్రాన్స్‌ఫర్ ద్వారా కేంద్రం నుండి నెలకు ₹300 ఆర్థిక సహాయం",
+      "పలు రాష్ట్ర ప్రభుత్వాలు దీనికి అదనపు రాష్ట్ర టాప్-అప్ మొత్తాన్ని అందిస్తాయి"
+    ],
+    "documents": [
+      "Death Certificate of Spouse",
+      "BPL Card / BPL List Verification Certificate",
+      "Age Proof (Voter ID, Birth Certificate, or Aadhaar)",
+      "Bank or Post Office Passbook (DBT linked)",
+      "Passport-size photographs"
+    ],
+    "documents_te": [
+      "భర్త మరణ ధృవీకరణ పత్రం",
+      "BPL కార్డు / BPL జాబితా ధృవీకరణ పత్రం",
+      "వయసు ధృవీకరణ పత్రం (ఓటర్ ఐడీ, జనన పత్రం లేదా ఆధార్)",
+      "బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ పాస్‌బుక్ (DBT లింక్ అయినది)",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు"
+    ],
+    "official_url": "https://nsap.dord.gov.in/",
+    "source_url": "https://nsap.dord.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Beneficiary must not have remarried and must belong to the verified BPL list of the local body.",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय विधवा पेंशन योजना (IGNWPS)",
+    "category_tag_hi": "महिला एवं सामाजिक सुरक्षा",
+    "description_hi": "गरीबी रेखा से नीचे (BPL) के परिवारों से संबंधित 40–79 वर्ष आयु की विधवाओं को मासिक वित्तीय सहायता प्रदान करने वाली NSAP केंद्रीय सहायता पेंशन योजना।",
+    "benefits_hi": [
+      "डायरेक्ट बेनिफिट ट्रांसफर के माध्यम से ₹300 प्रति माह केंद्रीय सहायता",
+      "कई राज्य सरकारों द्वारा अतिरिक्त राज्य टॉप-अप प्रदान किया जाता है"
+    ],
+    "documents_hi": [
+      "पति का मृत्यु प्रमाण पत्र",
+      "BPL कार्ड / BPL सूची सत्यापन प्रमाण पत्र",
+      "आयु प्रमाण (मतदाता पहचान पत्र, जन्म प्रमाण पत्र, या आधार)",
+      "बैंक या डाकघर पासबुक (DBT लिंक्ड)",
+      "पासपोर्ट आकार के फोटो"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "name_te": "ఇందిరా గాంధీ జాతీయ వికలాంగుల పెన్షన్ పథకం (IGNDPS)",
+    "category_tag": "Disability & Social Security",
+    "category_tag_te": "దివ్యాంగుల సామాజిక భద్రత",
+    "region": "All India",
+    "description": "NSAP central assistance scheme providing monthly pension support to persons with severe or multiple disabilities belonging to Below Poverty Line (BPL) families.",
+    "description_te": "BPL కుటుంబాలకు చెందిన తీవ్రమైన లేదా బహుళ వైకల్యం ఉన్న వ్యక్తులకు నెలవారీ పెన్షన్ అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 79,
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must have 80% or more certified disability (or multiple disabilities) as per Government Medical Board.",
+        "Household must be in the BPL category."
+      ],
+      "manual_verification_notes_te": [
+        "ప్రభుత్వ మెడికల్ బోర్డు ద్వారా 80% లేదా అంతకంటే ఎక్కువ వైకల్యం ధృవీకరించబడి ఉండాలి.",
+        "కుటుంబం BPL వర్గానికి చెందినదై ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास सरकारी मेडिकल बोर्ड द्वारा प्रमाणित 80% या उससे अधिक विकलांगता (या बहु-विकलांगता) होनी चाहिए।",
+        "परिवार BPL श्रेणी में होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Central assistance of ₹300/month (aged 18–79) and ₹500/month (aged 80+)",
+      "State governments often supplement with higher state disability pensions"
+    ],
+    "benefits_te": [
+      "కేంద్రం నుండి నెలకు ₹300 (18–79 ఏళ్లు) మరియు ₹500 (80+ ఏళ్లు) పెన్షన్",
+      "రాష్ట్ర ప్రభుత్వాలు దీనికి అదనంగా రాష్ట్ర దివ్యాంగుల పెన్షన్‌ను అందిస్తాయి"
+    ],
+    "documents": [
+      "UDID Card / Government Medical Board Disability Certificate (≥80%)",
+      "BPL Card / Income Verification Proof",
+      "Age and Residence Proof",
+      "Bank / Post Office Passbook",
+      "Passport-size photographs"
+    ],
+    "documents_te": [
+      "UDID కార్డు / ప్రభుత్వ మెడికల్ బోర్డు వైకల్య ధృవీకరణ పత్రం (≥80%)",
+      "BPL కార్డు / ఆదాయ ధృవీకరణ పత్రం",
+      "వయసు మరియు నివాస రుజువు",
+      "బ్యాంక్ / పోస్ట్ ఆఫీస్ పాస్‌బుక్",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు"
+    ],
+    "official_url": "https://nsap.dord.gov.in/",
+    "source_url": "https://nsap.dord.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Requires valid UDID or Medical Board certificate showing at least 80% disability or multiple disabilities.",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय विकलांगता पेंशन योजना (IGNDPS)",
+    "category_tag_hi": "दिव्यांगजन सामाजिक सुरक्षा",
+    "description_hi": "गरीबी रेखा से नीचे (BPL) के परिवारों के गंभीर या बहु-विकलांगता वाले व्यक्तियों को मासिक पेंशन सहायता प्रदान करने वाली NSAP केंद्रीय सहायता योजना।",
+    "benefits_hi": [
+      "₹300/माह (18–79 वर्ष) और ₹500/माह (80+ वर्ष) केंद्रीय सहायता",
+      "राज्य सरकारें अक्सर उच्च राज्य विकलांगता पेंशन के साथ पूरक सहायता देती हैं"
+    ],
+    "documents_hi": [
+      "UDID कार्ड / सरकारी मेडिकल बोर्ड विकलांगता प्रमाण पत्र (≥80%)",
+      "BPL कार्ड / आय सत्यापन प्रमाण",
+      "आयु और निवास प्रमाण",
+      "बैंक / डाकघर पासबुक",
+      "पासपोर्ट आकार के फोटो"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Atal Pension Yojana (APY)",
+    "name_te": "అటల్ పెన్షన్ యోజన (APY)",
+    "category_tag": "Pension & Retirement",
+    "category_tag_te": "పెన్షన్ & పదవీ విరమణ",
+    "region": "All India",
+    "description": "Government-backed contributory pension scheme guaranteeing a fixed monthly pension of ₹1,000 to ₹5,000 after age 60 for citizens in the unorganised and private sectors.",
+    "description_te": "అసంఘటిత మరియు ప్రైవేట్ రంగంలోని పౌరులకు 60 ఏళ్ల తర్వాత నెలకు ₹1,000 నుండి ₹5,000 వరకు హామీ పెన్షన్ అందించే కేంద్ర ప్రభుత్వ పెన్షన్ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must hold a savings bank or post office account.",
+        "From 1 October 2022 onwards, income tax payers are not eligible to join APY."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ సేవింగ్స్ ఖాతా ఉండాలి.",
+        "అక్టోబర్ 1, 2022 నుండి ఆదాయపు పన్ను చెల్లింపుదారులు APYలో చేరడానికి అనర్హులు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास बचत बैंक या डाकघर खाता होना चाहिए।",
+        "1 अक्टूबर 2022 से आयकरदाता APY में शामिल होने के पात्र नहीं हैं।"
+      ]
+    },
+    "benefits": [
+      "Guaranteed minimum pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000, or ₹5,000 per month from age 60",
+      "Same pension continues to spouse after subscriber's demise, and corpus returned to nominee after both pass away"
+    ],
+    "benefits_te": [
+      "60 ఏళ్ల వయసు నుండి నెలకు ₹1,000 నుండి ₹5,000 వరకు హామీ పెన్షన్",
+      "లబ్ధిదారు మరణానంతరం జీవిత భాగస్వామికి అదే పెన్షన్, ఆ తర్వాత నామినీకి కార్పస్ మొత్తం చెల్లింపు"
+    ],
+    "documents": [
+      "Savings Bank or Post Office Account Details (for auto-debit)",
+      "Identity & Age Proof (Aadhaar / PAN / Voter ID)",
+      "Active Mobile Number",
+      "Nominee Details & Completed APY Subscriber Registration Form"
+    ],
+    "documents_te": [
+      "సేవింగ్స్ బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ ఖాతా వివరాలు (ఆటో-డెబిట్ కోసం)",
+      "గుర్తింపు మరియు వయసు రుజువు (ఆధార్ / పాన్ / ఓటర్ ఐడీ)",
+      "యాక్టివ్ మొబైల్ నంబర్",
+      "నామినీ వివరాలు & APY నమోదు దరఖాస్తు ఫారం"
+    ],
+    "official_url": "https://www.pfrda.org.in/",
+    "source_url": "https://www.pfrda.org.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Monthly contribution depends on entry age and chosen pension slab. Income tax payers are excluded from new enrolment.",
+    "name_hi": "अटल पेंशन योजना (APY)",
+    "category_tag_hi": "पेंशन एवं सेवानिवृत्ति",
+    "description_hi": "असंगठित और निजी क्षेत्र के नागरिकों के लिए 60 वर्ष की आयु के बाद ₹1,000 से ₹5,000 तक की निश्चित मासिक पेंशन की गारंटी देने वाली सरकार समर्थित अंशदायी पेंशन योजना।",
+    "benefits_hi": [
+      "60 वर्ष की आयु से ₹1,000, ₹2,000, ₹3,000, ₹4,000, या ₹5,000 प्रति माह की गारंटीकृत न्यूनतम पेंशन",
+      "अभिदाता की मृत्यु के बाद जीवनसाथी को समान पेंशन जारी रहती है, और दोनों के बाद नामांकित व्यक्ति को राशि वापस मिलती है"
+    ],
+    "documents_hi": [
+      "बचत बैंक या डाकघर खाता विवरण (ऑटो-डेबिट के लिए)",
+      "पहचान और आयु प्रमाण (आधार / पैन / वोटर आईडी)",
+      "सक्रिय मोबाइल नंबर",
+      "नामांकित व्यक्ति का विवरण और भरा हुआ APY पंजीकरण फॉर्म"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "name_te": "ప్రధానమంత్రి శ్రమ యోగి మాన్‌ధన్ (PM-SYM)",
+    "category_tag": "Unorganised Workers Pension",
+    "category_tag_te": "అసంఘటిత కార్మికుల పెన్షన్",
+    "region": "All India",
+    "description": "Voluntary and contributory old-age pension scheme guaranteeing ₹3,000/month after age 60 for unorganised sector workers with matching government contribution.",
+    "description_te": "అసంఘటిత రంగ కార్మికులకు 60 ఏళ్ల తర్వాత నెలకు ₹3,000 పెన్షన్ హామీ ఇచ్చే కేంద్ర ప్రభుత్వ సహాయక పెన్షన్ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "max_income": 180000,
+      "occupation": [
+        "Daily Wage Worker",
+        "Self-Employed",
+        "Homemaker"
+      ],
+      "manual_verification_notes": [
+        "Monthly income must not exceed ₹15,000 (₹1,80,000/year).",
+        "Worker must not be covered under EPFO, ESIC, or NPS, and must not be an income tax payer."
+      ],
+      "manual_verification_notes_te": [
+        "నెలవారీ ఆదాయం ₹15,000 (వార్షిక ₹1,80,000) మించకూడదు.",
+        "EPFO, ESIC లేదా NPS పరిధిలో ఉండకూడదు మరియు ఆదాయపు పన్ను చెల్లింపుదారు కాకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "मासिक आय ₹15,000 (₹1,80,000/वर्ष) से अधिक नहीं होनी चाहिए।",
+        "श्रमिक EPFO, ESIC, या NPS के अंतर्गत नहीं होना चाहिए और आयकरदाता नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Assured minimum monthly pension of ₹3,000 after attaining age 60",
+      "50% matching contribution by Central Government alongside worker's monthly contribution",
+      "50% family pension to spouse in case of subscriber's death"
+    ],
+    "benefits_te": [
+      "60 ఏళ్ల వయసు తర్వాత నెలకు ₹3,000 కనీస హామీ పెన్షన్",
+      "కార్మికుని వాటాకు సమానంగా కేంద్ర ప్రభుత్వం 50% వాటాను జమ చేస్తుంది",
+      "లబ్ధిదారు మరణిస్తే జీవిత భాగస్వామికి 50% కుటుంబ పెన్షన్"
+    ],
+    "documents": [
+      "Identity Proof / e-Shram UAN (if registered)",
+      "Savings Bank Account Passbook with IFSC (for auto-debit)",
+      "Active Mobile Number",
+      "CSC / Maandhan Portal Registration Acknowledgement"
+    ],
+    "documents_te": [
+      "గుర్తింపు పత్రం / ఈ-శ్రమ్ UAN (నమోదైతే)",
+      "IFSC కోడ్‌తో సేవింగ్స్ బ్యాంక్ పాస్‌బుక్ (ఆటో-డెబిట్ కోసం)",
+      "యాక్టివ్ మొబైల్ నంబర్",
+      "CSC / మాన్‌ధన్ పోర్టల్ నమోదు రసీదు"
+    ],
+    "official_url": "https://maandhan.in/",
+    "source_url": "https://labour.gov.in/pm-sym",
+    "last_verified": "2026-12-05",
+    "exceptions": "Only unorganised workers (street vendors, construction workers, domestic workers, handloom/leather artisans, etc.) not enrolled in EPFO/ESIC/NPS are eligible.",
+    "name_hi": "प्रधानमंत्री श्रम योगी मानधन (PM-SYM)",
+    "category_tag_hi": "असंगठित कामगार पेंशन",
+    "description_hi": "समान सरकारी योगदान के साथ असंगठित क्षेत्र के श्रमिकों को 60 वर्ष की आयु के बाद ₹3,000/माह पेंशन की गारंटी देने वाली स्वैच्छिक और अंशदायी वृद्धावस्था पेंशन योजना।",
+    "benefits_hi": [
+      "60 वर्ष की आयु पूरी करने के बाद ₹3,000 की सुनिश्चित न्यूनतम मासिक पेंशन",
+      "श्रमिक के मासिक योगदान के साथ केंद्र सरकार द्वारा 50% समतुल्य योगदान",
+      "अभिदाता की मृत्यु होने पर जीवनसाथी को 50% पारिवारिक पेंशन"
+    ],
+    "documents_hi": [
+      "पहचान प्रमाण / ई-श्रम UAN (यदि पंजीकृत हो)",
+      "IFSC के साथ बचत बैंक खाता पासबुक (ऑटो-डेबिट के लिए)",
+      "सक्रिय मोबाइल नंबर",
+      "CSC / मानधन पोर्टल पंजीकरण पावती"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "name_te": "ప్రధానమంత్రి కిసాన్ మాన్‌ధన్ యోజన (PM-KMY)",
+    "category_tag": "Agriculture & Farmers",
+    "category_tag_te": "వ్యవసాయం & రైతులు",
+    "region": "All India",
+    "description": "Contributory old-age pension scheme for small and marginal farmers aged 18–40 years, assuring ₹3,000 monthly pension upon reaching age 60.",
+    "description_te": "18–40 ఏళ్ల చిన్న మరియు సన్నకారు రైతులకు 60 ఏళ్ల తర్వాత నెలకు ₹3,000 పెన్షన్ అందించే కేంద్ర ప్రభుత్వ రైతు పెన్షన్ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 40,
+      "occupation": [
+        "Farmer"
+      ],
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Farmer must be a Small & Marginal Farmer owning cultivable land up to 2 hectares as per State/UT land records.",
+        "Must not be covered under NPS, ESIC, EPFO, or PM-SYM."
+      ],
+      "manual_verification_notes_te": [
+        "రాష్ట్ర భూ రికార్డుల ప్రకారం 2 హెక్టార్ల లోపు సాగు భూమి గల చిన్న/సన్నకారు రైతు అయి ఉండాలి.",
+        "NPS, ESIC, EPFO లేదా PM-SYM పరిధిలో ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "किसान के पास राज्य/केंद्रशासित प्रदेश के भूमि रिकॉर्ड के अनुसार 2 हेक्टेयर तक कृषि योग्य भूमि होनी चाहिए।",
+        "NPS, ESIC, EPFO, या PM-SYM के अंतर्गत कवर नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Fixed monthly pension of ₹3,000 after attaining age 60",
+      "Equal matching contribution paid by the Central Government",
+      "PM-KISAN beneficiaries can opt to pay contribution directly from PM-KISAN benefit"
+    ],
+    "benefits_te": [
+      "60 ఏళ్లు నిండిన తర్వాత నెలకు ₹3,000 స్థిర పెన్షన్",
+      "కేంద్ర ప్రభుత్వం రైతు వాటాకు సమానంగా నెలవారీ వాటా జమ చేస్తుంది",
+      "PM-KISAN లబ్ధిదారులు ఆ సొమ్ము నుండే నేరుగా వాయిదా చెల్లించుకోవచ్చు"
+    ],
+    "documents": [
+      "Land Ownership Record (up to 2 hectares)",
+      "Savings Bank Account Passbook & IFSC",
+      "Identity & Age Proof",
+      "PM-KISAN Registration ID (optional, for contribution deduction)"
+    ],
+    "documents_te": [
+      "భూమి యాజమాన్య పత్రం (2 హెక్టార్ల లోపు)",
+      "సేవింగ్స్ బ్యాంక్ పాస్‌బుక్ & IFSC",
+      "గుర్తింపు మరియు వయసు రుజువు",
+      "PM-KISAN రిజిస్ట్రేషన్ ఐడీ (ఐచ్ఛికం)"
+    ],
+    "official_url": "https://maandhan.in/",
+    "source_url": "https://pmkmy.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Restricted to small and marginal farmers (up to 2 hectares) who are not covered by statutory social security schemes or income tax.",
+    "name_hi": "प्रधानमंत्री किसान मानधन योजना (PM-KMY)",
+    "category_tag_hi": "कृषि एवं किसान",
+    "description_hi": "18–40 वर्ष की आयु के छोटे और सीमांत किसानों के लिए अंशदायी वृद्धावस्था पेंशन योजना, जो 60 वर्ष की आयु तक पहुँचने पर ₹3,000 मासिक पेंशन सुनिश्चित करती है।",
+    "benefits_hi": [
+      "60 वर्ष की आयु प्राप्त करने के बाद ₹3,000 की निश्चित मासिक पेंशन",
+      "केंद्र सरकार द्वारा समान समतुल्य योगदान का भुगतान",
+      "PM-KISAN लाभार्थी सीधे PM-KISAN लाभ से योगदान का भुगतान करने का विकल्प चुन सकते हैं"
+    ],
+    "documents_hi": [
+      "भूमि स्वामित्व रिकॉर्ड (2 हेक्टेयर तक)",
+      "बचत बैंक खाता पासबुक और IFSC",
+      "पहचान और आयु प्रमाण",
+      "PM-KISAN पंजीकरण आईडी (वैकल्पिक)"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "name_te": "ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY)",
+    "category_tag": "Agriculture & Crop Insurance",
+    "category_tag_te": "వ్యవసాయం & పంట బీమా",
+    "region": "All India",
+    "description": "Comprehensive crop insurance scheme protecting farmers against non-preventable natural risks from pre-sowing to post-harvest losses at heavily subsidized premium rates.",
+    "description_te": "విత్తనాలు నాటినప్పటి నుండి పంట కోత తర్వాత వరకు ప్రకృతి వైపరీత్యాల వల్ల జరిగే నష్టాల నుండి రైతులకు తక్కువ ప్రీమియంతో రక్షణ కల్పించే పంట బీమా పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "occupation": [
+        "Farmer"
+      ],
+      "manual_verification_notes": [
+        "Covers all farmers including sharecroppers and tenant farmers growing notified crops in notified areas.",
+        "Enrollment must be completed before the seasonal Kharif/Rabi cut-off dates."
+      ],
+      "manual_verification_notes_te": [
+        "నోటిఫైడ్ ప్రాంతాల్లో పంటలు పండించే భూయజమానులు మరియు కౌలు రైతులు అందరూ అర్హులు.",
+        "ఖరీఫ్/రబీ సీజన్ గడువు తేదీలలోపు నమోదు చేసుకోవాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "अधिसूचित क्षेत्रों में अधिसूचित फसलें उगाने वाले बटाईदार और किरायेदार किसानों सहित सभी किसान पात्र हैं।",
+        "खरीफ/रबी की अंतिम तिथि से पहले नामांकन पूरा करना अनिवार्य है।"
+      ]
+    },
+    "benefits": [
+      "Farmer premium capped at just 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops",
+      "Full actuarial balance of premium subsidized jointly by Central and State Governments",
+      "Covers localized calamities (hailstorm, landslide, inundation), prevented sowing, and post-harvest losses"
+    ],
+    "benefits_te": [
+      "రైతు ప్రీమియం ఖరీఫ్‌కు 2%, రబీకి 1.5%, వాణిజ్య పంటలకు 5% మాత్రమే",
+      "మిగిలిన బీమా ప్రీమియంను కేంద్ర, రాష్ట్ర ప్రభుత్వాలు భరిస్తాయి",
+      "వడగళ్ళు, వరదలు, అకాల వర్షాలు మరియు కోత అనంతర నష్టాలకు పూర్తి బీమా కవరేజీ"
+    ],
+    "documents": [
+      "Land Ownership Record (RoR / Pattadar Passbook) or Valid Tenancy/Lease Agreement",
+      "Sowing Certificate / Crop Declaration",
+      "Bank Passbook (for claim settlement via DBT)",
+      "Identity Proof & Active Mobile Number"
+    ],
+    "documents_te": [
+      "భూమి యాజమాన్య పత్రం (పట్టాదారు పాస్‌బుక్) లేదా కౌలు ఒప్పంద పత్రం",
+      "పంట సాగు ధృవీకరణ పత్రం",
+      "బ్యాంక్ పాస్‌బుక్ (క్లెయిమ్ జమ కోసం)",
+      "గుర్తింపు పత్రం & యాక్టివ్ మొబైల్ నంబర్"
+    ],
+    "official_url": "https://pmfby.gov.in/",
+    "source_url": "https://pmfby.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Applicable only in states/districts that have opted into PMFBY and for notified crops within seasonal enrollment windows.",
+    "name_hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+    "category_tag_hi": "कृषि एवं फसल बीमा",
+    "description_hi": "बुवाई से पहले से लेकर कटाई के बाद तक होने वाले गैर-निवारणीय प्राकृतिक जोखिमों से किसानों को बेहद कम प्रीमियम पर सुरक्षा प्रदान करने वाली व्यापक फसल बीमा योजना।",
+    "benefits_hi": [
+      "किसान प्रीमियम खरीफ के लिए केवल 2%, रबी के लिए 1.5%, और वाणिज्यिक/बागवानी फसलों के लिए 5% तक सीमित",
+      "शेष प्रीमियम का पूरा भार केंद्र और राज्य सरकारों द्वारा संयुक्त रूप से वहन किया जाता है",
+      "स्थानीय आपदाओं (ओलावृष्टि, भूस्खलन, जलभराव), रोकी गई बुवाई और कटाई के बाद के नुकसान को कवर करता है"
+    ],
+    "documents_hi": [
+      "भूमि स्वामित्व रिकॉर्ड (RoR / पट्टादार पासबुक) या वैध किरायेदारी/पट्टा समझौता",
+      "बुवाई प्रमाण पत्र / फसल घोषणा",
+      "बैंक पासबुक (DBT के माध्यम से दावा निपटान के लिए)",
+      "पहचान प्रमाण और सक्रिय मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Kisan Credit Card (KCC) Scheme",
+    "name_te": "కిసాన్ క్రెడిట్ కార్డు (KCC) పథకం",
+    "category_tag": "Agriculture & Farm Credit",
+    "category_tag_te": "వ్యవసాయ రుణ సౌకర్యం",
+    "region": "All India",
+    "description": "Timely, low-interest institutional credit facility for farmers, animal husbandry, and fisheries workers to meet cultivation, post-harvest, and working capital expenses.",
+    "description_te": "రైతులు, పశుపోషణ మరియు మత్స్యకారులకు పంట సాగు మరియు వ్యవసాయ అవసరాల కోసం తక్కువ వడ్డీతో సకాలంలో రుణం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 75,
+      "occupation": [
+        "Farmer"
+      ],
+      "manual_verification_notes": [
+        "Owner cultivators, tenant farmers, oral lessees, and SHGs/Joint Liability Groups of farmers are eligible.",
+        "Borrowers aged over 60 usually require a legal heir co-borrower as per bank norms."
+      ],
+      "manual_verification_notes_te": [
+        "స్వంత భూమి ఉన్న రైతులు, కౌలు రైతులు మరియు రైతు స్వయం సహాయక సంఘాలు అర్హులు.",
+        "60 ఏళ్లు దాటిన వారికి బ్యాంక్ నిబంధనల ప్రకారం సహ-రుణగ్రహీత అవసరం కావచ్చు."
+      ],
+      "manual_verification_notes_hi": [
+        "भूमि मालिक काश्तकार, किरायेदार किसान, मौखिक पट्टेदार और किसानों के SHG/JLG पात्र हैं।",
+        "60 वर्ष से अधिक के उधारकर्ताओं को आमतौर पर बैंक मानदंडों के अनुसार कानूनी उत्तराधिकारी सह-उधारकर्ता की आवश्यकता होती है।"
+      ]
+    },
+    "benefits": [
+      "Short-term crop loans up to ₹3 lakh at effective 4% annual interest rate (with 3% prompt repayment incentive)",
+      "Collateral-free KCC loans up to ₹2 lakh (per RBI revised limit)",
+      "Includes RuPay KCC debit card and inbuilt personal accident insurance"
+    ],
+    "benefits_te": [
+      "సకాలంలో చెల్లించే రైతులకు ₹3 లక్షల వరకు స్వల్పకాలిక పంట రుణాలపై కేవలం 4% వార్షిక వడ్డీ",
+      "₹2 లక్షల వరకు ఎటువంటి హామీ లేకుండా (కొలాటరల్-ఫ్రీ) పంట రుణం",
+      "RuPay KCC డెబిట్ కార్డు మరియు వ్యక్తిగత ప్రమాద బీమా సదుపాయం"
+    ],
+    "documents": [
+      "Duly Filled KCC Bank Application Form",
+      "Identity & Address Proof (Voter ID, Driving License, or Passport)",
+      "Land Records (Pattadar Passbook / 1-B / Khasra) or Lease Certificate",
+      "Passport-size Photographs",
+      "Crop Pattern & Acreage Details"
+    ],
+    "documents_te": [
+      "పూర్తి చేసిన KCC బ్యాంక్ దరఖాస్తు ఫారం",
+      "గుర్తింపు మరియు చిరునామా రుజువు",
+      "భూమి రికార్డులు (పట్టాదారు పాస్‌బుక్ / 1-B) లేదా కౌలు ధృవీకరణ",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు",
+      "సాగు చేసే పంట మరియు విస్తీర్ణం వివరాలు"
+    ],
+    "official_url": "https://www.myscheme.gov.in/schemes/kcc",
+    "source_url": "https://agricoop.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Final loan sanction depends on bank credit appraisal, landholding/activity verification, and non-defaulter status.",
+    "name_hi": "किसान क्रेडिट कार्ड (KCC) योजना",
+    "category_tag_hi": "कृषि एवं कृषि ऋण",
+    "description_hi": "किसानों, पशुपालन और मत्स्य पालन श्रमिकों को खेती, कटाई के बाद के खर्चों और कार्यशील पूंजी की जरूरतों को पूरा करने के लिए समय पर कम ब्याज वाला संस्थागत ऋण।",
+    "benefits_hi": [
+      "4% प्रभावी वार्षिक ब्याज दर पर ₹3 लाख तक का अल्पकालिक फसल ऋण (समय पर चुकाने पर 3% प्रोत्साहन)",
+      "₹2 लाख तक बिना गारंटी (कोलैटरल-फ्री) KCC ऋण",
+      "RuPay KCC डेबिट कार्ड और अंतर्निहित व्यक्तिगत दुर्घटना बीमा शामिल"
+    ],
+    "documents_hi": [
+      "विधिवत भरा हुआ KCC बैंक आवेदन फॉर्म",
+      "पहचान और पता प्रमाण (वोटर आईडी, ड्राइविंग लाइसेंस, या पासपोर्ट)",
+      "भूमि रिकॉर्ड (पट्टादार पासबुक / खसरा) या पट्टा प्रमाण पत्र",
+      "पासपोर्ट आकार के फोटो",
+      "फसल पैटर्न और रकबे का विवरण"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Pradhan Mantri Awaas Yojana – Urban (PMAY-U 2.0)",
+    "name_te": "ప్రధానమంత్రి ఆవాస్ యోజన – అర్బన్ (PMAY-U 2.0)",
+    "category_tag": "Urban Housing",
+    "category_tag_te": "పట్టణ గృహ నిర్మాణం",
+    "region": "All India",
+    "description": "Urban housing mission providing central financial assistance and interest subsidies to EWS, LIG, and MIG families in cities and towns to buy, construct, or upgrade a pucca house.",
+    "description_te": "పట్టణ ప్రాంతాల్లోని EWS, LIG మరియు MIG కుటుంబాలు సొంత పక్కా ఇల్లు కొనుగోలు చేయడానికి లేదా నిర్మించుకోవడానికి ఆర్థిక సహాయం మరియు వడ్డీ రాయితీ అందించే కేంద్ర పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "residence": [
+        "Urban"
+      ],
+      "max_income": 900000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Beneficiary family (husband, wife, unmarried children) must not own a pucca house anywhere in India.",
+        "Income slabs: EWS up to ₹3 lakh, LIG up to ₹6 lakh, and MIG up to ₹9 lakh per annum."
+      ],
+      "manual_verification_notes_te": [
+        "లబ్ధిదారు కుటుంబానికి దేశంలో ఎక్కడా పక్కా ఇల్లు ఉండకూడదు.",
+        "వార్షిక ఆదాయ పరిమితి: EWS ₹3 లక్షలు, LIG ₹6 లక్షలు, MIG ₹9 లక్షల వరకు."
+      ],
+      "manual_verification_notes_hi": [
+        "लाभार्थी परिवार के पास भारत में कहीं भी पक्का घर नहीं होना चाहिए।",
+        "वार्षिक आय स्लैब: EWS ₹3 लाख तक, LIG ₹6 लाख तक, और MIG ₹9 लाख तक।"
+      ]
+    },
+    "benefits": [
+      "Beneficiary-Led Construction (BLC) & Affordable Housing assistance up to ₹2.50 lakh for EWS families",
+      "Interest Subsidy Scheme (ISS): 4% interest subsidy on home loans up to ₹8 lakh (house value ≤₹35 lakh, loan ≤₹25 lakh)"
+    ],
+    "benefits_te": [
+      "EWS కుటుంబాలకు సొంత స్థలంలో ఇల్లు నిర్మించుకోవడానికి ₹2.50 లక్షల వరకు ఆర్థిక సహాయం",
+      "గృహ రుణ వడ్డీ రాయితీ (ISS): ₹8 లక్షల వరకు రుణంపై 4% వడ్డీ రాయితీ"
+    ],
+    "documents": [
+      "Income Certificate of the Family (EWS/LIG/MIG)",
+      "Urban Residence & Identity Proof",
+      "Self-Affidavit stating no pucca house is owned anywhere in India",
+      "Land Ownership Document (for BLC) or Sale Agreement / Home Loan Sanction (for ISS)",
+      "Bank Account Passbook (DBT linked)"
+    ],
+    "documents_te": [
+      "కుటుంబ ఆదాయ ధృవీకరణ పత్రం (EWS/LIG/MIG)",
+      "పట్టణ నివాస మరియు గుర్తింపు రుజువు",
+      "దేశంలో ఎక్కడా పక్కా ఇల్లు లేదని స్వీయ అఫిడవిట్",
+      "స్థలం పత్రాలు (BLC కోసం) లేదా ఇంటి కొనుగోలు/రుణ పత్రాలు (ISS కోసం)",
+      "బ్యాంక్ ఖాతా పాస్‌బుక్"
+    ],
+    "official_url": "https://pmay-urban.gov.in/",
+    "source_url": "https://pmay-urban.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Beneficiaries who have already availed central housing assistance under earlier housing schemes in the last 20 years are excluded.",
+    "name_hi": "प्रधानमंत्री आवास योजना – शहरी (PMAY-U 2.0)",
+    "category_tag_hi": "शहरी आवास",
+    "description_hi": "शहरों और कस्बों में EWS, LIG, और MIG परिवारों को पक्का घर खरीदने, बनाने या अपग्रेड करने के लिए केंद्रीय वित्तीय सहायता और ब्याज सब्सिडी प्रदान करने वाला शहरी आवास मिशन।",
+    "benefits_hi": [
+      "EWS परिवारों के लिए लाभार्थी-नेतृत्व निर्माण (BLC) और किफायती आवास सहायता ₹2.50 लाख तक",
+      "ब्याज सब्सिडी योजना (ISS): ₹8 लाख तक के होम लोन पर 4% ब्याज सब्सिडी"
+    ],
+    "documents_hi": [
+      "परिवार का आय प्रमाण पत्र (EWS/LIG/MIG)",
+      "शहरी निवास और पहचान प्रमाण",
+      "स्व-शपथ पत्र कि भारत में कहीं भी पक्का घर नहीं है",
+      "भूमि स्वामित्व दस्तावेज (BLC के लिए) या बिक्री अनुबंध / होम लोन स्वीकृति (ISS के लिए)",
+      "बैंक खाता पासबुक (DBT लिंक्ड)"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY 2.0)",
+    "name_te": "ప్రధానమంత్రి ఉజ్వల యోజన (PMUY 2.0)",
+    "category_tag": "Clean Energy & Women Welfare",
+    "category_tag_te": "స్వచ్ఛ ఇంధనం & మహిళా సంక్షేమం",
+    "region": "All India",
+    "description": "Provides deposit-free domestic LPG connections, first free refill, and stove to adult women from economically disadvantaged and rural/migrant households.",
+    "description_te": "పేద మరియు గ్రామీణ/వలస కుటుంబాలలోని మహిళలకు డిపాజిట్ లేకుండా ఉచిత గ్యాస్ కనెక్షన్, మొదటి సిలిండర్ మరియు స్టవ్ అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "gender": [
+        "Female"
+      ],
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Household must not already possess an active LPG connection from any Oil Marketing Company.",
+        "Applicant must belong to SECC-2011, PMAY-G, AAY, SC/ST, Forest Dwellers, or Most Backward Classes / Migrant poor household."
+      ],
+      "manual_verification_notes_te": [
+        "కుటుంబంలో ఇప్పటికే మరే ఇతర LPG గ్యాస్ కనెక్షన్ ఉండకూడదు.",
+        "SECC-2011, AAY, SC/ST లేదా పేద/వలస కుటుంబ విభాగంలో ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "परिवार के पास पहले से किसी भी तेल विपणन कंपनी का सक्रिय LPG कनेक्शन नहीं होना चाहिए।",
+        "आवेदक SECC-2011, PMAY-G, AAY, SC/ST, वनवासी, या प्रवासी गरीब परिवार से संबंधित होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Deposit-free LPG connection with central financial assistance of ₹1,600 (14.2 kg) or ₹1,150 (5 kg)",
+      "Free first LPG refill and hotplate (gas stove) provided under Ujjwala 2.0",
+      "Targeted LPG refill subsidy of ₹300 per 14.2 kg cylinder (up to 12 refills/year)"
+    ],
+    "benefits_te": [
+      "డిపాజిట్ లేకుండా ఉచిత LPG గ్యాస్ కనెక్షన్ (₹1,600 ఆర్థిక సహాయం)",
+      "ఉజ్వల 2.0 కింద మొదటి గ్యాస్ రీఫిల్ మరియు గ్యాస్ స్టవ్ ఉచితంగా అందజేత",
+      "అర్హులైన లబ్ధిదారులకు ప్రతి సిలిండర్‌పై ₹300 లక్ష్యిత సబ్సిడీ (ఏడాదికి 12 సిలిండర్ల వరకు)"
+    ],
+    "documents": [
+      "BPL / AAY Ration Card or Migrant Self-Declaration Form",
+      "Identity & Age Proof (18+ years)",
+      "Address Proof (or self-declaration for migrant workers)",
+      "Bank Account Passbook & IFSC Code",
+      "Passport-size photographs"
+    ],
+    "documents_te": [
+      "BPL / అంత్యోదయ రేషన్ కార్డు లేదా వలస కార్మికుల స్వీయ ధృవీకరణ",
+      "గుర్తింపు మరియు వయసు రుజువు (18+ ఏళ్లు)",
+      "నివాస చిరునామా రుజువు",
+      "బ్యాంక్ ఖాతా పాస్‌బుక్ & IFSC కోడ్",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు"
+    ],
+    "official_url": "https://www.pmuy.gov.in/",
+    "source_url": "https://www.pmuy.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Only one Ujjwala connection is permitted per household, strictly in the name of an adult woman.",
+    "name_hi": "प्रधानमंत्री उज्ज्वला योजना (PMUY 2.0)",
+    "category_tag_hi": "स्वच्छ ईंधन एवं महिला कल्याण",
+    "description_hi": "आर्थिक रूप से कमजोर और ग्रामीण/प्रवासी परिवारों की वयस्क महिलाओं को बिना किसी जमा राशि के घरेलू एलपीजी कनेक्शन, पहला मुफ्त रिफिल और चूल्हा प्रदान करती है।",
+    "benefits_hi": [
+      "₹1,600 (14.2 किग्रा) या ₹1,150 (5 किग्रा) की केंद्रीय वित्तीय सहायता के साथ जमा-मुक्त LPG कनेक्शन",
+      "उज्ज्वला 2.0 के तहत पहला मुफ्त LPG रिफिल और हॉटप्लेट (गैस स्टोव)",
+      "प्रति 14.2 किग्रा सिलेंडर ₹300 की लक्षित रिफिल सब्सिडी (प्रति वर्ष 12 रिफिल तक)"
+    ],
+    "documents_hi": [
+      "BPL / AAY राशन कार्ड या प्रवासी स्व-घोषणा पत्र",
+      "पहचान और आयु प्रमाण (18+ वर्ष)",
+      "पता प्रमाण (या प्रवासी श्रमिकों के लिए स्व-घोषणा)",
+      "बैंक खाता पासबुक और IFSC कोड",
+      "पासपोर्ट आकार के फोटो"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "name_te": "పీఎం సూర్య ఘర్: ముఫ్త్ బిజిలీ యోజన",
+    "category_tag": "Clean Energy & Electricity",
+    "category_tag_te": "సౌర విద్యుత్ & గృహ రాయితీ",
+    "region": "All India",
+    "description": "National rooftop solar subsidy scheme offering up to ₹78,000 capital subsidy to residential households to install rooftop solar panels and receive up to 300 units of free electricity monthly.",
+    "description_te": "గృహ వినియోగదారులు ఇంటి పైకప్పుపై సౌర విద్యుత్ పలకలు ఏర్పాటు చేసుకోవడానికి ₹78,000 వరకు సబ్సిడీ మరియు నెలకు 300 యూనిట్ల వరకు ఉచిత విద్యుత్ అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "manual_verification_notes": [
+        "Applicant must own a residential house with a suitable roof and a valid domestic electricity connection.",
+        "Household must not have previously availed any other central solar rooftop subsidy."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు సొంత ఇల్లు, తగిన పైకప్పు మరియు గృహ విద్యుత్ కనెక్షన్ ఉండాలి.",
+        "గతంలో మరే ఇతర కేంద్ర సౌర విద్యుత్ సబ్సిడీ పొంది ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास उपयुक्त छत वाला आवासीय घर और वैध घरेलू बिजली कनेक्शन होना चाहिए।",
+        "परिवार ने पहले कोई अन्य केंद्रीय सोलर रूफटॉप सब्सिडी न ली हो।"
+      ]
+    },
+    "benefits": [
+      "Subsidy of ₹30,000 for 1 kW, ₹60,000 for 2 kW, and ₹78,000 for 3 kW or larger residential rooftop solar systems",
+      "Up to 300 units of free electricity per month and potential income from surplus solar power fed to the grid",
+      "Low-interest collateral-free bank loans available for installation"
+    ],
+    "benefits_te": [
+      "1 kW కు ₹30,000, 2 kW కు ₹60,000, మరియు 3 kW కు ₹78,000 వరకు నేరుగా బ్యాంకు ఖాతాలో సబ్సిడీ",
+      "నెలకు 300 యూనిట్ల వరకు ఉచిత విద్యుత్ మరియు అదనపు విద్యుత్ విక్రయంతో ఆదాయం",
+      "ఏర్పాటు కోసం తక్కువ వడ్డీతో కొలాటరల్-ఫ్రీ బ్యాంకు రుణ సౌకర్యం"
+    ],
+    "documents": [
+      "Latest Electricity Bill (with Consumer Number & DISCOM name)",
+      "Proof of Residence / House Ownership Document",
+      "Identity Proof of the Electricity Connection Holder",
+      "Bank Account Passbook / Cancelled Cheque (for subsidy DBT)",
+      "Active Mobile Number & Email ID"
+    ],
+    "documents_te": [
+      "తాజా విద్యుత్ బిల్లు (కన్స్యూమర్ నంబర్ & DISCOM వివరాలతో)",
+      "నివాస మరియు ఇంటి యాజమాన్య ధృవీకరణ పత్రం",
+      "విద్యుత్ కనెక్షన్ దారుని గుర్తింపు కార్డు",
+      "బ్యాంక్ పాస్‌బుక్ / క్యాన్సిల్డ్ చెక్ (సబ్సిడీ DBT కోసం)",
+      "యాక్టివ్ మొబైల్ నంబర్ & ఇమెయిల్"
+    ],
+    "official_url": "https://pmsuryaghar.gov.in/",
+    "source_url": "https://pmsuryaghar.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Applicable only for residential domestic electricity connections; commercial or industrial connections are excluded.",
+    "name_hi": "पीएम सूर्य घर: मुफ्त बिजली योजना",
+    "category_tag_hi": "स्वच्छ ऊर्जा एवं बिजली",
+    "description_hi": "आवासीय परिवारों को रूफटॉप सोलर पैनल लगाने के लिए ₹78,000 तक की पूंजी सब्सिडी और प्रति माह 300 यूनिट तक मुफ्त बिजली प्रदान करने वाली राष्ट्रीय योजना।",
+    "benefits_hi": [
+      "1 kW के लिए ₹30,000, 2 kW के लिए ₹60,000, और 3 kW या उससे बड़े सिस्टम के लिए ₹78,000 की सब्सिडी",
+      "प्रति माह 300 यूनिट तक मुफ्त बिजली और ग्रिड को अतिरिक्त बिजली बेचकर आय",
+      "स्थापना के लिए कम ब्याज वाले कोलैटरल-फ्री बैंक ऋण उपलब्ध"
+    ],
+    "documents_hi": [
+      "नवीनतम बिजली बिल (उपभोक्ता संख्या और DISCOM नाम के साथ)",
+      "निवास का प्रमाण / मकान स्वामित्व दस्तावेज",
+      "बिजली कनेक्शन धारक का पहचान प्रमाण",
+      "बैंक खाता पासबुक / रद्द किया गया चेक (सब्सिडी DBT के लिए)",
+      "सक्रिय मोबाइल नंबर और ईमेल आईडी"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY 2.0)",
+    "name_te": "ప్రధానమంత్రి మాతృ వందన యోజన (PMMVY 2.0)",
+    "category_tag": "Maternal & Child Health",
+    "category_tag_te": "మాతా శిశు సంక్షేమం",
+    "region": "All India",
+    "description": "Maternity benefit programme providing cash incentives to pregnant women and lactating mothers for wage compensation and improved health and nutrition during first childbirth (and second girl child).",
+    "description_te": "గర్భిణీలు మరియు బాలింతలకు పోషకాహారం మరియు ఆరోగ్య సంరక్షణ కోసం నేరుగా బ్యాంకు ఖాతాలో నగదు ప్రోత్సాహకం అందించే కేంద్ర ప్రభుత్వ మాతృత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 19,
+      "max_age": 45,
+      "gender": [
+        "Female"
+      ],
+      "max_income": 800000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicable for first living child and for second child if the second child is a girl.",
+        "Beneficiary must register pregnancy at the local Anganwadi / Health Centre within prescribed timelines."
+      ],
+      "manual_verification_notes_te": [
+        "మొదటి సంతానానికి మరియు రెండో సంతానం ఆడపిల్ల అయితే వర్తిస్తుంది.",
+        "సమీప అంగన్‌వాడీ లేదా ప్రభుత్వ ఆరోగ్య కేంద్రంలో గర్భధారణ నమోదు చేసుకోవాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "पहली जीवित संतान और दूसरी संतान के लिए लागू यदि दूसरी संतान लड़की हो।",
+        "लाभार्थी को निर्धारित समय सीमा के भीतर स्थानीय आंगनवाड़ी / स्वास्थ्य केंद्र में गर्भावस्था पंजीकृत करानी होगी।"
+      ]
+    },
+    "benefits": [
+      "₹5,000 in two installments for the first child (plus JSY institutional delivery benefit where applicable)",
+      "₹6,000 in a single installment for the second child if it is a girl child"
+    ],
+    "benefits_te": [
+      "మొదటి సంతానానికి రెండు విడతల్లో ₹5,000 నగదు ప్రోత్సాహకం",
+      "రెండవ సంతానం ఆడపిల్ల అయితే ఒకే విడతలో ₹6,000 ఆర్థిక సహాయం"
+    ],
+    "documents": [
+      "MCP (Mother and Child Protection) Card",
+      "Identity & Age Proof of Mother",
+      "Income Certificate / E-Shram / Ration Card / BPL / SC-ST Proof",
+      "Bank or Post Office Passbook (solely in mother's name, DBT enabled)",
+      "Child Birth Registration & Immunization Record (for final installment)"
+    ],
+    "documents_te": [
+      "MCP (తల్లి మరియు శిశు సంరక్షణ) కార్డు",
+      "తల్లి గుర్తింపు మరియు వయసు రుజువు",
+      "ఆదాయ ధృవీకరణ / ఈ-శ్రమ్ / రేషన్ కార్డు / BPL లేదా కుల ధృవీకరణ పత్రం",
+      "తల్లి పేరుపై ఉన్న బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ పాస్‌బుక్ (DBT లింక్ అయినది)",
+      "శిశు జనన ధృవీకరణ మరియు టీకాల రికార్డు"
+    ],
+    "official_url": "https://pmmvy.wcd.gov.in/",
+    "source_url": "https://wcd.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Women in regular Central/State Government or PSU employment receiving paid maternity leave are excluded.",
+    "name_hi": "प्रधानमंत्री मातृ वंदना योजना (PMMVY 2.0)",
+    "category_tag_hi": "मातृ एवं शिशु स्वास्थ्य",
+    "description_hi": "गर्भवती महिलाओं और स्तनपान कराने वाली माताओं को पहले प्रसव (और दूसरी बालिका) के दौरान मजदूरी मुआवजे और पोषण के लिए नकद प्रोत्साहन प्रदान करने वाला मातृत्व लाभ कार्यक्रम।",
+    "benefits_hi": [
+      "पहले बच्चे के लिए दो किस्तों में ₹5,000 (लागू होने पर JSY संस्थागत प्रसव लाभ के अतिरिक्त)",
+      "दूसरे बच्चे के लड़की होने पर एक ही किस्त में ₹6,000"
+    ],
+    "documents_hi": [
+      "MCP (मातृ एवं शिशु संरक्षण) कार्ड",
+      "माँ की पहचान और आयु प्रमाण",
+      "आय प्रमाण पत्र / ई-श्रम / राशन कार्ड / BPL / SC-ST प्रमाण",
+      "बैंक या डाकघर पासबुक (केवल माँ के नाम पर, DBT सक्षम)",
+      "बच्चे का जन्म पंजीकरण और टीकाकरण रिकॉर्ड (अंतिम किस्त के लिए)"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Janani Suraksha Yojana (JSY)",
+    "name_te": "జననీ సురక్ష యోజన (JSY)",
+    "category_tag": "Maternal & Child Health",
+    "category_tag_te": "మాతా శిశు సంక్షేమం",
+    "region": "All India",
+    "description": "Safe motherhood intervention under the National Health Mission promoting institutional delivery among pregnant women from low-income and BPL/SC/ST households.",
+    "description_te": "పేద, BPL మరియు SC/ST కుటుంబాలలోని గర్భిణీ స్త్రీలకు ప్రభుత్వ లేదా గుర్తింపు పొందిన ఆసుపత్రుల్లో సురక్షిత ప్రసవం కోసం నగదు సహాయం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 19,
+      "max_age": 45,
+      "gender": [
+        "Female"
+      ],
+      "max_income": 200000,
+      "manual_verification_notes": [
+        "Delivery must take place in a Government health facility or accredited private hospital.",
+        "In Low Performing States (LPS), all pregnant women qualify; in High Performing States (HPS), BPL/SC/ST pregnant women aged 19+ qualify up to two live births."
+      ],
+      "manual_verification_notes_te": [
+        "ప్రసవం ప్రభుత్వ ఆసుపత్రి లేదా గుర్తింపు పొందిన ప్రైవేట్ ఆసుపత్రిలో జరగాలి.",
+        "హై పెర్ఫార్మింగ్ రాష్ట్రాల్లో BPL/SC/ST గర్భిణీలకు మొదటి రెండు ప్రసవాలకు వర్తిస్తుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "प्रसव सरकारी स्वास्थ्य केंद्र या मान्यता प्राप्त निजी अस्पताल में होना चाहिए।",
+        "उच्च प्रदर्शन करने वाले राज्यों में BPL/SC/ST गर्भवती महिलाएं 2 जीवित जन्मों तक पात्र हैं।"
+      ]
+    },
+    "benefits": [
+      "Cash assistance of ₹1,400 (Rural) / ₹1,000 (Urban) in Low Performing States",
+      "Cash assistance of ₹700 (Rural) / ₹600 (Urban) for BPL/SC/ST mothers in High Performing States",
+      "Free antenatal checkups, delivery care, and ASHA worker support"
+    ],
+    "benefits_te": [
+      "గ్రామీణ ప్రాంతాల్లో ₹700–₹1,400 మరియు పట్టణ ప్రాంతాల్లో ₹600–₹1,000 నగదు ప్రోత్సాహకం",
+      "ఉచిత ప్రసవ పూర్వ పరీక్షలు, ఆసుపత్రి ప్రసవ సేవలు మరియు ఆశా కార్యకర్త సహాయం"
+    ],
+    "documents": [
+      "JSY Registration Card / Antenatal MCP Card",
+      "BPL Card / Caste Certificate (SC/ST) where applicable",
+      "Hospital Institutional Delivery Certificate",
+      "Bank Passbook (DBT linked) & Identity Proof"
+    ],
+    "documents_te": [
+      "JSY నమోదు కార్డు / MCP కార్డు",
+      "BPL కార్డు / కుల ధృవీకరణ పత్రం (SC/ST)",
+      "ఆసుపత్రి ప్రసవ ధృవీకరణ పత్రం",
+      "బ్యాంక్ పాస్‌బుక్ (DBT లింక్) & గుర్తింపు కార్డు"
+    ],
+    "official_url": "https://nhm.gov.in/",
+    "source_url": "https://nhm.gov.in/index1.php?lang=1&level=3&sublinkid=841&lid=309",
+    "last_verified": "2026-12-05",
+    "exceptions": "Assistance rates vary between Low Performing States (LPS) and High Performing States (HPS) as classified by NHM.",
+    "name_hi": "जननी सुरक्षा योजना (JSY)",
+    "category_tag_hi": "मातृ एवं शिशु स्वास्थ्य",
+    "description_hi": "कम आय और BPL/SC/ST परिवारों की गर्भवती महिलाओं के बीच संस्थागत प्रसव को बढ़ावा देने वाली राष्ट्रीय स्वास्थ्य मिशन की सुरक्षित मातृत्व योजना।",
+    "benefits_hi": [
+      "कम प्रदर्शन वाले राज्यों में ₹1,400 (ग्रामीण) / ₹1,000 (शहरी) की नकद सहायता",
+      "उच्च प्रदर्शन वाले राज्यों में BPL/SC/ST माताओं को ₹700 (ग्रामीण) / ₹600 (शहरी) की सहायता",
+      "मुफ्त प्रसव पूर्व जांच, प्रसव देखभाल और आशा कार्यकर्ता सहायता"
+    ],
+    "documents_hi": [
+      "JSY पंजीकरण कार्ड / प्रसवपूर्व MCP कार्ड",
+      "जहां लागू हो वहां BPL कार्ड / जाति प्रमाण पत्र (SC/ST)",
+      "अस्पताल संस्थागत प्रसव प्रमाण पत्र",
+      "बैंक पासबुक (DBT लिंक्ड) और पहचान प्रमाण"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "name_te": "సుకన్య సమృద్ధి యోజన (SSY)",
+    "category_tag": "Girl Child Savings",
+    "category_tag_te": "బాలికా సంక్షేమ పొదుపు పథకం",
+    "region": "All India",
+    "description": "High-interest, tax-exempt small savings scheme backed by the Government of India for the higher education and future financial security of a girl child aged below 10 years.",
+    "description_te": "10 సంవత్సరాల లోపు ఆడపిల్లల ఉన్నత విద్య మరియు భవిష్యత్తు భద్రత కోసం కేంద్ర ప్రభుత్వం నిర్వహిస్తున్న అధిక వడ్డీ, పన్ను మినహాయింపు పొదుపు పథకం.",
+    "eligibility_rules": {
+      "gender": [
+        "Female"
+      ],
+      "max_age": 10,
+      "manual_verification_notes": [
+        "Account must be opened by a natural or legal guardian in the name of a girl child before she turns 10 years old.",
+        "Maximum of two SSY accounts per family (exception for twin/triplet girls)."
+      ],
+      "manual_verification_notes_te": [
+        "ఆడపిల్ల వయసు 10 ఏళ్లు నిండకముందే తల్లిదండ్రులు లేదా చట్టపరమైన సంరక్షకులు ఖాతా తెరవాలి.",
+        "ఒక కుటుంబంలో గరిష్టంగా ఇద్దరు ఆడపిల్లలకు మాత్రమే అనుమతి ఉంటుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "बालिका के 10 वर्ष की होने से पहले माता-पिता या कानूनी अभिभावक द्वारा उसके नाम पर खाता खोला जाना चाहिए।",
+        "प्रति परिवार अधिकतम दो SSY खाते (जुड़वां/तीन बेटियों के लिए अपवाद)।"
+      ]
+    },
+    "benefits": [
+      "High government-notified compound interest rate (8.2% p.a. currently notified) with sovereign guarantee",
+      "Complete EEE tax exemption under Section 80C up to ₹1.5 lakh/year; maturity proceeds are tax-free",
+      "Minimum deposit just ₹250/year (maximum ₹1.5 lakh/year); 50% partial withdrawal permitted at age 18 for higher education"
+    ],
+    "benefits_te": [
+      "ప్రభుత్వ హామీతో కూడిన అధిక వడ్డీ రేటు (ప్రస్తుతం సంవత్సరానికి 8.2%)",
+      "సెక్షన్ 80C కింద సంవత్సరానికి ₹1.5 లక్షల వరకు పూర్తి పన్ను మినహాయింపు",
+      "కనీసం ₹250తో ఖాతా ప్రారంభం; అమ్మాయికి 18 ఏళ్లు నిండిన తర్వాత ఉన్నత విద్య కోసం 50% విత్‌డ్రా సౌకర్యం"
+    ],
+    "documents": [
+      "Birth Certificate of the Girl Child",
+      "Identity & Address Proof of Parent / Legal Guardian",
+      "Passport-size Photographs of Girl Child and Guardian",
+      "SSY Account Opening Form (at Post Office or Authorised Bank)"
+    ],
+    "documents_te": [
+      "బాలిక జనన ధృవీకరణ పత్రం",
+      "తల్లిదండ్రుల లేదా సంరక్షకుల గుర్తింపు & చిరునామా రుజువు",
+      "బాలిక మరియు సంరక్షకుల పాస్‌పోర్ట్ సైజు ఫోటోలు",
+      "SSY ఖాతా ప్రారంభ దరఖాస్తు ఫారం (పోస్ట్ ఆఫీస్ లేదా బ్యాంకులో)"
+    ],
+    "official_url": "https://www.nsiindia.gov.in/",
+    "source_url": "https://www.nsiindia.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Account matures 21 years from the date of opening or upon the girl's marriage after turning 18.",
+    "name_hi": "सुकन्या समृद्धि योजना (SSY)",
+    "category_tag_hi": "बालिका बचत",
+    "description_hi": "10 वर्ष से कम आयु की बालिका की उच्च शिक्षा और भविष्य की वित्तीय सुरक्षा के लिए भारत सरकार द्वारा समर्थित उच्च-ब्याज, कर-मुक्त लघु बचत योजना।",
+    "benefits_hi": [
+      "सरकारी गारंटी के साथ उच्च चक्रवृद्धि ब्याज दर (वर्तमान में 8.2% प्रति वर्ष अधिसूचित)",
+      "धारा 80C के तहत ₹1.5 लाख/वर्ष तक पूर्ण EEE कर छूट; परिपक्वता राशि कर-मुक्त",
+      "न्यूनतम जमा केवल ₹250/वर्ष; उच्च शिक्षा के लिए 18 वर्ष की आयु में 50% आंशिक निकासी की अनुमति"
+    ],
+    "documents_hi": [
+      "बालिका का जन्म प्रमाण पत्र",
+      "माता-पिता / कानूनी अभिभावक का पहचान और पता प्रमाण",
+      "बालिका और अभिभावक के पासपोर्ट आकार के फोटो",
+      "SSY खाता खोलने का फॉर्म (डाकघर या अधिकृत बैंक में)"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "PM Vishwakarma Yojana",
+    "name_te": "పీఎం విశ్వకర్మ యోజన",
+    "category_tag": "Artisans & Self-Employment",
+    "category_tag_te": "చేతివృత్తులు & స్వయం ఉపాధి",
+    "region": "All India",
+    "description": "Central sector scheme supporting traditional artisans and craftspeople across 18 trades with skill training, toolkit incentive, collateral-free credit, and digital marketing support.",
+    "description_te": "18 రకాల సాంప్రదాయ చేతివృత్తుల వారికి నైపుణ్య శిక్షణ, ₹15,000 టూల్‌కిట్ సహాయం మరియు హామీ లేని తక్కువ వడ్డీ రుణాలు అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "occupation": [
+        "Self-Employed"
+      ],
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must work with hands and tools in one of the 18 notified traditional trades (carpenter, goldsmith, blacksmith, potter, tailor, mason, barber, cobbler, weaver, etc.).",
+        "Applicant and family members must not have availed PMEGP, PM SVANidhi, or Mudra loans in the past 5 years (except Mudra/SVANidhi repaid fully)."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు గుర్తించబడిన 18 సాంప్రదాయ చేతివృత్తులలో (వడ్రంగి, స్వర్ణకారుడు, కమ్మరి, కుమ్మరి, దర్జీ, మేస్త్రీ, నాయీ బ్రాహ్మణ మొదలైనవి) పనిచేస్తూ ఉండాలి.",
+        "ప్రభుత్వ ఉద్యోగులు మరియు గత 5 ఏళ్లలో PMEGP రుణం పొందినవారు అనర్హులు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक को 18 अधिसूचित पारंपरिक व्यवसायों (बढ़ई, सुनार, लोहार, कुम्हार, दर्जी, राजमिस्त्री, नाई, मोची, बुनकर आदि) में से किसी एक में काम करना चाहिए।",
+        "पिछले 5 वर्षों में PMEGP, PM SVANidhi या मुद्रा ऋण न लिया हो।"
+      ]
+    },
+    "benefits": [
+      "PM Vishwakarma Certificate and ID Card recognizing artisan status",
+      "Toolkit incentive up to ₹15,000 via e-voucher after basic skill verification",
+      "Skill training stipend of ₹500/day during 5–7 days basic and 15 days advanced training",
+      "Collateral-free enterprise credit up to ₹3 lakh (₹1 lakh 1st tranche + ₹2 lakh 2nd tranche) at concessional 5% interest"
+    ],
+    "benefits_te": [
+      "చేతివృత్తిదారుని గుర్తింపు కోసం పీఎం విశ్వకర్మ సర్టిఫికేట్ మరియు ఐడీ కార్డు",
+      "నైపుణ్య పరిశీలన తర్వాత ₹15,000 వరకు ఉచిత టూల్‌కిట్ ఈ-వోచర్",
+      "శిక్షణ సమయంలో రోజుకు ₹500 స్టైపెండ్",
+      "5% రాయితీ వడ్డీతో ₹3 లక్షల వరకు హామీ లేని వ్యాపార రుణం"
+    ],
+    "documents": [
+      "Identity & Address Proof",
+      "Mobile Number linked for CSC Biometric eKYC",
+      "Bank Account Passbook (for stipend & credit DBT)",
+      "Ration Card / Family Details",
+      "Self-Declaration of Traditional Artisan Trade"
+    ],
+    "documents_te": [
+      "గుర్తింపు మరియు చిరునామా రుజువు",
+      "CSC బయోమెట్రిక్ eKYC కోసం మొబైల్ నంబర్",
+      "బ్యాంక్ ఖాతా పాస్‌బుక్ (స్టైపెండ్ & రుణ DBT కోసం)",
+      "రేషన్ కార్డు / కుటుంబ వివరాలు",
+      "సాంప్రదాయ చేతివృత్తి స్వీయ ధృవీకరణ"
+    ],
+    "official_url": "https://pmvishwakarma.gov.in/",
+    "source_url": "https://pmvishwakarma.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Limited to one member per family and subject to Gram Panchayat / Urban Local Body verification of the traditional trade.",
+    "name_hi": "पीएम विश्वकर्मा योजना",
+    "category_tag_hi": "कारीगर एवं स्वरोजगार",
+    "description_hi": "18 पारंपरिक व्यवसायों में कारीगरों और शिल्पकारों को कौशल प्रशिक्षण, टूलकिट प्रोत्साहन, बिना गारंटी ऋण और डिजिटल मार्केटिंग सहायता प्रदान करने वाली केंद्रीय योजना।",
+    "benefits_hi": [
+      "कारीगर की स्थिति को मान्यता देने वाला पीएम विश्वकर्मा प्रमाण पत्र और आईडी कार्ड",
+      "बुनियादी कौशल सत्यापन के बाद ई-वाउचर के माध्यम से ₹15,000 तक का टूलकिट प्रोत्साहन",
+      "प्रशिक्षण के दौरान ₹500/दिन का वजीफा",
+      "5% रियायती ब्याज पर ₹3 लाख तक का बिना गारंटी उद्यम ऋण"
+    ],
+    "documents_hi": [
+      "पहचान और पता प्रमाण",
+      "CSC बायोमेट्रिक eKYC के लिए लिंक मोबाइल नंबर",
+      "बैंक खाता पासबुक (वजीफे और ऋण DBT के लिए)",
+      "राशन कार्ड / परिवार का विवरण",
+      "पारंपरिक कारीगर व्यवसाय की स्व-घोषणा"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "name_te": "పీఎం స్వనిధి (వీధి వ్యాపారుల ఆత్మనిర్భర్ నిధి)",
+    "category_tag": "Urban Livelihood & Credit",
+    "category_tag_te": "పట్టణ వీధి వ్యాపారుల జీవనోపాధి",
+    "region": "All India",
+    "description": "Micro-credit facility providing affordable collateral-free working capital loans up to ₹50,000 in progressive tranches to urban street vendors.",
+    "description_te": "పట్టణ ప్రాంతాల్లోని వీధి వ్యాపారులకు హామీ లేకుండా ₹10,000 నుండి ₹50,000 వరకు దశలవారీగా వర్కింగ్ క్యాపిటల్ రుణాలు అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "residence": [
+        "Urban"
+      ],
+      "occupation": [
+        "Self-Employed",
+        "Daily Wage Worker"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a street vendor/hawker in an urban area (or surrounding peri-urban/rural area vending in town).",
+        "Must possess a Certificate of Vending (CoV) / Identity Card from the Urban Local Body (ULB), or a Letter of Recommendation (LoR)."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు పట్టణ ప్రాంతంలో వీధి వ్యాపారం చేస్తూ ఉండాలి.",
+        "మున్సిపాలిటీ/ULB జారీ చేసిన సర్టిఫికేట్ ఆఫ్ వెండింగ్ (CoV) లేదా సిఫార్సు లేఖ (LoR) ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक शहरी क्षेत्र में रेहड़ी-पटरी/फेरी लगाने वाला होना चाहिए।",
+        "शहरी स्थानीय निकाय (ULB) से वेंडिंग प्रमाण पत्र (CoV) / पहचान पत्र या अनुशंसा पत्र (LoR) होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Collateral-free working capital loans in 3 progressive tranches: ₹10,000, ₹20,000, and ₹50,000",
+      "7% per annum interest subsidy credited directly to the vendor's bank account on timely repayment",
+      "Digital payment cashback incentives up to ₹1,200 per year"
+    ],
+    "benefits_te": [
+      "హామీ లేకుండా మూడు దశల్లో ₹10,000, ₹20,000 మరియు ₹50,000 వర్కింగ్ క్యాపిటల్ రుణాలు",
+      "సకాలంలో రుణం చెల్లించినవారికి 7% వడ్డీ రాయితీ నేరుగా ఖాతాలో జమ",
+      "డిజిటల్ చెల్లింపులపై సంవత్సరానికి ₹1,200 వరకు క్యాష్‌బ్యాక్ ప్రోత్సాహకం"
+    ],
+    "documents": [
+      "Certificate of Vending (CoV) / ULB Street Vendor ID or Letter of Recommendation (LoR)",
+      "Identity & Urban Address Proof",
+      "Bank Savings Account Passbook",
+      "Active Mobile Number linked for Digital Payments / UPI"
+    ],
+    "documents_te": [
+      "సర్టిఫికేట్ ఆఫ్ వెండింగ్ (CoV) / మున్సిపల్ వెండర్ ఐడీ లేదా సిఫార్సు లేఖ (LoR)",
+      "గుర్తింపు మరియు పట్టణ చిరునామా రుజువు",
+      "బ్యాంక్ సేవింగ్స్ ఖాతా పాస్‌బుక్",
+      "డిజిటల్ చెల్లింపులు / UPI కోసం యాక్టివ్ మొబైల్ నంబర్"
+    ],
+    "official_url": "https://pmsvanidhi.mohua.gov.in/",
+    "source_url": "https://pmsvanidhi.mohua.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Second and third loan tranches are unlocked only after timely full repayment of the previous tranche.",
+    "name_hi": "पीएम स्ट्रीट वेंडर आत्मनिर्भर निधि (PM SVANidhi)",
+    "category_tag_hi": "शहरी आजीविका एवं ऋण",
+    "description_hi": "शहरी रेहड़ी-पटरी वालों को प्रगतिशील किस्तों में ₹50,000 तक का सस्ता बिना गारंटी कार्यशील पूंजी ऋण प्रदान करने वाली सूक्ष्म-ऋण सुविधा।",
+    "benefits_hi": [
+      "3 प्रगतिशील किस्तों में बिना गारंटी कार्यशील पूंजी ऋण: ₹10,000, ₹20,000, और ₹50,000",
+      "समय पर पुनर्भुगतान पर विक्रेता के बैंक खाते में सीधे 7% प्रति वर्ष ब्याज सब्सिडी",
+      "प्रति वर्ष ₹1,200 तक डिजिटल भुगतान कैशबैक प्रोत्साहन"
+    ],
+    "documents_hi": [
+      "वेंडिंग प्रमाण पत्र (CoV) / ULB स्ट्रीट वेंडर आईडी या अनुशंसा पत्र (LoR)",
+      "पहचान और शहरी पता प्रमाण",
+      "बैंक बचत खाता पासबुक",
+      "डिजिटल भुगतान / UPI से जुड़ा सक्रिय मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "name_te": "ప్రధానమంత్రి ముద్రా యోజన (PMMY)",
+    "category_tag": "Micro-Enterprise & Credit",
+    "category_tag_te": "చిరు వ్యాపార రుణాలు",
+    "region": "All India",
+    "description": "Collateral-free institutional business loans up to ₹20 lakh for non-corporate, non-farm small/micro enterprises, shopkeepers, artisans, and allied agricultural activities.",
+    "description_te": "చిరు వ్యాపారులు, స్వయం ఉపాధిదారులు మరియు సూక్ష్మ పరిశ్రమలకు ఎటువంటి హామీ లేకుండా ₹20 లక్షల వరకు వ్యాపార రుణాలు అందించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "occupation": [
+        "Self-Employed",
+        "Unemployed",
+        "Farmer"
+      ],
+      "manual_verification_notes": [
+        "Applicant must have a viable non-farm income-generating business plan (manufacturing, trading, services, or allied agri activities).",
+        "Applicant must not be a defaulter to any bank or financial institution."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు ఆదాయాన్ని ఇచ్చే సూక్ష్మ వ్యాపార, సేవా లేదా ఉత్పత్తి ప్రణాళిక ఉండాలి.",
+        "గతంలో ఏ బ్యాంకులోనూ రుణ బకాయిదారుగా (డిఫాల్టర్) ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास एक व्यवहार्य गैर-कृषि आय-सृजन व्यवसाय योजना होनी चाहिए।",
+        "आवेदक किसी भी बैंक या वित्तीय संस्थान का डिफॉल्टर नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Collateral-free loans across four categories: Shishu (up to ₹50,000), Kishore (₹50,001–₹5 lakh), Tarun (₹5–₹10 lakh), and Tarun Plus (₹10–₹20 lakh for repeat borrowers)",
+      "Covered under Credit Guarantee Fund for Micro Units (CGFMU) with no third-party collateral required",
+      "Mudra Debit Card issued for working capital convenience"
+    ],
+    "benefits_te": [
+      "శిశు (₹50,000 వరకు), కిశోర్ (₹5 లక్షల వరకు), తరుణ్ (₹10 లక్షల వరకు), తరుణ్ ప్లస్ (₹20 లక్షల వరకు) హామీ లేని రుణాలు",
+      "థర్డ్-పార్టీ ఆస్తి హామీ అవసరం లేకుండా CGFMU క్రెడిట్ గ్యారంటీ కవరేజీ",
+      "వ్యాపార అవసరాల కోసం ముద్రా డెబిట్ కార్డు సౌకర్యం"
+    ],
+    "documents": [
+      "Identity & Address Proof (Voter ID / Driving License / PAN Card)",
+      "Business Plan / Project Report & Machinery/Stock Quotations",
+      "Proof of Business Address / Trade License / Udyam Registration (if existing)",
+      "Last 6 Months Bank Statement",
+      "Passport-size Photographs & Caste Certificate (if SC/ST/OBC)"
+    ],
+    "documents_te": [
+      "గుర్తింపు మరియు చిరునామా రుజువు (ఓటర్ ఐడీ / పాన్ కార్డు)",
+      "వ్యాపార ప్రణాళిక (ప్రాజెక్ట్ రిపోర్ట్) మరియు కొటేషన్లు",
+      "వ్యాపార స్థల రుజువు / ట్రేడ్ లైసెన్స్ / ఉద్యమ్ రిజిస్ట్రేషన్",
+      "గత 6 నెలల బ్యాంక్ ఖాతా స్టేట్‌మెంట్",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు"
+    ],
+    "official_url": "https://www.mudra.org.in/",
+    "source_url": "https://www.jansamarth.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Tarun Plus (₹10–₹20 lakh) is available exclusively to entrepreneurs who availed and successfully repaid previous Tarun loans.",
+    "name_hi": "प्रधानमंत्री मुद्रा योजना (PMMY)",
+    "category_tag_hi": "सूक्ष्म उद्यम एवं ऋण",
+    "description_hi": "गैर-कॉर्पोरेट, गैर-कृषि लघु/सूक्ष्म उद्यमों, दुकानदारों, कारीगरों और संबद्ध कृषि गतिविधियों के लिए ₹20 लाख तक का बिना गारंटी संस्थागत व्यावसायिक ऋण।",
+    "benefits_hi": [
+      "चार श्रेणियों में बिना गारंटी ऋण: शिशु (₹50,000 तक), किशोर (₹50,001–₹5 लाख), तरुण (₹5–₹10 लाख), और तरुण प्लस (₹10–₹20 लाख)",
+      "बिना किसी थर्ड-पार्टी कोलैटरल के CGFMU क्रेडिट गारंटी कवर",
+      "कार्यशील पूंजी सुविधा के लिए मुद्रा डेबिट कार्ड"
+    ],
+    "documents_hi": [
+      "पहचान और पता प्रमाण (वोटर आईडी / ड्राइविंग लाइसेंस / पैन कार्ड)",
+      "व्यवसाय योजना / प्रोजेक्ट रिपोर्ट और मशीनरी/स्टॉक कोटेशन",
+      "व्यावसायिक पते का प्रमाण / ट्रेड लाइसेंस / उद्यम पंजीकरण",
+      "पिछले 6 महीनों का बैंक स्टेटमेंट",
+      "पासपोर्ट फोटो और जाति प्रमाण पत्र (यदि SC/ST/OBC हो)"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+    "name_te": "ప్రధానమంత్రి కౌశల్ వికాస్ యోజన (PMKVY 4.0)",
+    "category_tag": "Skill Development & Youth",
+    "category_tag_te": "నైపుణ్యాభివృద్ధి & యువత",
+    "region": "All India",
+    "description": "Flagship skill certification and training scheme enabling Indian youth to take up industry-relevant short-term skill training and Recognition of Prior Learning (RPL) free of cost.",
+    "description_te": "భారతీయ యువతకు పరిశ్రమల అవసరాలకు తగిన స్వల్పకాలిక వృత్తి నైపుణ్య శిక్షణను ఉచితంగా అందించి, సర్టిఫికేషన్ మరియు ఉపాధి అవకాశాలు కల్పించే కేంద్ర పథకం.",
+    "eligibility_rules": {
+      "min_age": 15,
+      "max_age": 45,
+      "occupation": [
+        "Unemployed",
+        "Student",
+        "Daily Wage Worker",
+        "Self-Employed"
+      ],
+      "manual_verification_notes": [
+        "Open to unemployed youth, school/college dropouts, or workers seeking Recognition of Prior Learning (RPL).",
+        "Must enroll in an accredited Skill India Training Centre via Skill India Digital Hub."
+      ],
+      "manual_verification_notes_te": [
+        "నిరుద్యోగ యువత, చదువు మధ్యలో ఆపేసినవారు లేదా ముందస్తు నైపుణ్యం ఉన్న కార్మికులు అర్హులు.",
+        "స్కిల్ ఇండియా డిజిటల్ హబ్ ద్వారా గుర్తింపు పొందిన శిక్షణ కేంద్రంలో నమోదు కావాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "बेरोजगार युवाओं, स्कूल/कॉलेज छोड़ने वालों, या RPL चाहने वाले श्रमिकों के लिए खुला।",
+        "स्किल इंडिया डिजिटल हब के माध्यम से मान्यता प्राप्त प्रशिक्षण केंद्र में नामांकन आवश्यक।"
+      ]
+    },
+    "benefits": [
+      "100% free industry-aligned Short-Term Training (STT) and Recognition of Prior Learning (RPL)",
+      "Government-recognized Skill India Certificate boosting employability and Mudra loan eligibility",
+      "Placement assistance and career counselling through Kaushal Melas"
+    ],
+    "benefits_te": [
+      "పూర్తిగా ఉచితంగా పరిశ్రమ ఆధారిత స్వల్పకాలిక నైపుణ్య శిక్షణ (STT) మరియు RPL",
+      "ప్రభుత్వ గుర్తింపు పొందిన స్కిల్ ఇండియా సర్టిఫికేట్",
+      "కౌశల్ మేళాల ద్వారా ఉద్యోగ మరియు స్వయం ఉపాధి మార్గదర్శనం"
+    ],
+    "documents": [
+      "Identity & Age Proof (15–45 years)",
+      "Educational Qualification Certificates / Marksheets (as required by job role)",
+      "Bank Account Details (for DBT where applicable)",
+      "Passport-size Photographs & Active Mobile Number"
+    ],
+    "documents_te": [
+      "గుర్తింపు మరియు వయసు రుజువు (15–45 ఏళ్లు)",
+      "విద్యార్హత ధృవీకరణ పత్రాలు / మార్కుల మెమో",
+      "బ్యాంక్ ఖాతా వివరాలు",
+      "పాస్‌పోర్ట్ సైజు ఫోటోలు & యాక్టివ్ మొబైల్ నంబర్"
+    ],
+    "official_url": "https://www.skillindiadigital.gov.in/",
+    "source_url": "https://www.msde.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Specific educational prerequisites vary by sector skill council job role (NSQF level).",
+    "name_hi": "प्रधानमंत्री कौशल विकास योजना (PMKVY 4.0)",
+    "category_tag_hi": "कौशल विकास एवं युवा",
+    "description_hi": "भारतीय युवाओं को उद्योग-संबंधित अल्पकालिक कौशल प्रशिक्षण और पूर्व शिक्षण की मान्यता (RPL) नि:शुल्क प्राप्त करने में सक्षम बनाने वाली प्रमुख कौशल प्रमाणन योजना।",
+    "benefits_hi": [
+      "100% नि:शुल्क उद्योग-अनुकूल अल्पकालिक प्रशिक्षण (STT) और RPL",
+      "रोजगार क्षमता और मुद्रा ऋण पात्रता बढ़ाने वाला सरकार-मान्यता प्राप्त स्किल इंडिया प्रमाण पत्र",
+      "कौशल मेलों के माध्यम से प्लेसमेंट सहायता और करियर परामर्श"
+    ],
+    "documents_hi": [
+      "पहचान और आयु प्रमाण (15–45 वर्ष)",
+      "शैक्षणिक योग्यता प्रमाण पत्र / अंकतालिका",
+      "बैंक खाता विवरण (जहां DBT लागू हो)",
+      "पासपोर्ट आकार के फोटो और सक्रिय मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "name_te": "జాతీయ మెరిట్ కమ్ మీన్స్ స్కాలర్‌షిప్ పథకం (NMMSS)",
+    "category_tag": "Education & Scholarships",
+    "category_tag_te": "విద్య & స్కాలర్‌షిప్‌లు",
+    "region": "All India",
+    "description": "Central scholarship of ₹12,000 per year awarded to meritorious students from economically weaker sections studying in Classes 9 to 12 to prevent school dropouts after Class 8.",
+    "description_te": "ఆర్థికంగా వెనుకబడిన కుటుంబాలలోని ప్రతిభావంతులైన విద్యార్థులు 8వ తరగతి తర్వాత చదువు ఆపకుండా 9 నుండి 12వ తరగతి వరకు ఏటా ₹12,000 స్కాలర్‌షిప్ అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 12,
+      "max_age": 16,
+      "occupation": [
+        "Student"
+      ],
+      "max_income": 350000,
+      "manual_verification_notes": [
+        "Student must be studying as a regular student in a Government, Government-aided, or Local Body school.",
+        "Must qualify the State-level NMMS selection test in Class 8 with at least 55% marks in Class 7 (50% for SC/ST)."
+      ],
+      "manual_verification_notes_te": [
+        "విద్యార్థి ప్రభుత్వ, ఎయిడెడ్ లేదా స్థానిక సంస్థ పాఠశాలలో రెగ్యులర్ విద్యార్థిగా చదువుతూ ఉండాలి.",
+        "7వ తరగతిలో కనీసం 55% మార్కులు (SC/STకు 50%) ఉండి రాష్ట్ర స్థాయి NMMS పరీక్షలో ఉత్తీర్ణత సాధించాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र सरकारी, सरकारी सहायता प्राप्त या स्थानीय निकाय के स्कूल में नियमित छात्र होना चाहिए।",
+        "कक्षा 7 में कम से कम 55% अंकों (SC/ST के लिए 50%) के साथ कक्षा 8 की राज्य-स्तरीय NMMS चयन परीक्षा उत्तीर्ण करनी होगी।"
+      ]
+    },
+    "benefits": [
+      "Scholarship of ₹12,000 per annum (₹1,000/month) from Class 9 through Class 12",
+      "Disbursed directly into student's bank account via National Scholarship Portal (NSP) DBT"
+    ],
+    "benefits_te": [
+      "9వ తరగతి నుండి 12వ తరగతి వరకు సంవత్సరానికి ₹12,000 (నెలకు ₹1,000) స్కాలర్‌షిప్",
+      "నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (NSP) ద్వారా నేరుగా విద్యార్థి బ్యాంకు ఖాతాలో జమ"
+    ],
+    "documents": [
+      "Parental Annual Income Certificate (≤ ₹3,50,000)",
+      "Class 7 & Class 8 Marksheets / Promotion Certificate",
+      "NMMS Selection Test Merit Certificate",
+      "Bonafide Student Certificate from School",
+      "Student's Bank Passbook (DBT linked) & Caste Certificate (if applicable)"
+    ],
+    "documents_te": [
+      "తల్లిదండ్రుల వార్షిక ఆదాయ ధృవీకరణ పత్రం (≤ ₹3,50,000)",
+      "7వ & 8వ తరగతి మార్కుల మెమో",
+      "NMMS ఎంపిక పరీక్ష అర్హత సర్టిఫికేట్",
+      "పాఠశాల బోనఫైడ్ సర్టిఫికేట్",
+      "విద్యార్థి బ్యాంక్ పాస్‌బుక్ & కుల ధృవీకరణ పత్రం"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://dsel.education.gov.in/scheme/nmmss",
+    "last_verified": "2026-12-05",
+    "exceptions": "Students studying in Kendriya Vidyalayas, Jawahar Navodaya Vidyalayas, Sainik Schools, and private unaided schools are excluded.",
+    "name_hi": "राष्ट्रीय आय सह मेधा छात्रवृत्ति योजना (NMMSS)",
+    "category_tag_hi": "शिक्षा एवं छात्रवृत्ति",
+    "description_hi": "कक्षा 8 के बाद स्कूल छोड़ने से रोकने के लिए आर्थिक रूप से कमजोर वर्गों के मेधावी छात्रों को कक्षा 9 से 12 तक ₹12,000 प्रति वर्ष की केंद्रीय छात्रवृत्ति।",
+    "benefits_hi": [
+      "कक्षा 9 से कक्षा 12 तक ₹12,000 प्रति वर्ष (₹1,000/माह) की छात्रवृत्ति",
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) DBT के माध्यम से सीधे छात्र के बैंक खाते में वितरण"
+    ],
+    "documents_hi": [
+      "माता-पिता का वार्षिक आय प्रमाण पत्र (≤ ₹3,50,000)",
+      "कक्षा 7 और कक्षा 8 की अंकतालिका / पदोन्नति प्रमाण पत्र",
+      "NMMS चयन परीक्षा योग्यता प्रमाण पत्र",
+      "स्कूल से बोनाफाइड छात्र प्रमाण पत्र",
+      "छात्र की बैंक पासबुक (DBT लिंक्ड) और जाति प्रमाण पत्र (यदि लागू हो)"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "PM-USP Central Sector Scheme of Scholarship for College Students",
+    "name_te": "పీఎం-యూఎస్‌పీ సెంట్రల్ సెక్టార్ కళాశాల విద్యార్థుల స్కాలర్‌షిప్",
+    "category_tag": "Education & Scholarships",
+    "category_tag_te": "విద్య & స్కాలర్‌షిప్‌లు",
+    "region": "All India",
+    "description": "Merit-cum-means scholarship for meritorious students from families with annual income up to ₹4.5 lakh pursuing regular undergraduate and postgraduate degrees.",
+    "description_te": "వార్షిక కుటుంబ ఆదాయం ₹4.5 లక్షల లోపు ఉండి, 12వ తరగతిలో ఉత్తమ మార్కులు సాధించిన కళాశాల/విశ్వవిద్యాలయ విద్యార్థులకు అందించే కేంద్ర స్కాలర్‌షిప్.",
+    "eligibility_rules": {
+      "min_age": 17,
+      "max_age": 25,
+      "occupation": [
+        "Student"
+      ],
+      "max_income": 450000,
+      "manual_verification_notes": [
+        "Student must be above the 80th percentile of successful candidates in Class 12 Board Examination.",
+        "Must be pursuing a regular degree course (not correspondence/distance/diploma) and not availing any other scholarship."
+      ],
+      "manual_verification_notes_te": [
+        "12వ తరగతి బోర్డు పరీక్షలో కనీసం 80వ పర్సంటైల్ పైన మార్కులు సాధించి ఉండాలి.",
+        "రెగ్యులర్ డిగ్రీ/పీజీ కోర్సు చదువుతూ మరే ఇతర స్కాలర్‌షిప్ పొందుతూ ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र कक्षा 12 बोर्ड परीक्षा में सफल उम्मीदवारों के 80वें पर्सेंटाइल से ऊपर होना चाहिए।",
+        "नियमित डिग्री कोर्स में होना चाहिए और कोई अन्य छात्रवृत्ति नहीं लेनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹12,000 per annum at Graduation level (first 3 years)",
+      "₹20,000 per annum at Postgraduate level (and 4th/5th year of professional courses)",
+      "Direct DBT transfer through the National Scholarship Portal (NSP)"
+    ],
+    "benefits_te": [
+      "డిగ్రీ స్థాయిలో (మొదటి 3 ఏళ్లు) సంవత్సరానికి ₹12,000 స్కాలర్‌షిప్",
+      "పీజీ మరియు ప్రొఫెషనల్ కోర్సుల 4వ/5వ సంవత్సరాల్లో ఏటా ₹20,000 స్కాలర్‌షిప్",
+      "నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (NSP) ద్వారా నేరుగా DBT జమ"
+    ],
+    "documents": [
+      "Class 12 / Intermediate Board Marksheet",
+      "Parental Annual Income Certificate (≤ ₹4,50,000)",
+      "College Bonafide Certificate & Current Fee Receipt",
+      "Student Bank Passbook (DBT seeded)",
+      "Caste / Disability Certificate (if claiming reservation quota)"
+    ],
+    "documents_te": [
+      "12వ తరగతి / ఇంటర్మీడియట్ మార్కుల మెమో",
+      "తల్లిదండ్రుల ఆదాయ ధృవీకరణ పత్రం (≤ ₹4,50,000)",
+      "కళాశాల బోనఫైడ్ సర్టిఫికేట్ & ఫీజు రసీదు",
+      "విద్యార్థి బ్యాంక్ పాస్‌బుక్",
+      "కుల / వైకల్య ధృవీకరణ పత్రం (అవసరమైతే)"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://www.education.gov.in/scholarships-education-loan-0",
+    "last_verified": "2026-12-05",
+    "exceptions": "Renewal requires minimum 50% marks and 75% attendance in each subsequent academic year.",
+    "name_hi": "पीएम-यूएसपी केंद्रीय क्षेत्र कॉलेज छात्रवृत्ति योजना (CSSS)",
+    "category_tag_hi": "शिक्षा एवं छात्रवृत्ति",
+    "description_hi": "₹4.5 लाख तक की वार्षिक आय वाले परिवारों के नियमित स्नातक और स्नातकोत्तर डिग्री करने वाले मेधावी छात्रों के लिए मेरिट-कम-मीन्स छात्रवृत्ति।",
+    "benefits_hi": [
+      "स्नातक स्तर पर ₹12,000 प्रति वर्ष (पहले 3 वर्ष)",
+      "स्नातकोत्तर स्तर (और व्यावसायिक पाठ्यक्रमों के 4/5वें वर्ष) पर ₹20,000 प्रति वर्ष",
+      "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) के माध्यम से सीधा DBT हस्तांतरण"
+    ],
+    "documents_hi": [
+      "कक्षा 12 / इंटरमीडिएट बोर्ड की अंकतालिका",
+      "माता-पिता का वार्षिक आय प्रमाण पत्र (≤ ₹4,50,000)",
+      "कॉलेज बोनाफाइड प्रमाण पत्र और वर्तमान शुल्क रसीद",
+      "छात्र बैंक पासबुक (DBT सीडेड)",
+      "जाति / विकलांगता प्रमाण पत्र (यदि आरक्षण कोटे का दावा कर रहे हैं)"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Post-Matric Scholarship for SC Students (Central Scheme)",
+    "name_te": "SC విద్యార్థులకు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (కేంద్ర పథకం)",
+    "category_tag": "SC Welfare & Education",
+    "category_tag_te": "SC సంక్షేమం & విద్య",
+    "region": "All India",
+    "description": "Centrally sponsored scholarship covering compulsory tuition fees and monthly maintenance allowance for Scheduled Caste students pursuing Class 11 to PhD studies.",
+    "description_te": "11వ తరగతి నుండి పీహెచ్‌డీ వరకు చదువుతున్న షెడ్యూల్డ్ కులాల (SC) విద్యార్థులకు ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ మరియు నిర్వహణ భత్యం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 15,
+      "occupation": [
+        "Student"
+      ],
+      "category": [
+        "SC"
+      ],
+      "max_income": 250000,
+      "manual_verification_notes": [
+        "Student must belong to Scheduled Caste (SC) category and be enrolled in a recognized post-matriculation course.",
+        "Parents'/guardians' annual income from all sources must not exceed ₹2,50,000."
+      ],
+      "manual_verification_notes_te": [
+        "విద్యార్థి SC వర్గానికి చెంది, గుర్తింపు పొందిన పోస్ట్-మెట్రిక్ కోర్సులో చదువుతూ ఉండాలి.",
+        "తల్లిదండ్రుల వార్షిక ఆదాయం ₹2,50,000 మించకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र अनुसूचित जाति (SC) श्रेणी का होना चाहिए और मान्यता प्राप्त पोस्ट-मैट्रिक पाठ्यक्रम में नामांकित होना चाहिए।",
+        "सभी स्रोतों से माता-पिता की वार्षिक आय ₹2,50,000 से अधिक नहीं होनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Full reimbursement of compulsory non-refundable tuition and institutional fees",
+      "Annual academic/maintenance allowance ranging from ₹2,500 to ₹13,500 depending on course group and hosteller/day-scholar status"
+    ],
+    "benefits_te": [
+      "తప్పనిసరి ట్యూషన్ మరియు సంస్థాగత ఫీజుల పూర్తి రీయింబర్స్‌మెంట్",
+      "కోర్సు మరియు హాస్టల్/డే-స్కాలర్ స్థితి ఆధారంగా ఏటా ₹2,500 నుండి ₹13,500 వరకు భత్యం"
+    ],
+    "documents": [
+      "SC Caste Certificate issued by Competent Authority",
+      "Parental Annual Income Certificate (≤ ₹2,50,000)",
+      "Previous Academic Year Marksheet & Admission Receipt",
+      "Institution Bonafide & Hostel Certificate (if hosteller)",
+      "Student's Aadhaar-seeded Bank Passbook"
+    ],
+    "documents_te": [
+      "అధికారిక SC కుల ధృవీకరణ పత్రం",
+      "తల్లిదండ్రుల వార్షిక ఆదాయ ధృవీకరణ పత్రం (≤ ₹2,50,000)",
+      "గత సంవత్సరం మార్కుల మెమో & అడ్మిషన్ రసీదు",
+      "కళాశాల బోనఫైడ్ & హాస్టల్ ధృవీకరణ పత్రం",
+      "విద్యార్థి బ్యాంక్ పాస్‌బుక్"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://socialjustice.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Applications are processed through respective State/UT portals (e.g., Telangana ePASS) or NSP.",
+    "name_hi": "अनुसूचित जाति (SC) के छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति (केंद्रीय योजना)",
+    "category_tag_hi": "SC कल्याण एवं शिक्षा",
+    "description_hi": "कक्षा 11 से पीएचडी तक की पढ़ाई करने वाले अनुसूचित जाति के छात्रों के लिए अनिवार्य ट्यूशन फीस और मासिक रखरखाव भत्ता कवर करने वाली केंद्र प्रायोजित छात्रवृत्ति।",
+    "benefits_hi": [
+      "अनिवार्य गैर-वापसी योग्य ट्यूशन और संस्थागत शुल्क की पूर्ण प्रतिपूर्ति",
+      "पाठ्यक्रम समूह और हॉस्टल/डे-स्कॉलर स्थिति के आधार पर ₹2,500 से ₹13,500 वार्षिक भत्ता"
+    ],
+    "documents_hi": [
+      "सक्षम प्राधिकारी द्वारा जारी SC जाति प्रमाण पत्र",
+      "माता-पिता का वार्षिक आय प्रमाण पत्र (≤ ₹2,50,000)",
+      "पिछले शैक्षणिक वर्ष की अंकतालिका और प्रवेश रसीद",
+      "संस्थान बोनाफाइड और छात्रावास प्रमाण पत्र (यदि हॉस्टल में हों)",
+      "छात्र की आधार-सीडेड बैंक पासबुक"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Post-Matric Scholarship for ST Students (Central Scheme)",
+    "name_te": "ST విద్యార్థులకు పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (కేంద్ర పథకం)",
+    "category_tag": "ST Welfare & Education",
+    "category_tag_te": "ST సంక్షేమం & విద్య",
+    "region": "All India",
+    "description": "Ministry of Tribal Affairs scholarship providing tuition fee reimbursement and study allowance for Scheduled Tribe students pursuing Class 11 through doctoral courses.",
+    "description_te": "11వ తరగతి నుండి ఉన్నత విద్య వరకు చదువుతున్న షెడ్యూల్డ్ తెగల (ST) విద్యార్థులకు ట్యూషన్ ఫీజు మరియు చదువు భత్యం అందించే కేంద్ర గిరిజన సంక్షేమ పథకం.",
+    "eligibility_rules": {
+      "min_age": 15,
+      "occupation": [
+        "Student"
+      ],
+      "category": [
+        "ST"
+      ],
+      "max_income": 250000,
+      "manual_verification_notes": [
+        "Student must belong to a notified Scheduled Tribe (ST) and pursue recognized post-matriculation studies.",
+        "Annual family income must not exceed ₹2,50,000."
+      ],
+      "manual_verification_notes_te": [
+        "విద్యార్థి ST వర్గానికి చెంది, గుర్తింపు పొందిన పోస్ట్-మెట్రిక్ కోర్సులో చదువుతూ ఉండాలి.",
+        "కుటుంబ వార్షిక ఆదాయం ₹2,50,000 లోపు ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र अधिसूचित अनुसूचित जनजाति (ST) से संबंधित होना चाहिए और मान्यता प्राप्त पोस्ट-मैट्रिक अध्ययन कर रहा हो।",
+        "वार्षिक पारिवारिक आय ₹2,50,000 से अधिक नहीं होनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Reimbursement of compulsory non-refundable tuition and examination fees",
+      "Monthly maintenance allowance, book bank grant, and disability reader allowance where applicable"
+    ],
+    "benefits_te": [
+      "తప్పనిసరి ట్యూషన్ మరియు పరీక్షా ఫీజుల రీయింబర్స్‌మెంట్",
+      "నెలవారీ నిర్వహణ భత్యం, పుస్తకాల గ్రాంట్ మరియు అర్హులకు ప్రత్యేక భత్యం"
+    ],
+    "documents": [
+      "ST Tribe Certificate issued by Tehsildar / Competent Authority",
+      "Family Annual Income Certificate (≤ ₹2,50,000)",
+      "Previous Exam Pass Marksheet & Fee Receipt",
+      "College Bonafide Certificate",
+      "Student's Bank Passbook (DBT linked)"
+    ],
+    "documents_te": [
+      "తహసీల్దార్ జారీ చేసిన ST కుల ధృవీకరణ పత్రం",
+      "కుటుంబ వార్షిక ఆదాయ ధృవీకరణ పత్రం (≤ ₹2,50,000)",
+      "గత పరీక్ష మార్కుల మెమో & ఫీజు రసీదు",
+      "కళాశాల బోనఫైడ్ సర్టిఫికేట్",
+      "విద్యార్థి బ్యాంక్ పాస్‌బుక్"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://tribal.nic.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Administered via State scholarship portals (like Telangana ePASS) and NSP; cannot be combined with another full central scholarship.",
+    "name_hi": "अनुसूचित जनजाति (ST) के छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति (केंद्रीय योजना)",
+    "category_tag_hi": "ST कल्याण एवं शिक्षा",
+    "description_hi": "कक्षा 11 से डॉक्टरेट पाठ्यक्रमों तक अनुसूचित जनजाति के छात्रों को ट्यूशन शुल्क प्रतिपूर्ति और अध्ययन भत्ता प्रदान करने वाली जनजातीय कार्य मंत्रालय की छात्रवृत्ति।",
+    "benefits_hi": [
+      "अनिवार्य गैर-वापसी योग्य ट्यूशन और परीक्षा शुल्क की प्रतिपूर्ति",
+      "मासिक रखरखाव भत्ता, पुस्तक बैंक अनुदान और लागू होने पर विकलांगता रीडर भत्ता"
+    ],
+    "documents_hi": [
+      "तहसीलदार / सक्षम प्राधिकारी द्वारा जारी ST जनजाति प्रमाण पत्र",
+      "पारिवारिक वार्षिक आय प्रमाण पत्र (≤ ₹2,50,000)",
+      "पिछली परीक्षा उत्तीर्ण अंकतालिका और शुल्क रसीद",
+      "कॉलेज बोनाफाइड प्रमाण पत्र",
+      "छात्र की बैंक पासबुक (DBT लिंक्ड)"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "PM-YASASVI Post-Matric Scholarship (OBC / EBC / DNT Students)",
+    "name_te": "పీఎం-యశస్వి పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (OBC / EBC విద్యార్థులు)",
+    "category_tag": "OBC & EWS Education",
+    "category_tag_te": "OBC & EWS విద్య",
+    "region": "All India",
+    "description": "Central scholarship scheme supporting OBC, Economically Backward Class (EBC/EWS), and DNT students pursuing post-matriculation education.",
+    "description_te": "పోస్ట్-మెట్రిక్ (ఇంటర్, డిగ్రీ, పీజీ, ప్రొఫెషనల్) చదువుతున్న OBC మరియు ఆర్థికంగా వెనుకబడిన (EBC/EWS) విద్యార్థులకు ఆర్థిక సహాయం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 15,
+      "occupation": [
+        "Student"
+      ],
+      "category": [
+        "OBC",
+        "EWS"
+      ],
+      "max_income": 250000,
+      "manual_verification_notes": [
+        "Student must belong to OBC, EBC/EWS, or De-notified/Nomadic Tribe (DNT) and study in a recognized institution.",
+        "Annual parental income must not exceed ₹2,50,000."
+      ],
+      "manual_verification_notes_te": [
+        "విద్యార్థి OBC, EBC/EWS లేదా DNT వర్గానికి చెంది గుర్తింపు పొందిన సంస్థలో చదువుతూ ఉండాలి.",
+        "తల్లిదండ్రుల వార్షిక ఆదాయం ₹2,50,000 లోపు ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र OBC, EBC/EWS, या विमुक्त/घुमंतू जनजाति (DNT) से संबंधित होना चाहिए।",
+        "माता-पिता की वार्षिक आय ₹2,50,000 से अधिक नहीं होनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "Academic allowance of ₹5,000 to ₹20,000 per annum depending on course level and institution",
+      "Supports tuition and study expenses via DBT"
+    ],
+    "benefits_te": [
+      "కోర్సు స్థాయి ఆధారంగా సంవత్సరానికి ₹5,000 నుండి ₹20,000 వరకు విద్యా భత్యం",
+      "DBT ద్వారా నేరుగా బ్యాంకు ఖాతాలో ట్యూషన్ & చదువు ఖర్చుల సహాయం"
+    ],
+    "documents": [
+      "OBC / EBC / EWS Certificate from Revenue Authority",
+      "Parental Income Certificate (≤ ₹2,50,000)",
+      "Previous Academic Marksheet & Admission Proof",
+      "Institution Bonafide Certificate",
+      "Student Bank Passbook (DBT linked)"
+    ],
+    "documents_te": [
+      "రెవెన్యూ అధికారి జారీ చేసిన OBC / EBC / EWS ధృవీకరణ పత్రం",
+      "తల్లిదండ్రుల ఆదాయ ధృవీకరణ పత్రం (≤ ₹2,50,000)",
+      "గత విద్యార్హత మార్కుల మెమో & ప్రవేశ రుజువు",
+      "విద్యా సంస్థ బోనఫైడ్ సర్టిఫికేట్",
+      "విద్యార్థి బ్యాంక్ పాస్‌బుక్"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://socialjustice.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Disbursed through State portals or NSP as per state-level allocation.",
+    "name_hi": "पीएम-यशस्वी पोस्ट-मैट्रिक छात्रवृत्ति (OBC / EBC / DNT छात्र)",
+    "category_tag_hi": "OBC एवं EWS शिक्षा",
+    "description_hi": "पोस्ट-मैट्रिक शिक्षा प्राप्त कर रहे OBC, आर्थिक रूप से पिछड़े वर्ग (EBC/EWS), और DNT छात्रों का समर्थन करने वाली केंद्रीय छात्रवृत्ति योजना।",
+    "benefits_hi": [
+      "पाठ्यक्रम स्तर और संस्थान के आधार पर ₹5,000 से ₹20,000 प्रति वर्ष शैक्षणिक भत्ता",
+      "DBT के माध्यम से ट्यूशन और अध्ययन खर्च में सहायता"
+    ],
+    "documents_hi": [
+      "राजस्व प्राधिकारी से OBC / EBC / EWS प्रमाण पत्र",
+      "माता-पिता का आय प्रमाण पत्र (≤ ₹2,50,000)",
+      "पिछली शैक्षणिक अंकतालिका और प्रवेश प्रमाण",
+      "संस्थान बोनाफाइड प्रमाण पत्र",
+      "छात्र बैंक पासबुक (DBT लिंक्ड)"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "AICTE Pragati Scholarship for Girl Students",
+    "name_te": "బాలికల కోసం AICTE ప్రగతి స్కాలర్‌షిప్ పథకం",
+    "category_tag": "Women Technical Education",
+    "category_tag_te": "మహిళా సాంకేతిక విద్య",
+    "region": "All India",
+    "description": "AICTE scholarship providing ₹50,000 per annum to girl students admitted to the first year of Degree or Diploma technical courses (Engineering/Pharmacy/Architecture/etc.).",
+    "description_te": "AICTE గుర్తింపు పొందిన డిగ్రీ లేదా డిప్లొమా సాంకేతిక కోర్సుల్లో మొదటి సంవత్సరం చేరిన విద్యార్థినులకు ఏటా ₹50,000 అందించే స్కాలర్‌షిప్.",
+    "eligibility_rules": {
+      "min_age": 16,
+      "gender": [
+        "Female"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "max_income": 800000,
+      "manual_verification_notes": [
+        "Must be admitted to 1st year (or 2nd year via lateral entry) of an AICTE-approved Technical Degree/Diploma institution.",
+        "Maximum of two girl children per family are eligible."
+      ],
+      "manual_verification_notes_te": [
+        "AICTE గుర్తింపు పొందిన సాంకేతిక డిగ్రీ లేదా డిప్లొమా కళాశాలలో 1వ సంవత్సరం (లేదా లేటరల్ ఎంట్రీ) చేరి ఉండాలి.",
+        "కుటుంబంలో గరిష్టంగా ఇద్దరు ఆడపిల్లలకు మాత్రమే వర్తిస్తుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "AICTE-अनुमोदित तकनीकी डिग्री/डिप्लोमा संस्थान के प्रथम वर्ष (या लेटरल एंट्री द्वारा द्वितीय वर्ष) में प्रवेश होना चाहिए।",
+        "प्रति परिवार अधिकतम दो बालिकाएं पात्र हैं।"
+      ]
+    },
+    "benefits": [
+      "₹50,000 per annum for every year of study (up to 4 years for Degree, 3 years for Diploma) as a lump-sum grant",
+      "Covers tuition fees, laptop/equipment, books, and software expenses"
+    ],
+    "benefits_te": [
+      "కోర్సు పూర్తయ్యే వరకు ప్రతి సంవత్సరం ₹50,000 ఏకమొత్తం స్కాలర్‌షిప్",
+      "ట్యూషన్ ఫీజు, ల్యాప్‌టాప్, పుస్తకాలు మరియు ఇతర విద్యా అవసరాలకు ఉపయోగపడుతుంది"
+    ],
+    "documents": [
+      "Class 10 & Class 12 / ITI Marksheets",
+      "AICTE Institution Admission Letter & Fee Receipt",
+      "Annual Family Income Certificate (≤ ₹8,00,000)",
+      "Parent Declaration (confirming max two girl child limit)",
+      "Student's Bank Account Passbook"
+    ],
+    "documents_te": [
+      "10వ & 12వ తరగతి / ITI మార్కుల మెమోలు",
+      "AICTE కళాశాల అడ్మిషన్ లెటర్ & ఫీజు రసీదు",
+      "కుటుంబ వార్షిక ఆదాయ ధృవీకరణ పత్రం (≤ ₹8,00,000)",
+      "తల్లిదండ్రుల డిక్లరేషన్ పత్రం",
+      "విద్యార్థిని బ్యాంక్ ఖాతా పాస్‌బుక్"
+    ],
+    "official_url": "https://scholarships.gov.in/",
+    "source_url": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+    "last_verified": "2026-12-05",
+    "exceptions": "Selection is merit-based on qualifying exam marks within State/UT slots (except specified North-East/UTs where all eligible applicants receive it).",
+    "name_hi": "छात्राओं के लिए AICTE प्रगति छात्रवृत्ति",
+    "category_tag_hi": "महिला तकनीकी शिक्षा",
+    "description_hi": "डिग्री या डिप्लोमा तकनीकी पाठ्यक्रमों (इंजीनियरिंग/फार्मेसी/आर्किटेक्चर) के प्रथम वर्ष में प्रवेश लेने वाली छात्राओं को प्रति वर्ष ₹50,000 प्रदान करने वाली AICTE छात्रवृत्ति।",
+    "benefits_hi": [
+      "एकमुश्त अनुदान के रूप में अध्ययन के प्रत्येक वर्ष के लिए ₹50,000 प्रति वर्ष (डिग्री के लिए 4 वर्ष, डिप्लोमा के लिए 3 वर्ष)",
+      "ट्यूशन फीस, लैपटॉप/उपकरण, किताबें और सॉफ्टवेयर खर्चों को कवर करता है"
+    ],
+    "documents_hi": [
+      "कक्षा 10 और कक्षा 12 / ITI अंकतालिकाएं",
+      "AICTE संस्थान प्रवेश पत्र और शुल्क रसीद",
+      "वार्षिक पारिवारिक आय प्रमाण पत्र (≤ ₹8,00,000)",
+      "अभिभावक घोषणा पत्र (अधिकतम दो बालिकाओं की सीमा की पुष्टि)",
+      "छात्रा की बैंक खाता पासबुक"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "name_te": "ప్రధానమంత్రి జీవన్ జ్యోతి బీమా యోజన (PMJJBY)",
+    "category_tag": "Life Insurance",
+    "category_tag_te": "జీవిత బీమా",
+    "region": "All India",
+    "description": "Low-cost government-backed one-year renewable life insurance scheme providing ₹2 lakh life cover on death due to any reason for an annual premium of ₹436.",
+    "description_te": "సంవత్సరానికి కేవలం ₹436 ప్రీమియంతో ఏ కారణం చేతనైనా మరణం సంభవిస్తే ₹2 లక్షల జీవిత బీమా రక్షణ కల్పించే కేంద్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 50,
+      "manual_verification_notes": [
+        "Applicant must have an individual savings bank or post office account with auto-debit consent.",
+        "Once enrolled before age 50, coverage can continue up to age 55 with regular annual premium payment."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు ఆటో-డెబిట్ సదుపాయంతో వ్యక్తిగత బ్యాంకు లేదా పోస్ట్ ఆఫీస్ సేవింగ్స్ ఖాతా ఉండాలి.",
+        "50 ఏళ్లలోపు చేరితే 55 ఏళ్ల వరకు కవరేజీ కొనసాగించవచ్చు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास ऑटो-डेबिट सहमति के साथ व्यक्तिगत बचत बैंक या डाकघर खाता होना चाहिए।",
+        "50 वर्ष से पहले नामांकन के बाद नियमित प्रीमियम भुगतान के साथ 55 वर्ष तक कवर जारी रह सकता है।"
+      ]
+    },
+    "benefits": [
+      "₹2,00,000 life insurance payout to nominee on death due to any cause (natural or accidental)",
+      "Affordable annual premium of ₹436 auto-debited yearly (renewable up to age 55)"
+    ],
+    "benefits_te": [
+      "సహజ లేదా ప్రమాద మరణం సంభవించినప్పుడు నామినీకి ₹2,00,000 జీవిత బీమా పరిహారం",
+      "సంవత్సరానికి ₹436 అతి తక్కువ ప్రీమియం ఆటో-డెబిట్ ద్వారా చెల్లింపు"
+    ],
+    "documents": [
+      "Savings Bank / Post Office Account Details",
+      "PMJJBY Consent-cum-Declaration Form",
+      "Identity & Age Proof (18–50 years)",
+      "Nominee Name & Relationship Details"
+    ],
+    "documents_te": [
+      "సేవింగ్స్ బ్యాంక్ / పోస్ట్ ఆఫీస్ ఖాతా వివరాలు",
+      "PMJJBY అంగీకార మరియు డిక్లరేషన్ ఫారం",
+      "గుర్తింపు మరియు వయసు రుజువు (18–50 ఏళ్లు)",
+      "నామినీ పేరు మరియు బంధుత్వ వివరాలు"
+    ],
+    "official_url": "https://jansuraksha.gov.in/",
+    "source_url": "https://financialservices.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "30-day lien period applies from initial enrollment for non-accidental death claims.",
+    "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)",
+    "category_tag_hi": "जीवन बीमा",
+    "description_hi": "₹436 के वार्षिक प्रीमियम पर किसी भी कारण से मृत्यु होने पर ₹2 लाख का जीवन बीमा कवर प्रदान करने वाली कम लागत वाली एक वर्षीय नवीकरणीय जीवन बीमा योजना।",
+    "benefits_hi": [
+      "किसी भी कारण (प्राकृतिक या आकस्मिक) से मृत्यु होने पर नामांकित व्यक्ति को ₹2,00,000 जीवन बीमा भुगतान",
+      "सालाना ऑटो-डेबिट होने वाला ₹436 का किफायती वार्षिक प्रीमियम"
+    ],
+    "documents_hi": [
+      "बचत बैंक / डाकघर खाता विवरण",
+      "PMJJBY सहमति-सह-घोषणा फॉर्म",
+      "पहचान और आयु प्रमाण (18–50 वर्ष)",
+      "नामांकित व्यक्ति का नाम और संबंध विवरण"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "name_te": "ప్రధానమంత్రి సురక్ష బీమా యోజన (PMSBY)",
+    "category_tag": "Accident Insurance",
+    "category_tag_te": "ప్రమాద బీమా",
+    "region": "All India",
+    "description": "Ultra-affordable personal accident insurance scheme providing ₹2 lakh cover for accidental death or full disability at just ₹20 per year.",
+    "description_te": "సంవత్సరానికి కేవలం ₹20 ప్రీమియంతో ప్రమాదవశాత్తు మరణం లేదా శాశ్వత అంగవైకల్యానికి ₹2 లక్షల బీమా కవరేజీ అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 70,
+      "manual_verification_notes": [
+        "Applicant must hold a savings bank or post office account with auto-debit consent.",
+        "Covers accidental death and permanent total/partial disability."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు ఆటో-డెబిట్ సమ్మతితో సేవింగ్స్ బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ ఖాతా ఉండాలి.",
+        "ప్రమాద మరణం మరియు శాశ్వత వైకల్యానికి వర్తిస్తుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास ऑटो-डेबिट सहमति के साथ बचत बैंक या डाकघर खाता होना चाहिए।",
+        "आकस्मिक मृत्यु और स्थायी पूर्ण/आंशिक विकलांगता को कवर करता है।"
+      ]
+    },
+    "benefits": [
+      "₹2,00,000 payout on accidental death or total permanent disability (loss of both eyes/limbs)",
+      "₹1,00,000 payout on permanent partial disability (loss of one eye or one limb)",
+      "Annual premium of only ₹20 per year"
+    ],
+    "benefits_te": [
+      "ప్రమాదవశాత్తు మరణం లేదా పూర్తి శాశ్వత వైకల్యానికి ₹2,00,000 బీమా పరిహారం",
+      "పాక్షిక శాశ్వత వైకల్యానికి ₹1,00,000 బీమా పరిహారం",
+      "సంవత్సరానికి కేవలం ₹20 నామమాత్రపు ప్రీమియం"
+    ],
+    "documents": [
+      "Savings Bank / Post Office Account Details",
+      "PMSBY Enrolment & Auto-Debit Consent Form",
+      "Identity & Age Proof (18–70 years)",
+      "Nominee Details"
+    ],
+    "documents_te": [
+      "సేవింగ్స్ బ్యాంక్ / పోస్ట్ ఆఫీస్ ఖాతా వివరాలు",
+      "PMSBY నమోదు మరియు ఆటో-డెబిట్ ఫారం",
+      "గుర్తింపు మరియు వయసు రుజువు (18–70 ఏళ్లు)",
+      "నామినీ వివరాలు"
+    ],
+    "official_url": "https://jansuraksha.gov.in/",
+    "source_url": "https://financialservices.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Covers accidental death/disability only; natural deaths are not covered (use PMJJBY for life cover).",
+    "name_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)",
+    "category_tag_hi": "दुर्घटना बीमा",
+    "description_hi": "केवल ₹20 प्रति वर्ष के प्रीमियम पर आकस्मिक मृत्यु या पूर्ण विकलांगता के लिए ₹2 लाख का कवर प्रदान करने वाली अत्यंत किफायती व्यक्तिगत दुर्घटना बीमा योजना।",
+    "benefits_hi": [
+      "आकस्मिक मृत्यु या पूर्ण स्थायी विकलांगता पर ₹2,00,000 का भुगतान",
+      "स्थायी आंशिक विकलांगता पर ₹1,00,000 का भुगतान",
+      "प्रति वर्ष केवल ₹20 का वार्षिक प्रीमियम"
+    ],
+    "documents_hi": [
+      "बचत बैंक / डाकघर खाता विवरण",
+      "PMSBY नामांकन और ऑटो-डेबिट सहमति फॉर्म",
+      "पहचान और आयु प्रमाण (18–70 वर्ष)",
+      "नामांकित व्यक्ति का विवरण"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Antyodaya Anna Yojana (AAY) / NFSA Priority Food Security",
+    "name_te": "అంత్యోదయ అన్న యోజన (AAY) / NFSA ఆహార భద్రతా కార్డు",
+    "category_tag": "Food Security",
+    "category_tag_te": "ఆహార భద్రత & రేషన్",
+    "region": "All India",
+    "description": "National Food Security Act ration card programme guaranteeing 35 kg of free/subsidized foodgrains per month for the poorest-of-the-poor (AAY) households across India via One Nation One Ration Card.",
+    "description_te": "అత్యంత పేద కుటుంబాలకు (AAY) ప్రతి నెలా 35 కిలోల ఉచిత/రాయితీ ఆహార ధాన్యాలను వన్ నేషన్ వన్ రేషన్ కార్డు ద్వారా అందించే జాతీయ ఆహార భద్రతా పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_income": 150000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Priority given to landless agricultural labourers, widows, terminally ill persons, disabled persons, and senior citizens with no regular support.",
+        "Family must not own four-wheelers, high-value assets, or pay income tax."
+      ],
+      "manual_verification_notes_te": [
+        "భూమి లేని వ్యవసాయ కూలీలు, వితంతువులు, దివ్యాంగులు మరియు ఆధారం లేని వృద్ధులకు ప్రాధాన్యత ఉంటుంది.",
+        "నాలుగు చక్రాల వాహనాలు ఉన్నవారు లేదా ఆదాయపు పన్ను చెల్లించేవారు అనర్హులు."
+      ],
+      "manual_verification_notes_hi": [
+        "भूमिहीन कृषि मजदूरों, विधवाओं, गंभीर रूप से बीमार व्यक्तियों, दिव्यांगों और बिना नियमित सहारे वाले वरिष्ठ नागरिकों को प्राथमिकता।",
+        "परिवार के पास चार पहिया वाहन नहीं होना चाहिए और आयकरदाता नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "35 kg of free foodgrains (rice/wheat/coarse grains) per AAY household every month under PMGKAY",
+      "5 kg per person per month for Priority Household (PHH) ration card holders",
+      "Nationwide portability via One Nation One Ration Card (ONORC)"
+    ],
+    "benefits_te": [
+      "AAY కార్డు గల ప్రతి కుటుంబానికి నెలకు 35 కిలోల ఉచిత ఆహార ధాన్యాలు",
+      "ప్రాధాన్యత కుటుంబ (PHH) కార్డులకు ప్రతి సభ్యునికి నెలకు 5 కిలోల ఆహార ధాన్యాలు",
+      "వన్ నేషన్ వన్ రేషన్ కార్డు ద్వారా దేశంలో ఎక్కడైనా రేషన్ తీసుకునే సౌకర్యం"
+    ],
+    "documents": [
+      "Family Income Certificate / BPL Verification",
+      "Identity & Residence Proof of Head of Family",
+      "Passport-size Photographs of Family Head & Members",
+      "Surrender/Deletion Certificate (if transferring from old ration card)"
+    ],
+    "documents_te": [
+      "కుటుంబ ఆదాయ ధృవీకరణ పత్రం / BPL రుజువు",
+      "కుటుంబ పెద్ద గుర్తింపు మరియు నివాస చిరునామా పత్రం",
+      "కుటుంబ పెద్ద మరియు సభ్యుల ఫోటోలు",
+      "పాత రేషన్ కార్డు తొలగింపు పత్రం (బదిలీ అయితే)"
+    ],
+    "official_url": "https://nfsa.gov.in/",
+    "source_url": "https://nfsa.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "State Civil Supplies Departments determine exact BPL/AAY income cut-offs and issue ration cards.",
+    "name_hi": "अंत्योदय अन्न योजना (AAY) / NFSA प्राथमिकता खाद्य सुरक्षा",
+    "category_tag_hi": "खाद्य सुरक्षा",
+    "description_hi": "वन नेशन वन राशन कार्ड के माध्यम से भारत भर में सबसे गरीब परिवारों (AAY) को प्रति माह 35 किलोग्राम मुफ्त/रियायती खाद्यान्न की गारंटी देने वाला राष्ट्रीय खाद्य सुरक्षा राशन कार्ड कार्यक्रम।",
+    "benefits_hi": [
+      "PMGKAY के तहत प्रति AAY परिवार प्रति माह 35 किलोग्राम मुफ्त खाद्यान्न (चावल/गेहूँ/मोटा अनाज)",
+      "प्राथमिकता परिवार (PHH) राशन कार्ड धारकों के लिए प्रति व्यक्ति प्रति माह 5 किलोग्राम",
+      "वन नेशन वन राशन कार्ड (ONORC) के माध्यम से राष्ट्रव्यापी पोर्टेबिलिटी"
+    ],
+    "documents_hi": [
+      "पारिवारिक आय प्रमाण पत्र / BPL सत्यापन",
+      "परिवार के मुखिया का पहचान और निवास प्रमाण",
+      "परिवार के मुखिया और सदस्यों के पासपोर्ट आकार के फोटो",
+      "समर्पण/विलोपन प्रमाण पत्र (यदि पुराने राशन कार्ड से स्थानांतरित हो रहे हैं)"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Telangana Rythu Bharosa (Farmer Investment Support)",
+    "name_te": "తెలంగాణ రైతు భరోసా (పెట్టుబడి సహాయ పథకం)",
+    "category_tag": "Agriculture & Farmers",
+    "category_tag_te": "వ్యవసాయం & రైతులు",
+    "region": "Telangana",
+    "description": "Telangana state agricultural investment support scheme providing seasonal per-acre financial assistance to cultivators for seeds, fertilizers, and farm inputs.",
+    "description_te": "తెలంగాణలో రైతులకు విత్తనాలు, ఎరువులు మరియు సాగు పెట్టుబడి ఖర్చుల కోసం ఎకరాకు సీజనల్ ఆర్థిక సహాయం అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Telangana",
+      "occupation": [
+        "Farmer"
+      ],
+      "manual_verification_notes": [
+        "Farmer must cultivate agricultural land in Telangana as per Dharani / Bhu Bharati revenue records.",
+        "Non-agricultural converted lands, hills, and road lands are excluded after satellite/revenue verification."
+      ],
+      "manual_verification_notes_te": [
+        "తెలంగాణ రెవెన్యూ రికార్డుల ప్రకారం సాగుకు యోగ్యమైన వ్యవసాయ భూమి కలిగి ఉండాలి.",
+        "వ్యవసాయేతర భూములు, గుట్టలు మరియు రహదారి భూములకు వర్తించదు."
+      ],
+      "manual_verification_notes_hi": [
+        "किसान के पास धरणी / भू भारती राजस्व रिकॉर्ड के अनुसार तेलंगाना में कृषि भूमि होनी चाहिए।",
+        "गैर-कृषि परिवर्तित भूमि, पहाड़ियां और सड़क की भूमि सत्यापन के बाद बाहर रखी जाती हैं।"
+      ]
+    },
+    "benefits": [
+      "Per-acre seasonal farm investment support (₹12,000/acre/year structure) for Kharif (Vanakalam) and Rabi (Yasangi)",
+      "Direct DBT credit to farmer's bank account before sowing season",
+      "Tenant farmer and agricultural labourer coverage under Indiramma Athmeeya Bharosa"
+    ],
+    "benefits_te": [
+      "వానాకాలం మరియు యాసంగి సీజన్లలో ఎకరాకు పెట్టుబడి సహాయం (సంవత్సరానికి ఎకరాకు ₹12,000 చొప్పున)",
+      "విత్తన సమయానికి ముందే నేరుగా రైతు బ్యాంక్ ఖాతాలో DBT జమ",
+      "భూమిలేని వ్యవసాయ కూలీలకు ఇందిరమ్మ ఆత్మీయ భరోసా ద్వారా ఆర్థిక సహాయం"
+    ],
+    "documents": [
+      "Telangana Pattadar Passbook / Bhu Bharati Land Record",
+      "Bank Account Passbook (DBT enabled)",
+      "Identity & Telangana Residence Proof",
+      "Active Mobile Number"
+    ],
+    "documents_te": [
+      "తెలంగాణ పట్టాదారు పాస్‌బుక్ / భూ భారతి భూ రికార్డు",
+      "బ్యాంక్ ఖాతా పాస్‌బుక్ (DBT లింక్)",
+      "గుర్తింపు మరియు తెలంగాణ నివాస రుజువు",
+      "యాక్టివ్ మొబైల్ నంబర్"
+    ],
+    "official_url": "https://www.telangana.gov.in/",
+    "source_url": "https://agri.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Subject to cultivable land verification by Mandal Agriculture & Revenue Officers.",
+    "name_hi": "तेलंगाना रायथु भरोसा (किसान निवेश सहायता)",
+    "category_tag_hi": "कृषि एवं किसान",
+    "description_hi": "बीज, उर्वरक और कृषि आदानों के लिए किसानों को प्रति एकड़ मौसमी वित्तीय सहायता प्रदान करने वाली तेलंगाना राज्य की कृषि निवेश सहायता योजना।",
+    "benefits_hi": [
+      "खरीफ (वानाकालम) और रबी (यासांगी) के लिए प्रति एकड़ मौसमी कृषि निवेश सहायता (₹12,000/एकड़/वर्ष)",
+      "बुवाई के मौसम से पहले किसान के बैंक खाते में सीधा DBT क्रेडिट",
+      "इंदिरम्मा आत्मीय भरोसा के तहत किरायेदार किसानों और कृषि मजदूरों के लिए सहायता"
+    ],
+    "documents_hi": [
+      "तेलंगाना पट्टादार पासबुक / भू भारती भूमि रिकॉर्ड",
+      "बैंक खाता पासबुक (DBT सक्षम)",
+      "पहचान और तेलंगाना निवास प्रमाण",
+      "सक्रिय मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Telangana Rajiv Aarogyasri Health Insurance Scheme",
+    "name_te": "తెలంగాణ రాజీవ్ ఆరోగ్యశ్రీ ఆరోగ్య బీమా పథకం",
+    "category_tag": "Healthcare",
+    "category_tag_te": "ఆరోగ్య సంరక్షణ",
+    "region": "Telangana",
+    "description": "Telangana state cashless health assurance scheme enhanced to ₹10 lakh coverage per family per year for BPL/White Ration Card families across network hospitals.",
+    "description_te": "తెలంగాణలో తెల్ల రేషన్ కార్డు గల BPL కుటుంబాలకు ఏటా ₹10 లక్షల వరకు నగదు రహిత ఆసుపత్రి చికిత్స అందించే రాష్ట్ర ప్రభుత్వ ఆరోగ్య పథకం.",
+    "eligibility_rules": {
+      "state": "Telangana",
+      "max_income": 500000,
+      "manual_verification_notes": [
+        "Family must possess a valid Telangana White Ration Card / Food Security Card or Rajiv Aarogyasri Health Card.",
+        "Covers over 1,672 medical and surgical packages across government and empanelled private hospitals."
+      ],
+      "manual_verification_notes_te": [
+        "కుటుంబానికి తెలంగాణ తెల్ల రేషన్ కార్డు / ఆహార భద్రతా కార్డు లేదా రాజీవ్ ఆరోగ్యశ్రీ కార్డు ఉండాలి.",
+        "ప్రభుత్వ మరియు నెట్‌వర్క్ ప్రైవేట్ ఆసుపత్రుల్లో 1,672కు పైగా చికిత్సలు కవర్ అవుతాయి."
+      ],
+      "manual_verification_notes_hi": [
+        "परिवार के पास वैध तेलंगाना सफेद राशन कार्ड / खाद्य सुरक्षा कार्ड या राजीव आरोग्यश्री स्वास्थ्य कार्ड होना चाहिए।",
+        "सरकारी और सूचीबद्ध निजी अस्पतालों में 1,672 से अधिक चिकित्सा और शल्य चिकित्सा पैकेज शामिल हैं।"
+      ]
+    },
+    "benefits": [
+      "Cashless hospitalization coverage up to ₹10,00,000 per family per year",
+      "Covers pre-hospitalization diagnostics, surgery, medicines, food, and follow-up care",
+      "Converged with AB PM-JAY for national portability"
+    ],
+    "benefits_te": [
+      "ప్రతి అర్హత గల కుటుంబానికి సంవత్సరానికి ₹10,00,000 వరకు నగదు రహిత చికిత్స",
+      "ఆసుపత్రి పరీక్షలు, శస్త్రచికిత్స, మందులు మరియు ఫాలో-అప్ సేవలు ఉచితం",
+      "PM-JAY అనుసంధానంతో ఇతర రాష్ట్రాల్లోనూ చికిత్స పొందే సౌకర్యం"
+    ],
+    "documents": [
+      "Telangana White Ration Card / Food Security Card",
+      "Rajiv Aarogyasri Digital Health Card",
+      "Identity Proof of Patient",
+      "Doctor Referral / Clinical Diagnostic Reports (at network hospital Aarogyamitra desk)"
+    ],
+    "documents_te": [
+      "తెలంగాణ తెల్ల రేషన్ కార్డు / ఆహార భద్రతా కార్డు",
+      "రాజీవ్ ఆరోగ్యశ్రీ డిజిటల్ హెల్త్ కార్డు",
+      "రోగి గుర్తింపు పత్రం",
+      "డాక్టర్ రిఫరల్ మరియు వైద్య పరీక్షల నివేదికలు"
+    ],
+    "official_url": "https://aarogyasri.telangana.gov.in/",
+    "source_url": "https://aarogyasri.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Valid White Ration Card or state-issued Aarogyasri eligibility record is mandatory for cashless pre-authorization.",
+    "name_hi": "तेलंगाना राजीव आरोग्यश्री स्वास्थ्य बीमा योजना",
+    "category_tag_hi": "स्वास्थ्य सेवा",
+    "description_hi": "नेटवर्क अस्पतालों में BPL/सफेद राशन कार्ड परिवारों के लिए प्रति परिवार प्रति वर्ष ₹10 लाख तक कवरेज देने वाली तेलंगाना राज्य की कैशलेस स्वास्थ्य आश्वासन योजना।",
+    "benefits_hi": [
+      "प्रति परिवार प्रति वर्ष ₹10,00,000 तक का कैशलेस अस्पताल में भर्ती कवरेज",
+      "अस्पताल में भर्ती से पहले की जांच, सर्जरी, दवाइयां, भोजन और फॉलो-अप देखभाल शामिल",
+      "राष्ट्रीय पोर्टेबिलिटी के लिए AB PM-JAY के साथ अभिसरण"
+    ],
+    "documents_hi": [
+      "तेलंगाना सफेद राशन कार्ड / खाद्य सुरक्षा कार्ड",
+      "राजीव आरोग्यश्री डिजिटल स्वास्थ्य कार्ड",
+      "रोगी का पहचान प्रमाण",
+      "डॉक्टर रेफरल / नैदानिक जांच रिपोर्ट"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Telangana Gruha Jyothi Scheme (200 Units Free Electricity)",
+    "name_te": "తెలంగాణ గృహ జ్యోతి పథకం (200 యూనిట్ల ఉచిత విద్యుత్)",
+    "category_tag": "Household Utility Subsidy",
+    "category_tag_te": "గృహ విద్యుత్ రాయితీ",
+    "region": "Telangana",
+    "description": "Telangana Six Guarantees welfare scheme offering zero electricity bills for domestic consumption up to 200 units per month for White Ration Card households.",
+    "description_te": "తెలంగాణలోని తెల్ల రేషన్ కార్డు కుటుంబాలకు నెలకు 200 యూనిట్ల వరకు గృహ విద్యుత్ బిల్లు సున్నా (ఉచితం) చేసే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Telangana",
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Household must hold a Telangana White Ration Card and have applied under Praja Palana.",
+        "Monthly domestic electricity consumption must not exceed 200 units (zero bill applies up to 200 units)."
+      ],
+      "manual_verification_notes_te": [
+        "తెలంగాణ తెల్ల రేషన్ కార్డు ఉండి ప్రజా పాలనలో దరఖాస్తు చేసి ఉండాలి.",
+        "నెలవారీ గృహ విద్యుత్ వినియోగం 200 యూనిట్ల లోపు ఉంటే జీరో బిల్లు వస్తుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "परिवार के पास तेलंगाना सफेद राशन कार्ड होना चाहिए और प्रजा पालन के तहत आवेदन किया होना चाहिए।",
+        "मासिक घरेलू बिजली खपत 200 यूनिट से अधिक नहीं होनी चाहिए।"
+      ]
+    },
+    "benefits": [
+      "100% subsidy (Zero Bill) on domestic electricity consumption up to 200 units per month",
+      "Covers both TGSPDCL and TGNPDCL domestic meter connections linked to White Ration Card"
+    ],
+    "benefits_te": [
+      "నెలకు 200 యూనిట్ల వరకు గృహ విద్యుత్ వినియోగానికి 100% రాయితీ (జీరో బిల్లు)",
+      "TGSPDCL మరియు TGNPDCL గృహ మీటర్ కనెక్షన్లకు వర్తిస్తుంది"
+    ],
+    "documents": [
+      "Telangana White Ration Card / Food Security Card",
+      "Domestic Electricity Service Connection Number (USCNO)",
+      "Praja Palana Application Acknowledgement",
+      "Identity Proof of Ration Card Member"
+    ],
+    "documents_te": [
+      "తెలంగాణ తెల్ల రేషన్ కార్డు / ఆహార భద్రతా కార్డు",
+      "గృహ విద్యుత్ సర్వీస్ కనెక్షన్ నంబర్ (USCNO)",
+      "ప్రజా పాలన దరఖాస్తు రసీదు",
+      "కుటుంబ సభ్యుని గుర్తింపు పత్రం"
+    ],
+    "official_url": "https://prajapalana.telangana.gov.in/",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Applicable to one domestic meter per White Ration Card family; tenants can link their rented meter via Praja Palana MPDO/Municipal mapping.",
+    "name_hi": "तेलंगाना गृह ज्योति योजना (200 यूनिट मुफ्त बिजली)",
+    "category_tag_hi": "घरेलू उपयोगिता सब्सिडी",
+    "description_hi": "सफेद राशन कार्ड वाले परिवारों को प्रति माह 200 यूनिट तक घरेलू बिजली खपत पर शून्य बिजली बिल देने वाली तेलंगाना छह गारंटी कल्याण योजना।",
+    "benefits_hi": [
+      "प्रति माह 200 यूनिट तक की घरेलू बिजली खपत पर 100% सब्सिडी (जीरो बिल)",
+      "सफेद राशन कार्ड से जुड़े TGSPDCL और TGNPDCL घरेलू मीटर कनेक्शन कवर होते हैं"
+    ],
+    "documents_hi": [
+      "तेलंगाना सफेद राशन कार्ड / खाद्य सुरक्षा कार्ड",
+      "घरेलू बिजली सेवा कनेक्शन संख्या (USCNO)",
+      "प्रजा पालन आवेदन पावती",
+      "राशन कार्ड सदस्य का पहचान प्रमाण"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Telangana Indiramma Indlu Housing Scheme",
+    "name_te": "తెలంగాణ ఇందిరమ్మ ఇండ్లు గృహ నిర్మాణ పథకం",
+    "category_tag": "Housing",
+    "category_tag_te": "గృహ నిర్మాణం",
+    "region": "Telangana",
+    "description": "Telangana state housing guarantee providing ₹5 lakh financial assistance to houseless poor families owning a plot (or allotted house site) to construct a pucca home.",
+    "description_te": "తెలంగాణలో సొంత స్థలం ఉండి ఇల్లు లేని నిరుపేద కుటుంబాలకు పక్కా ఇల్లు నిర్మించుకోవడానికి ₹5 లక్షల ఆర్థిక సహాయం అందించే రాష్ట్ర పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Telangana",
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant family must be permanent residents of Telangana without an existing pucca house.",
+        "Preference given to women heads of households, SC/ST, Dalits, landless labourers, and sanitation workers."
+      ],
+      "manual_verification_notes_te": [
+        "కుటుంబం తెలంగాణ శాశ్వత నివాసులై ఉండి పక్కా ఇల్లు కలిగి ఉండకూడదు.",
+        "మహిళా కుటుంబ పెద్దలు, SC/ST, వితంతువులు మరియు పేద కార్మికులకు ప్రాధాన్యత."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक परिवार तेलंगाना का स्थायी निवासी होना चाहिए और उसके पास पहले से पक्का घर नहीं होना चाहिए।",
+        "महिला मुखिया, SC/ST, दलित, भूमिहीन मजदूर और सफाई कर्मचारियों को प्राथमिकता।"
+      ]
+    },
+    "benefits": [
+      "Financial assistance of ₹5,00,000 disbursed in construction-linked stages via DBT",
+      "House site allotment support for eligible landless houseless families"
+    ],
+    "benefits_te": [
+      "ఇంటి నిర్మాణ దశల వారీగా DBT ద్వారా ₹5,00,000 ఆర్థిక సహాయం",
+      "సొంత స్థలం లేని పేద కుటుంబాలకు ఇంటి స్థలం కేటాయింపు"
+    ],
+    "documents": [
+      "Telangana White Ration Card / Income Proof",
+      "House Plot Ownership Document / Patta (if constructing on own plot)",
+      "Praja Palana / Indiramma Indlu Application Receipt",
+      "Bank Passbook in Woman Head's Name",
+      "Identity & Telangana Residence Proof"
+    ],
+    "documents_te": [
+      "తెలంగాణ తెల్ల రేషన్ కార్డు / ఆదాయ రుజువు",
+      "ఇంటి స్థలం పట్టా / యాజమాన్య పత్రం (సొంత స్థలం ఉంటే)",
+      "ప్రజా పాలన / ఇందిరమ్మ ఇండ్లు దరఖాస్తు రసీదు",
+      "మహిళా కుటుంబ పెద్ద బ్యాంక్ పాస్‌బుక్",
+      "గుర్తింపు మరియు నివాస ధృవీకరణ పత్రం"
+    ],
+    "official_url": "https://indirammaindlu.telangana.gov.in/",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Sanction is subject to Gram Sabha / Ward Sabha verification via the Indiramma Committee survey.",
+    "name_hi": "तेलंगाना इंदिरम्मा इंद्लु आवास योजना",
+    "category_tag_hi": "आवास",
+    "description_hi": "अपना प्लॉट रखने वाले (या आवंटित मकान स्थल वाले) बेघर गरीब परिवारों को पक्का घर बनाने के लिए ₹5 लाख की वित्तीय सहायता प्रदान करने वाली तेलंगाना राज्य आवास गारंटी।",
+    "benefits_hi": [
+      "निर्माण से जुड़े चरणों में DBT के माध्यम से ₹5,00,000 की वित्तीय सहायता",
+      "पात्र भूमिहीन बेघर परिवारों के लिए मकान स्थल आवंटन सहायता"
+    ],
+    "documents_hi": [
+      "तेलंगाना सफेद राशन कार्ड / आय प्रमाण",
+      "मकान प्लॉट स्वामित्व दस्तावेज / पट्टा (यदि स्वयं के प्लॉट पर निर्माण हो)",
+      "प्रजा पालन / इंदिरम्मा इंद्लु आवेदन रसीद",
+      "महिला मुखिया के नाम बैंक पासबुक",
+      "पहचान और तेलंगाना निवास प्रमाण"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Telangana Kalyana Lakshmi / Shaadi Mubarak Scheme",
+    "name_te": "తెలంగాణ కళ్యాణ లక్ష్మి / షాదీ ముబారక్ పథకం",
+    "category_tag": "Women & Family Welfare",
+    "category_tag_te": "మహిళా & కుటుంబ సంక్షేమం",
+    "region": "Telangana",
+    "description": "Telangana financial assistance scheme providing ₹1,00,116 to the bride's mother/family at the time of marriage for SC, ST, BC, EBC, and Minority families.",
+    "description_te": "తెలంగాణలోని SC, ST, BC, EBC మరియు మైనారిటీ కుటుంబాలలోని యువతుల వివాహ సమయంలో ₹1,00,116 ఆర్థిక సహాయం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Telangana",
+      "gender": [
+        "Female"
+      ],
+      "max_income_rural": 150000,
+      "max_income_urban": 200000,
+      "manual_verification_notes": [
+        "Bride must be at least 18 years old at the time of marriage and a resident of Telangana.",
+        "Parental income cap: ₹2,00,000 for SC/ST/Minority; ₹1,50,000 (rural) / ₹2,00,000 (urban) for BC/EBC."
+      ],
+      "manual_verification_notes_te": [
+        "వివాహ సమయానికి వధువు వయసు కనీసం 18 ఏళ్లు నిండి ఉండాలి మరియు తెలంగాణ నివాసి అయి ఉండాలి.",
+        "SC/ST/మైనారిటీలకు ₹2 లక్షలు; BC/EBC వారికి గ్రామీణ ₹1.5 లక్షలు, పట్టణ ₹2 లక్షల ఆదాయ పరిమితి."
+      ],
+      "manual_verification_notes_hi": [
+        "विवाह के समय दुल्हन की आयु कम से कम 18 वर्ष होनी चाहिए और वह तेलंगाना की निवासी होनी चाहिए।",
+        "माता-पिता की आय सीमा: SC/ST/अल्पसंख्यक के लिए ₹2,00,000; BC/EBC के लिए ₹1,50,000 (ग्रामीण) / ₹2,00,000 (शहरी)।"
+      ]
+    },
+    "benefits": [
+      "One-time financial grant of ₹1,00,116 transferred directly to the bride's mother's bank account"
+    ],
+    "benefits_te": [
+      "వివాహ ఖర్చుల కోసం వధువు తల్లి బ్యాంకు ఖాతాలోకి ఒకేసారి ₹1,00,116 ఆర్థిక సహాయం"
+    ],
+    "documents": [
+      "Bride's Age Proof (Birth Certificate / SSC Memo)",
+      "Caste Certificate & Income Certificate (MeeSeva issued)",
+      "Marriage Registration Certificate / Wedding Invitation & Photos",
+      "Bride's & Mother's Bank Passbook (DBT linked)",
+      "Telangana Residence Proof & Identity Cards of Bride and Groom"
+    ],
+    "documents_te": [
+      "వధువు వయసు ధృవీకరణ పత్రం (జనన పత్రం / SSC మెమో)",
+      "మీసేవ జారీ చేసిన కుల మరియు ఆదాయ ధృవీకరణ పత్రాలు",
+      "వివాహ రిజిస్ట్రేషన్ సర్టిఫికేట్ / శుభలేఖ మరియు వివాహ ఫోటోలు",
+      "వధువు మరియు తల్లి బ్యాంక్ పాస్‌బుక్",
+      "వధూవరుల గుర్తింపు మరియు తెలంగాణ నివాస రుజువులు"
+    ],
+    "official_url": "https://telanganaepass.cgg.gov.in/",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Online application on Telangana ePASS should be submitted within the notified window around the marriage date.",
+    "name_hi": "तेलंगाना कल्याण लक्ष्मी / शादी मुबारक योजना",
+    "category_tag_hi": "महिला एवं परिवार कल्याण",
+    "description_hi": "SC, ST, BC, EBC और अल्पसंख्यक परिवारों के लिए विवाह के समय दुल्हन की माँ/परिवार को ₹1,00,116 प्रदान करने वाली तेलंगाना वित्तीय सहायता योजना।",
+    "benefits_hi": [
+      "सीधे दुल्हन की माँ के बैंक खाते में ₹1,00,116 का एकमुश्त वित्तीय अनुदान"
+    ],
+    "documents_hi": [
+      "दुल्हन की आयु प्रमाण (जन्म प्रमाण पत्र / SSC मेमो)",
+      "जाति प्रमाण पत्र और आय प्रमाण पत्र (मीसेवा द्वारा जारी)",
+      "विवाह पंजीकरण प्रमाण पत्र / निमंत्रण पत्र और फोटो",
+      "दुल्हन और माँ की बैंक पासबुक (DBT लिंक्ड)",
+      "तेलंगाना निवास प्रमाण और वर-वधू के पहचान पत्र"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Telangana ePASS Post-Matric Scholarship & Fee Reimbursement",
+    "name_te": "తెలంగాణ ఈ-పాస్ పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ & ఫీజు రీయింబర్స్‌మెంట్",
+    "category_tag": "Education & Scholarships",
+    "category_tag_te": "విద్య & ఫీజు రీయింబర్స్‌మెంట్",
+    "region": "Telangana",
+    "description": "Telangana state scholarship providing Tuition Fee Reimbursement (RTF) and Maintenance Charges (MTF) for SC, ST, BC, EBC, Minority, and Disabled students in Intermediate, Degree, Engineering, and PG courses.",
+    "description_te": "తెలంగాణలోని SC, ST, BC, EBC, మైనారిటీ విద్యార్థులకు ఇంటర్, డిగ్రీ, ఇంజనీరింగ్ మరియు పీజీ కోర్సుల్లో ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ (RTF) మరియు మెస్ చార్జీలు (MTF) అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 15,
+      "state": "Telangana",
+      "occupation": [
+        "Student"
+      ],
+      "category": [
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "max_income_rural": 150000,
+      "max_income_urban": 200000,
+      "manual_verification_notes": [
+        "Student must be a domicile of Telangana with minimum 75% attendance each quarter.",
+        "Income limit is ₹2,00,000 for SC/ST students and ₹1,50,000 (rural) / ₹2,00,000 (urban) for BC/EBC/Minority students."
+      ],
+      "manual_verification_notes_te": [
+        "విద్యార్థి తెలంగాణ స్థానికుడై ఉండి ప్రతి త్రైమాసికంలో కనీసం 75% హాజరు కలిగి ఉండాలి.",
+        "SC/STకు ₹2 లక్షలు, BC/EBC/మైనారిటీలకు గ్రామీణ ₹1.5 లక్షలు / పట్టణ ₹2 లక్షల ఆదాయ పరిమితి."
+      ],
+      "manual_verification_notes_hi": [
+        "छात्र प्रत्येक तिमाही में न्यूनतम 75% उपस्थिति के साथ तेलंगाना का निवासी होना चाहिए।",
+        "SC/ST के लिए आय सीमा ₹2,00,000 और BC/EBC/अल्पसंख्यक छात्रों के लिए ₹1,50,000 (ग्रामीण) / ₹2,00,000 (शहरी) है।"
+      ]
+    },
+    "benefits": [
+      "Reimbursement of Tuition Fee (RTF) paid directly to the college",
+      "Monthly Maintenance Fee (MTF) credited directly to the student's bank account"
+    ],
+    "benefits_te": [
+      "కళాశాల ట్యూషన్ ఫీజు రీయింబర్స్‌మెంట్ (RTF) నేరుగా కళాశాలకు చెల్లింపు",
+      "నెలవారీ మెస్/నిర్వహణ భత్యం (MTF) నేరుగా విద్యార్థి బ్యాంకు ఖాతాలో జమ"
+    ],
+    "documents": [
+      "MeeSeva Caste & Income Certificates (latest)",
+      "SSC / Intermediate Marksheets & CET Allotment Order (for professional courses)",
+      "College Bonafide Certificate & Study Certificates (last 7 years for local status)",
+      "Student's Bank Account Passbook (not joint account)",
+      "Ration Card / Food Security Card & Passport Photo"
+    ],
+    "documents_te": [
+      "మీసేవ తాజా కుల మరియు ఆదాయ ధృవీకరణ పత్రాలు",
+      "SSC / ఇంటర్ మార్కుల మెమో & CET అలాట్‌మెంట్ ఆర్డర్",
+      "కళాశాల బోనఫైడ్ & గత 7 ఏళ్ల స్టడీ సర్టిఫికేట్లు",
+      "విద్యార్థి వ్యక్తిగత బ్యాంక్ ఖాతా పాస్‌బుక్",
+      "రేషన్ కార్డు & పాస్‌పోర్ట్ సైజు ఫోటో"
+    ],
+    "official_url": "https://telanganaepass.cgg.gov.in/",
+    "source_url": "https://telanganaepass.cgg.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Management quota seats are generally excluded from RTF/MTF except specified categories under state rules.",
+    "name_hi": "तेलंगाना ePASS पोस्ट-मैट्रिक छात्रवृत्ति और शुल्क प्रतिपूर्ति",
+    "category_tag_hi": "शिक्षा एवं छात्रवृत्ति",
+    "description_hi": "इंटरमीडिएट, डिग्री, इंजीनियरिंग और PG पाठ्यक्रमों में SC, ST, BC, EBC, अल्पसंख्यक और दिव्यांग छात्रों को ट्यूशन शुल्क प्रतिपूर्ति (RTF) और रखरखाव शुल्क (MTF) प्रदान करने वाली राज्य छात्रवृत्ति।",
+    "benefits_hi": [
+      "सीधे कॉलेज को भुगतान की जाने वाली ट्यूशन शुल्क प्रतिपूर्ति (RTF)",
+      "सीधे छात्र के बैंक खाते में जमा किया जाने वाला मासिक रखरखाव शुल्क (MTF)"
+    ],
+    "documents_hi": [
+      "मीसेवा जाति और आय प्रमाण पत्र (नवीनतम)",
+      "SSC / इंटरमीडिएट अंकतालिका और CET आवंटन आदेश",
+      "कॉलेज बोनाफाइड और अध्ययन प्रमाण पत्र (स्थानीय स्थिति के लिए पिछले 7 वर्ष)",
+      "छात्र का व्यक्तिगत बैंक खाता पासबुक",
+      "राशन कार्ड / खाद्य सुरक्षा कार्ड और पासपोर्ट फोटो"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Telangana Rajiv Yuva Vikasam (Youth Self-Employment Scheme)",
+    "name_te": "తెలంగాణ రాజీవ్ యువ వికాసం (యువత స్వయం ఉపాధి పథకం)",
+    "category_tag": "Youth Self-Employment",
+    "category_tag_te": "యువత స్వయం ఉపాధి",
+    "region": "Telangana",
+    "description": "Telangana self-employment subsidy scheme providing up to 80%–100% government grant/margin money on micro-business, transport, agriculture-allied, and service units up to ₹4 lakh for SC, ST, BC, and Minority youth.",
+    "description_te": "తెలంగాణలోని SC, ST, BC మరియు మైనారిటీ నిరుద్యోగ యువత స్వయం ఉపాధి యూనిట్లు (₹4 లక్షల వరకు) స్థాపించుకోవడానికి 80%–100% వరకు సబ్సిడీ అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 21,
+      "max_age": 55,
+      "state": "Telangana",
+      "category": [
+        "SC",
+        "ST",
+        "OBC"
+      ],
+      "occupation": [
+        "Unemployed",
+        "Self-Employed"
+      ],
+      "max_income_rural": 150000,
+      "max_income_urban": 200000,
+      "manual_verification_notes": [
+        "Applicant must be a permanent resident of Telangana belonging to SC, ST, BC, or Minority community.",
+        "Only one member per family can avail the subsidy; non-agri unit age 21–55 (agri-allied up to 60)."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు తెలంగాణ శాశ్వత నివాసి అయి ఉండి SC, ST, BC లేదా మైనారిటీ వర్గానికి చెందినవారై ఉండాలి.",
+        "కుటుంబంలో ఒకరికి మాత్రమే సబ్సిడీ యూనిట్ మంజూరవుతుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक SC, ST, BC या अल्पसंख्यक समुदाय से तेलंगाना का स्थायी निवासी होना चाहिए।",
+        "प्रति परिवार केवल एक सदस्य सब्सिडी का लाभ उठा सकता है।"
+      ]
+    },
+    "benefits": [
+      "100% subsidy for units up to ₹50,000",
+      "90% subsidy for units ₹50,001–₹1 lakh, 80% subsidy for ₹1–₹2 lakh, and 70% subsidy for ₹2–₹4 lakh units",
+      "Bank linkage loan support for remaining unit cost"
+    ],
+    "benefits_te": [
+      "₹50,000 వరకు యూనిట్లకు 100% ప్రభుత్వ సబ్సిడీ",
+      "₹1 లక్ష వరకు 90%, ₹2 లక్షల వరకు 80%, మరియు ₹4 లక్షల వరకు యూనిట్లకు 70% సబ్సిడీ",
+      "మిగిలిన మొత్తానికి బ్యాంకు రుణ అనుసంధానం"
+    ],
+    "documents": [
+      "Telangana White Ration Card / Income Certificate",
+      "MeeSeva Caste Certificate (SC / ST / BC / Minority)",
+      "Project Report / Quotation for Proposed Self-Employment Unit",
+      "Age, Residence & Educational Qualification Proof",
+      "Bank Passbook & Driving License (for transport units)"
+    ],
+    "documents_te": [
+      "తెలంగాణ తెల్ల రేషన్ కార్డు / ఆదాయ ధృవీకరణ పత్రం",
+      "మీసేవ కుల ధృవీకరణ పత్రం (SC / ST / BC / మైనారిటీ)",
+      "స్వయం ఉపాధి యూనిట్ ప్రాజెక్ట్ రిపోర్ట్ / కొటేషన్",
+      "వయసు, నివాస మరియు విద్యార్హత పత్రాలు",
+      "బ్యాంక్ పాస్‌బుక్ & డ్రైవింగ్ లైసెన్స్ (రవాణా యూనిట్లకైతే)"
+    ],
+    "official_url": "https://tgobmms.cgg.gov.in/",
+    "source_url": "https://www.telangana.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Selection is handled by District Level Screening Committees with priority to unemployed youth and women.",
+    "name_hi": "तेलंगाना राजीव युवा विकासम (युवा स्वरोजगार योजना)",
+    "category_tag_hi": "युवा स्वरोजगार",
+    "description_hi": "SC, ST, BC और अल्पसंख्यक युवाओं को ₹4 लाख तक की सूक्ष्म-व्यावसायिक, परिवहन और सेवा इकाइयों पर 80%–100% तक सरकारी अनुदान/सब्सिडी प्रदान करने वाली तेलंगाना स्वरोजगार योजना।",
+    "benefits_hi": [
+      "₹50,000 तक की इकाइयों के लिए 100% सब्सिडी",
+      "₹50,001–₹1 लाख के लिए 90%, ₹1–₹2 लाख के लिए 80%, और ₹2–₹4 लाख की इकाइयों के लिए 70% सब्सिडी",
+      "शेष इकाई लागत के लिए बैंक लिंकेज ऋण सहायता"
+    ],
+    "documents_hi": [
+      "तेलंगाना सफेद राशन कार्ड / आय प्रमाण पत्र",
+      "मीसेवा जाति प्रमाण पत्र (SC / ST / BC / अल्पसंख्यक)",
+      "प्रस्तावित स्वरोजगार इकाई के लिए प्रोजेक्ट रिपोर्ट / कोटेशन",
+      "आयु, निवास और शैक्षणिक योग्यता प्रमाण",
+      "बैंक पासबुक और ड्राइविंग लाइसेंस (परिवहन इकाइयों के लिए)"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Andhra Pradesh NTR Bharosa Social Security Pension",
+    "name_te": "ఆంధ్రప్రదేశ్ ఎన్టీఆర్ భరోసా సామాజిక భద్రతా పెన్షన్",
+    "category_tag": "Senior Citizen Pension",
+    "category_tag_te": "వృద్ధుల పెన్షన్",
+    "region": "Andhra Pradesh",
+    "description": "Andhra Pradesh state pension scheme providing ₹4,000 per month to elderly citizens (and enhanced pensions for widows, weavers, toddy tappers, and persons with disabilities).",
+    "description_te": "ఆంధ్రప్రదేశ్ రాష్ట్రంలో అర్హత గల వృద్ధులకు నెలకు ₹4,000 చొప్పున ఇంటి వద్దే సామాజిక భద్రతా పెన్షన్ అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 60,
+      "state": "Andhra Pradesh",
+      "max_income_rural": 120000,
+      "max_income_urban": 144000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must belong to a BPL / Rice Card household in Andhra Pradesh.",
+        "ST senior citizens qualify from age 50; widows and differently-abled have separate age/disability criteria."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు ఆంధ్రప్రదేశ్‌లో BPL / రైస్ కార్డు కుటుంబ సభ్యులై ఉండాలి.",
+        "ST వృద్ధులకు 50 ఏళ్ల నుండే అర్హత ఉంటుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक आंध्र प्रदेश में BPL / राइस कार्ड परिवार से संबंधित होना चाहिए।",
+        "ST वरिष्ठ नागरिक 50 वर्ष की आयु से पात्र हैं।"
+      ]
+    },
+    "benefits": [
+      "₹4,000 per month pension for Old Age, Widow, Weaver, Toddy Tapper, and Single Women categories",
+      "₹6,000 per month for differently-abled citizens and ₹15,000/month for bedridden/severe disability cases",
+      "Doorstep disbursement via Village/Ward Secretariats"
+    ],
+    "benefits_te": [
+      "వృద్ధులు, వితంతువులు, చేనేత, గీత కార్మికులకు నెలకు ₹4,000 పెన్షన్",
+      "దివ్యాంగులకు నెలకు ₹6,000 మరియు పూర్తిగా మంచానికే పరిమితమైన వారికి ₹15,000 పెన్షన్",
+      "గ్రామ/వార్డు సచివాలయాల ద్వారా ఇంటి వద్దనే పంపిణీ"
+    ],
+    "documents": [
+      "AP Rice Card / BPL Family Proof",
+      "Age Proof (Voter ID, Birth Certificate, or SSC Memo)",
+      "Income Certificate (Rural ≤₹1.2L, Urban ≤₹1.44L)",
+      "Bank Passbook & Passport-size Photograph"
+    ],
+    "documents_te": [
+      "ఆంధ్రప్రదేశ్ రైస్ కార్డు / BPL రుజువు",
+      "వయసు ధృవీకరణ పత్రం (ఓటర్ ఐడీ / SSC మెమో)",
+      "ఆదాయ ధృవీకరణ పత్రం",
+      "బ్యాంక్ పాస్‌బుక్ & పాస్‌పోర్ట్ సైజు ఫోటో"
+    ],
+    "official_url": "https://sspensions.ap.gov.in/",
+    "source_url": "https://sspensions.ap.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Family landholding, four-wheeler ownership, and electricity consumption (>300 units) exclusions apply as per Grama/Ward Sachivalayam verification.",
+    "name_hi": "आंध्र प्रदेश एनटीआर भरोसा सामाजिक सुरक्षा पेंशन",
+    "category_tag_hi": "वरिष्ठ नागरिक पेंशन",
+    "description_hi": "आंध्र प्रदेश राज्य पेंशन योजना जो पात्र बुजुर्ग नागरिकों को ₹4,000 प्रति माह प्रदान करती है (तथा विधवाओं, बुनकरों और दिव्यांगजनों के लिए बढ़ी हुई पेंशन)।",
+    "benefits_hi": [
+      "वृद्धावस्था, विधवा, बुनकर, ताड़ी निकालने वाले और एकल महिला श्रेणियों के लिए ₹4,000 प्रति माह पेंशन",
+      "दिव्यांग नागरिकों के लिए ₹6,000/माह और बिस्तर पर पड़े गंभीर मामलों के लिए ₹15,000/माह",
+      "ग्राम/वार्ड सचिवालयों के माध्यम से घर-घर वितरण"
+    ],
+    "documents_hi": [
+      "AP राइस कार्ड / BPL परिवार प्रमाण",
+      "आयु प्रमाण (वोटर आईडी, जन्म प्रमाण पत्र, या SSC मेमो)",
+      "आय प्रमाण पत्र (ग्रामीण ≤₹1.2 लाख, शहरी ≤₹1.44 लाख)",
+      "बैंक पासबुक और पासपोर्ट आकार का फोटो"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Andhra Pradesh Deepam 2.0 Free Gas Cylinder Scheme",
+    "name_te": "ఆంధ్రప్రదేశ్ దీపం 2.0 ఉచిత గ్యాస్ సిలిండర్ పథకం",
+    "category_tag": "Women & Clean Energy",
+    "category_tag_te": "మహిళలు & ఉచిత వంట గ్యాస్",
+    "region": "Andhra Pradesh",
+    "description": "Andhra Pradesh state welfare scheme providing three free domestic LPG refills per year (one every four months) to eligible women Rice Card holders.",
+    "description_te": "ఆంధ్రప్రదేశ్‌లో అర్హత గల తెల్ల/రైస్ కార్డు కలిగిన మహిళలకు సంవత్సరానికి 3 ఉచిత వంట గ్యాస్ సిలిండర్లు అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Andhra Pradesh",
+      "gender": [
+        "Female"
+      ],
+      "max_income": 200000,
+      "manual_verification_notes": [
+        "Applicant must hold a valid AP Rice Card and an active domestic LPG connection.",
+        "LPG subsidy amount is refunded to the linked bank account within 48 hours of cylinder delivery."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారుకు ఆంధ్రప్రదేశ్ రైస్ కార్డు మరియు గృహ LPG గ్యాస్ కనెక్షన్ ఉండాలి.",
+        "సిలిండర్ డెలివరీ అయిన 48 గంటల్లో సబ్సిడీ మొత్తం బ్యాంకు ఖాతాలో జమ అవుతుంది."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक के पास वैध AP राइस कार्ड और सक्रिय घरेलू LPG कनेक्शन होना चाहिए।",
+        "सिलेंडर डिलीवरी के 48 घंटों के भीतर लिंक बैंक खाते में सब्सिडी राशि वापस आ जाती है।"
+      ]
+    },
+    "benefits": [
+      "3 free 14.2 kg domestic LPG cylinders per financial year (1 free cylinder every 4-month block)",
+      "Full cylinder cost credited directly via DBT after booking and delivery"
+    ],
+    "benefits_te": [
+      "ఆర్థిక సంవత్సరానికి 3 ఉచిత గ్యాస్ సిలిండర్లు (ప్రతి 4 నెలలకు ఒక ఉచిత సిలిండర్)",
+      "సిలిండర్ డెలివరీ తర్వాత పూర్తి మొత్తం నేరుగా DBT ద్వారా ఖాతాలో జమ"
+    ],
+    "documents": [
+      "Andhra Pradesh Rice Card",
+      "Domestic LPG Consumer Passbook / Connection Details",
+      "Bank Passbook (eKYC & DBT seeded)",
+      "Identity Proof"
+    ],
+    "documents_te": [
+      "ఆంధ్రప్రదేశ్ రైస్ కార్డు",
+      "గృహ LPG గ్యాస్ కనెక్షన్ పాస్‌బుక్",
+      "బ్యాంక్ పాస్‌బుక్ (eKYC లింక్ అయినది)",
+      "గుర్తింపు పత్రం"
+    ],
+    "official_url": "https://www.ap.gov.in/",
+    "source_url": "https://civilsupplies.ap.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "eKYC with the gas agency and Aadhaar-seeded bank account are required for automatic DBT refund.",
+    "name_hi": "आंध्र प्रदेश दीपम 2.0 मुफ्त गैस सिलेंडर योजना",
+    "category_tag_hi": "महिलाएं एवं स्वच्छ ऊर्जा",
+    "description_hi": "पात्र महिला राइस कार्ड धारकों को प्रति वर्ष तीन मुफ्त घरेलू एलपीजी रिफिल (हर चार महीने में एक) प्रदान करने वाली आंध्र प्रदेश राज्य कल्याण योजना।",
+    "benefits_hi": [
+      "प्रति वित्तीय वर्ष 3 मुफ्त 14.2 किग्रा घरेलू LPG सिलेंडर (हर 4 महीने में 1 मुफ्त सिलेंडर)",
+      "बुकिंग और डिलीवरी के बाद DBT के माध्यम से सिलेंडर की पूरी लागत सीधे क्रेडिट"
+    ],
+    "documents_hi": [
+      "आंध्र प्रदेश राइस कार्ड",
+      "घरेलू LPG उपभोक्ता पासबुक / कनेक्शन विवरण",
+      "बैंक पासबुक (eKYC और DBT सीडेड)",
+      "पहचान प्रमाण"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Karnataka Gruha Lakshmi Scheme",
+    "name_te": "కర్ణాటక గృహ లక్ష్మి పథకం",
+    "category_tag": "Women Empowerment",
+    "category_tag_te": "మహిళా సాధికారత",
+    "region": "Karnataka",
+    "description": "Karnataka state guarantee providing ₹2,000 monthly financial assistance to women heads of BPL, Antyodaya, and APL ration card households.",
+    "description_te": "కర్ణాటక రాష్ట్రంలో BPL, అంత్యోదయ మరియు APL రేషన్ కార్డు కుటుంబాలలోని మహిళా పెద్దలకు నెలకు ₹2,000 ఆర్థిక సహాయం అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "state": "Karnataka",
+      "gender": [
+        "Female"
+      ],
+      "max_income": 200000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Woman must be listed as the head of the family on a Karnataka Antyodaya, BPL, or APL ration card.",
+        "Neither the woman nor her husband should be an income tax or GST payee."
+      ],
+      "manual_verification_notes_te": [
+        "మహిళ కర్ణాటక రేషన్ కార్డులో కుటుంబ పెద్దగా నమోదై ఉండాలి.",
+        "మహిళ లేదా ఆమె భర్త ఆదాయపు పన్ను లేదా GST చెల్లింపుదారు కాకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "महिला कर्नाटक अंत्योदय, BPL या APL राशन कार्ड पर परिवार की मुखिया के रूप में सूचीबद्ध होनी चाहिए।",
+        "महिला और उसके पति दोनों आयकर या GST करदाता नहीं होने चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹2,000 per month credited directly to the woman head's bank account via DBT"
+    ],
+    "benefits_te": [
+      "మహిళా కుటుంబ పెద్ద బ్యాంకు ఖాతాలో నెలకు ₹2,000 నేరుగా DBT ద్వారా జమ"
+    ],
+    "documents": [
+      "Karnataka BPL / APL / Antyodaya Ration Card",
+      "Identity & Karnataka Residence Proof",
+      "Bank Passbook (DBT seeded)",
+      "Active Mobile Number"
+    ],
+    "documents_te": [
+      "కర్ణాటక BPL / APL / అంత్యోదయ రేషన్ కార్డు",
+      "గుర్తింపు మరియు కర్ణాటక నివాస రుజువు",
+      "బ్యాంక్ పాస్‌బుక్ (DBT లింక్)",
+      "యాక్టివ్ మొబైల్ నంబర్"
+    ],
+    "official_url": "https://sevasindhugs.karnataka.gov.in/",
+    "source_url": "https://karnataka.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Income tax payees and GST-registered taxpayers are excluded.",
+    "name_hi": "कर्नाटक गृह लक्ष्मी योजना",
+    "category_tag_hi": "महिला सशक्तिकरण",
+    "description_hi": "BPL, अंत्योदय और APL राशन कार्ड परिवारों की महिला मुखियाओं को ₹2,000 मासिक वित्तीय सहायता प्रदान करने वाली कर्नाटक राज्य गारंटी।",
+    "benefits_hi": [
+      "DBT के माध्यम से सीधे महिला मुखिया के बैंक खाते में ₹2,000 प्रति माह क्रेडिट"
+    ],
+    "documents_hi": [
+      "कर्नाटक BPL / APL / अंत्योदय राशन कार्ड",
+      "पहचान और कर्नाटक निवास प्रमाण",
+      "बैंक पासबुक (DBT सीडेड)",
+      "सक्रिय मोबाइल नंबर"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Karnataka Yuva Nidhi Scheme",
+    "name_te": "కర్ణాటక యువ నిధి పథకం",
+    "category_tag": "Youth Employment Support",
+    "category_tag_te": "యువత నిరుద్యోగ భృతి",
+    "region": "Karnataka",
+    "description": "Karnataka unemployment allowance providing ₹3,000/month to unemployed graduates and ₹1,500/month to unemployed diploma holders for up to two years.",
+    "description_te": "కర్ణాటకలో ఉద్యోగం రాని గ్రాడ్యుయేట్లకు నెలకు ₹3,000 మరియు డిప్లొమా హోల్డర్లకు నెలకు ₹1,500 చొప్పున రెండేళ్ల వరకు నిరుద్యోగ భృతి అందించే పథకం.",
+    "eligibility_rules": {
+      "min_age": 18,
+      "max_age": 35,
+      "state": "Karnataka",
+      "occupation": [
+        "Unemployed"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a domicile of Karnataka (minimum 6 years schooling in Karnataka) who passed Degree/Diploma and remained unemployed for 180+ days.",
+        "Must not be pursuing higher education, employed, or self-employed."
+      ],
+      "manual_verification_notes_te": [
+        "కర్ణాటకలో కనీసం 6 ఏళ్లు చదివి డిగ్రీ/డిప్లొమా పూర్తి చేసి 180 రోజులుగా ఉద్యోగం లేకుండా ఉండాలి.",
+        "ఉన్నత విద్య చదువుతూ లేదా స్వయం ఉపాధి పొందుతూ ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक कर्नाटक का निवासी होना चाहिए जिसने डिग्री/डिप्लोमा पास किया हो और 180+ दिनों से बेरोजगार हो।",
+        "उच्च शिक्षा, नौकरी या स्वरोजगार में नहीं होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹3,000 per month for unemployed Degree holders",
+      "₹1,500 per month for unemployed Diploma holders",
+      "Paid up to 24 months or until the beneficiary secures employment"
+    ],
+    "benefits_te": [
+      "నిరుద్యోగ డిగ్రీ పట్టభద్రులకు నెలకు ₹3,000 ఆర్థిక సహాయం",
+      "నిరుద్యోగ డిప్లొమా హోల్డర్లకు నెలకు ₹1,500 ఆర్థిక సహాయం",
+      "24 నెలల వరకు లేదా ఉద్యోగం వచ్చేవరకు చెల్లింపు"
+    ],
+    "documents": [
+      "Degree / Diploma Provisional or Convocation Certificate",
+      "Karnataka Domicile / 6-Year Study Certificate",
+      "Bank Passbook (DBT seeded)",
+      "Self-Declaration of Unemployment Status"
+    ],
+    "documents_te": [
+      "డిగ్రీ / డిప్లొమా సర్టిఫికేట్",
+      "కర్ణాటక నివాస / 6 ఏళ్ల స్టడీ సర్టిఫికేట్",
+      "బ్యాంక్ పాస్‌బుక్",
+      "నిరుద్యోగ స్థితి స్వీయ ధృవీకరణ పత్రం"
+    ],
+    "official_url": "https://sevasindhugs.karnataka.gov.in/",
+    "source_url": "https://kaushalkar.karnataka.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Monthly self-declaration on Seva Sindhu is mandatory to continue receiving monthly payments.",
+    "name_hi": "कर्नाटक युवा निधि योजना",
+    "category_tag_hi": "युवा रोजगार सहायता",
+    "description_hi": "बेरोजगार स्नातकों को ₹3,000/माह और बेरोजगार डिप्लोमा धारकों को ₹1,500/माह दो साल तक प्रदान करने वाला कर्नाटक बेरोजगारी भत्ता।",
+    "benefits_hi": [
+      "बेरोजगार डिग्री धारकों के लिए ₹3,000 प्रति माह",
+      "बेरोजगार डिप्लोमा धारकों के लिए ₹1,500 प्रति माह",
+      "24 महीने तक या लाभार्थी को रोजगार मिलने तक भुगतान"
+    ],
+    "documents_hi": [
+      "डिग्री / डिप्लोमा अनंतिम या दीक्षांत प्रमाण पत्र",
+      "कर्नाटक निवास / 6-वर्षीय अध्ययन प्रमाण पत्र",
+      "बैंक पासबुक (DBT सीडेड)",
+      "बेरोजगारी की स्थिति की स्व-घोषणा"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Maharashtra Mukhyamantri Majhi Ladki Bahin Yojana",
+    "name_te": "మహారాష్ట్ర ముఖ్యమంత్రి మాఝీ లడ్కీ బహిన్ యోజన",
+    "category_tag": "Women Empowerment",
+    "category_tag_te": "మహిళా సాధికారత",
+    "region": "Maharashtra",
+    "description": "Maharashtra state women welfare scheme providing ₹1,500 per month via DBT to eligible married, widowed, divorced, abandoned, and destitute women aged 21–65.",
+    "description_te": "మహారాష్ట్రలో 21–65 ఏళ్ల వయసు గల అర్హులైన మహిళలకు నెలకు ₹1,500 ఆర్థిక సహాయం అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 21,
+      "max_age": 65,
+      "state": "Maharashtra",
+      "gender": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a permanent resident of Maharashtra with annual family income ≤ ₹2,50,000.",
+        "Family must not own a four-wheeler (excluding tractors) or have an income tax payee member."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు మహారాష్ట్ర శాశ్వత నివాసి అయి ఉండి కుటుంబ ఆదాయం ₹2,50,000 లోపు ఉండాలి.",
+        "కుటుంబంలో ఆదాయపు పన్ను చెల్లింపుదారు లేదా నాలుగు చక్రాల వాహనం ఉండకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक महाराष्ट्र की स्थायी निवासी होनी चाहिए जिसकी वार्षिक पारिवारिक आय ≤ ₹2,50,000 हो।",
+        "परिवार के पास चार पहिया वाहन (ट्रैक्टर को छोड़कर) नहीं होना चाहिए और न ही आयकरदाता होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹1,500 per month financial assistance transferred directly to the woman's bank account via DBT"
+    ],
+    "benefits_te": [
+      "మహిళా లబ్ధిదారు బ్యాంకు ఖాతాలో నెలకు ₹1,500 నేరుగా DBT ద్వారా జమ"
+    ],
+    "documents": [
+      "Maharashtra Domicile Certificate (or 15-year old Ration Card / Voter ID / Birth Certificate)",
+      "Family Annual Income Certificate (≤ ₹2,50,000) or Yellow/Orange Ration Card",
+      "Identity & Age Proof (21–65 years)",
+      "Bank Account Passbook (DBT seeded) & Passport Photo"
+    ],
+    "documents_te": [
+      "మహారాష్ట్ర నివాస ధృవీకరణ పత్రం (లేదా పాత రేషన్ కార్డు / ఓటర్ ఐడీ)",
+      "కుటుంబ ఆదాయ ధృవీకరణ పత్రం (≤ ₹2,50,000) లేదా పసుపు/ఆరెంజ్ రేషన్ కార్డు",
+      "గుర్తింపు మరియు వయసు రుజువు (21–65 ఏళ్లు)",
+      "బ్యాంక్ ఖాతా పాస్‌బుక్ & ఫోటో"
+    ],
+    "official_url": "https://ladakibahin.maharashtra.gov.in/",
+    "source_url": "https://womenchild.maharashtra.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Women already receiving ₹1,500+ per month from another state pension/assistance scheme are excluded.",
+    "name_hi": "महाराष्ट्र मुख्यमंत्री माझी लाडकी बहिण योजना",
+    "category_tag_hi": "महिला सशक्तिकरण",
+    "description_hi": "21–65 आयु वर्ग की पात्र विवाहित, विधवा, तलाकशुदा, परित्यक्त और निराश्रित महिलाओं को DBT के माध्यम से ₹1,500 प्रति माह प्रदान करने वाली महाराष्ट्र राज्य योजना।",
+    "benefits_hi": [
+      "DBT के माध्यम से सीधे महिला के बैंक खाते में ₹1,500 प्रति माह वित्तीय सहायता"
+    ],
+    "documents_hi": [
+      "महाराष्ट्र अधिवास प्रमाण पत्र (या 15 वर्ष पुराना राशन कार्ड / वोटर आईडी / जन्म प्रमाण पत्र)",
+      "पारिवारिक वार्षिक आय प्रमाण पत्र (≤ ₹2,50,000) या पीला/नारंगी राशन कार्ड",
+      "पहचान और आयु प्रमाण (21–65 वर्ष)",
+      "बैंक खाता पासबुक (DBT सीडेड) और पासपोर्ट फोटो"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Tamil Nadu Kalaignar Magalir Urimai Thittam",
+    "name_te": "తమిళనాడు కలైంజ్ఞర్ మగళిర్ ఉరిమై తిట్టం",
+    "category_tag": "Women Empowerment",
+    "category_tag_te": "మహిళా సాధికారత",
+    "region": "Tamil Nadu",
+    "description": "Tamil Nadu state basic income rights scheme providing ₹1,000 per month to eligible women heads of households to recognize unpaid domestic labour and strengthen financial independence.",
+    "description_te": "తమిళనాడులో కుటుంబ మహిళా పెద్దలకు నెలకు ₹1,000 ఆర్థిక హక్కు సహాయం అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 21,
+      "state": "Tamil Nadu",
+      "gender": [
+        "Female"
+      ],
+      "max_income": 250000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Only one woman head per Ration Card family in Tamil Nadu qualifies.",
+        "Annual family income must be below ₹2,50,000; landholding below 5 acres wetland / 10 acres dryland; annual domestic electricity usage below 3,600 units."
+      ],
+      "manual_verification_notes_te": [
+        "తమిళనాడు రేషన్ కార్డు ఉన్న ప్రతి కుటుంబంలో ఒక మహిళా పెద్దకు మాత్రమే వర్తిస్తుంది.",
+        "వార్షిక ఆదాయం ₹2.5 లక్షల లోపు మరియు గృహ విద్యుత్ వినియోగం ఏడాదికి 3,600 యూనిట్ల లోపు ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "तमिलनाडु में प्रति राशन कार्ड परिवार में केवल एक महिला मुखिया पात्र है।",
+        "वार्षिक पारिवारिक आय ₹2,50,000 से कम और वार्षिक घरेलू बिजली उपयोग 3,600 यूनिट से कम होना चाहिए।"
+      ]
+    },
+    "benefits": [
+      "₹1,000 per month credited directly via DBT on the 15th of every month"
+    ],
+    "benefits_te": [
+      "ప్రతి నెల 15వ తేదీన నేరుగా బ్యాంకు ఖాతాలో ₹1,000 DBT జమ"
+    ],
+    "documents": [
+      "Tamil Nadu Smart Family / Ration Card",
+      "Identity & Age Proof (21+ years)",
+      "Domestic Electricity Connection Number",
+      "Bank Passbook (DBT enabled)"
+    ],
+    "documents_te": [
+      "తమిళనాడు స్మార్ట్ ఫ్యామిలీ / రేషన్ కార్డు",
+      "గుర్తింపు మరియు వయసు రుజువు (21+ ఏళ్లు)",
+      "గృహ విద్యుత్ కనెక్షన్ నంబర్",
+      "బ్యాంక్ పాస్‌బుక్"
+    ],
+    "official_url": "https://kmut.tn.gov.in/",
+    "source_url": "https://www.tn.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Excludes households with income tax payers, elected representatives, and four-wheeler owners.",
+    "name_hi": "तमिलनाडु कलैगनार मगलिर उरीमई थिट्टम",
+    "category_tag_hi": "महिला सशक्तिकरण",
+    "description_hi": "अवैतनिक घरेलू श्रम को मान्यता देने और वित्तीय स्वतंत्रता को मजबूत करने के लिए परिवारों की पात्र महिला मुखियाओं को ₹1,000 प्रति माह प्रदान करने वाली तमिलनाडु राज्य बुनियादी आय योजना।",
+    "benefits_hi": [
+      "हर महीने की 15 तारीख को DBT के माध्यम से सीधे ₹1,000 प्रति माह जमा"
+    ],
+    "documents_hi": [
+      "तमिलनाडु स्मार्ट परिवार / राशन कार्ड",
+      "पहचान और आयु प्रमाण (21+ वर्ष)",
+      "घरेलू बिजली कनेक्शन संख्या",
+      "बैंक पासबुक (DBT सक्षम)"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Delhi Free Bus Travel (Pink Ticket) for Women",
+    "name_te": "ఢిల్లీ మహిళలకు ఉచిత బస్సు ప్రయాణ పథకం",
+    "category_tag": "Women Mobility",
+    "category_tag_te": "మహిళా రవాణా సౌకర్యం",
+    "region": "Delhi",
+    "description": "Delhi Government public transport initiative providing 100% free travel for women passengers on all DTC and Cluster AC and Non-AC buses across Delhi.",
+    "description_te": "ఢిల్లీలోని అన్ని DTC మరియు క్లస్టర్ AC/నాన్-AC బస్సుల్లో మహిళలకు 100% ఉచిత ప్రయాణ సౌకర్యం కల్పించే పథకం.",
+    "eligibility_rules": {
+      "state": "Delhi",
+      "gender": [
+        "Female"
+      ],
+      "manual_verification_notes": [
+        "Available to all female passengers travelling on DTC and Delhi Cluster buses regardless of income.",
+        "Collect a free Pink Single-Journey Pass from the bus conductor on boarding."
+      ],
+      "manual_verification_notes_te": [
+        "ఆదాయంతో సంబంధం లేకుండా DTC మరియు క్లస్టర్ బస్సుల్లో ప్రయాణించే మహిళలందరికీ వర్తిస్తుంది.",
+        "బస్సు కండక్టర్ నుండి ఉచిత పింక్ టికెట్ పొందవచ్చు."
+      ],
+      "manual_verification_notes_hi": [
+        "आय की परवाह किए बिना DTC और दिल्ली क्लस्टर बसों में यात्रा करने वाली सभी महिला यात्रियों के लिए उपलब्ध।",
+        "बोर्डिंग करते समय बस कंडक्टर से मुफ्त पिंक सिंगल-जर्नी पास प्राप्त करें।"
+      ]
+    },
+    "benefits": [
+      "100% free travel across all DTC and Cluster city buses (AC & Non-AC) in Delhi"
+    ],
+    "benefits_te": [
+      "ఢిల్లీలోని అన్ని DTC మరియు క్లస్టర్ సిటీ బస్సుల్లో పూర్తిగా ఉచిత ప్రయాణం"
+    ],
+    "documents": [
+      "No pre-application document needed for Pink Ticket on bus; carry standard Photo ID if requested for verification"
+    ],
+    "documents_te": [
+      "బస్సులో పింక్ టికెట్ కోసం ముందస్తు దరఖాస్తు అవసరం లేదు; అవసరమైనప్పుడు సాధారణ ఫోటో గుర్తింపు కార్డు చూపవచ్చు"
+    ],
+    "official_url": "https://dtc.delhi.gov.in/",
+    "source_url": "https://transport.delhi.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Valid on DTC and Cluster buses within Delhi NCR routes operated by DTC/DIMTS; Delhi Metro requires separate fare.",
+    "name_hi": "दिल्ली महिलाओं के लिए मुफ्त बस यात्रा (पिंक टिकट)",
+    "category_tag_hi": "महिला गतिशीलता",
+    "description_hi": "दिल्ली भर में सभी DTC और क्लस्टर AC और नॉन-AC बसों में महिला यात्रियों को 100% मुफ्त यात्रा प्रदान करने वाली दिल्ली सरकार की सार्वजनिक परिवहन पहल।",
+    "benefits_hi": [
+      "दिल्ली में सभी DTC और क्लस्टर सिटी बसों (AC और नॉन-AC) में 100% मुफ्त यात्रा"
+    ],
+    "documents_hi": [
+      "बस में पिंक टिकट के लिए किसी पूर्व आवेदन दस्तावेज की आवश्यकता नहीं; सत्यापन के लिए अनुरोध किए जाने पर सामान्य फोटो आईडी साथ रखें"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Uttar Pradesh Vridhavastha (Old Age) Pension Scheme",
+    "name_te": "ఉత్తరప్రదేశ్ వృద్ధాప్య పెన్షన్ పథకం",
+    "category_tag": "Senior Citizen Pension",
+    "category_tag_te": "వృద్ధుల పెన్షన్",
+    "region": "Uttar Pradesh",
+    "description": "Uttar Pradesh Social Welfare Department pension providing ₹1,000 per month to senior citizens aged 60 years and above from low-income families.",
+    "description_te": "ఉత్తరప్రదేశ్‌లో తక్కువ ఆదాయ కుటుంబాలకు చెందిన 60 ఏళ్లు పైబడిన వృద్ధులకు నెలకు ₹1,000 పెన్షన్ అందించే రాష్ట్ర ప్రభుత్వ పథకం.",
+    "eligibility_rules": {
+      "min_age": 60,
+      "state": "Uttar Pradesh",
+      "max_income_rural": 46080,
+      "max_income_urban": 56460,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Applicant must be a permanent resident of Uttar Pradesh aged 60+.",
+        "Annual household income limit is ₹46,080 (Rural) and ₹56,460 (Urban)."
+      ],
+      "manual_verification_notes_te": [
+        "దరఖాస్తుదారు ఉత్తరప్రదేశ్ శాశ్వత నివాసి అయి ఉండాలి.",
+        "వార్షిక ఆదాయ పరిమితి గ్రామీణ ₹46,080 మరియు పట్టణ ₹56,460 లోపు ఉండాలి."
+      ],
+      "manual_verification_notes_hi": [
+        "आवेदक उत्तर प्रदेश का स्थायी निवासी होना चाहिए जिसकी आयु 60+ वर्ष हो।",
+        "वार्षिक घरेलू आय सीमा ₹46,080 (ग्रामीण) और ₹56,460 (शहरी) है।"
+      ]
+    },
+    "benefits": [
+      "₹1,000 per month (₹3,000 quarterly) pension credited via PFMS DBT"
+    ],
+    "benefits_te": [
+      "నెలకు ₹1,000 (త్రైమాసికంగా ₹3,000) నేరుగా బ్యాంకు ఖాతాలో జమ"
+    ],
+    "documents": [
+      "Age Proof (Voter ID / Birth Certificate / Parivar Register)",
+      "Income Certificate (Rural ≤₹46,080 / Urban ≤₹56,460)",
+      "UP Residence Proof / Ration Card",
+      "Bank Passbook & Passport-size Photograph"
+    ],
+    "documents_te": [
+      "వయసు ధృవీకరణ పత్రం",
+      "ఆదాయ ధృవీకరణ పత్రం (గ్రామీణ ≤₹46,080 / పట్టణ ≤₹56,460)",
+      "యూపీ నివాస రుజువు / రేషన్ కార్డు",
+      "బ్యాంక్ పాస్‌బుక్ & పాస్‌పోర్ట్ సైజు ఫోటో"
+    ],
+    "official_url": "https://sspy-up.gov.in/",
+    "source_url": "https://sspy-up.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Beneficiaries receiving any other old-age or widow pension are excluded.",
+    "name_hi": "उत्तर प्रदेश वृद्धावस्था पेंशन योजना",
+    "category_tag_hi": "वरिष्ठ नागरिक पेंशन",
+    "description_hi": "कम आय वाले परिवारों के 60 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों को ₹1,000 प्रति माह प्रदान करने वाली उत्तर प्रदेश समाज कल्याण विभाग की पेंशन।",
+    "benefits_hi": [
+      "PFMS DBT के माध्यम से ₹1,000 प्रति माह (₹3,000 त्रैमासिक) पेंशन"
+    ],
+    "documents_hi": [
+      "आयु प्रमाण (वोटर आईडी / जन्म प्रमाण पत्र / परिवार रजिस्टर)",
+      "आय प्रमाण पत्र (ग्रामीण ≤₹46,080 / शहरी ≤₹56,460)",
+      "यूपी निवास प्रमाण / राशन कार्ड",
+      "बैंक पासबुक और पासपोर्ट आकार का फोटो"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Rajasthan Mukhyamantri Vridhajan Samman Pension Yojana",
+    "name_te": "రాజస్థాన్ ముఖ్యమంత్రి వృద్ధజన సమ్మాన్ పెన్షన్ యోజన",
+    "category_tag": "Senior Citizen Pension",
+    "category_tag_te": "వృద్ధుల పెన్షన్",
+    "region": "Rajasthan",
+    "description": "Rajasthan Social Justice & Empowerment Department pension providing monthly financial assistance to eligible senior citizens residing in Rajasthan.",
+    "description_te": "రాజస్థాన్ రాష్ట్రంలోని తక్కువ ఆదాయ వృద్ధులకు నెలవారీ ఆర్థిక భరోసా అందించే రాష్ట్ర ప్రభుత్వ పెన్షన్ పథకం.",
+    "eligibility_rules": {
+      "min_age": 55,
+      "state": "Rajasthan",
+      "max_income": 48000,
+      "excluded_occupations": [
+        "Government Employee"
+      ],
+      "manual_verification_notes": [
+        "Minimum qualifying age is 55 years for women and 58 years for men residing in Rajasthan.",
+        "Annual family income must not exceed ₹48,000 (relaxations for BPL/Antyodaya/Sahariya/Kathodi)."
+      ],
+      "manual_verification_notes_te": [
+        "రాజస్థాన్ నివాసితులైన మహిళలకు 55 ఏళ్లు, పురుషులకు 58 ఏళ్లు కనీస వయసు.",
+        "వార్షిక కుటుంబ ఆదాయం ₹48,000 మించకూడదు."
+      ],
+      "manual_verification_notes_hi": [
+        "राजस्थान में रहने वाली महिलाओं के लिए न्यूनतम योग्यता आयु 55 वर्ष और पुरुषों के लिए 58 वर्ष है।",
+        "वार्षिक पारिवारिक आय ₹48,000 से अधिक नहीं होनी चाहिए (BPL/अंत्योदय के लिए छूट)।"
+      ]
+    },
+    "benefits": [
+      "Monthly pension of ₹1,150+ (with annual automatic increment as per Rajasthan Minimum Guaranteed Income Act)",
+      "Credited directly via Jan Aadhaar linked bank account"
+    ],
+    "benefits_te": [
+      "నెలకు ₹1,150+ పెన్షన్ (వార్షిక పెంపుదల సదుపాయంతో)",
+      "జన్ ఆధార్ లింక్ బ్యాంక్ ఖాతాలోకి నేరుగా జమ"
+    ],
+    "documents": [
+      "Jan Aadhaar Card & Bhamashah / Ration Card",
+      "Age Proof (Voter ID / Birth Certificate)",
+      "Income Declaration / BPL Certificate",
+      "Bank Passbook & Passport Photograph"
+    ],
+    "documents_te": [
+      "జన్ ఆధార్ కార్డు & రేషన్ కార్డు",
+      "వయసు ధృవీకరణ పత్రం",
+      "ఆదాయ ధృవీకరణ / BPL పత్రం",
+      "బ్యాంక్ పాస్‌బుక్ & ఫోటో"
+    ],
+    "official_url": "https://ssp.rajasthan.gov.in/",
+    "source_url": "https://sje.rajasthan.gov.in/",
+    "last_verified": "2026-12-05",
+    "exceptions": "Minimum age is 55 for women and 58 for men; BPL/AAY households are exempt from separate income proof.",
+    "name_hi": "राजस्थान मुख्यमंत्री वृद्धजन सम्मान पेंशन योजना",
+    "category_tag_hi": "वरिष्ठ नागरिक पेंशन",
+    "description_hi": "राजस्थान में रहने वाले पात्र वरिष्ठ नागरिकों को मासिक वित्तीय सहायता प्रदान करने वाली राजस्थान सामाजिक न्याय एवं अधिकारिता विभाग की पेंशन योजना।",
+    "benefits_hi": [
+      "₹1,150+ प्रति माह की मासिक पेंशन (राजस्थान न्यूनतम गारंटीकृत आय अधिनियम के अनुसार वार्षिक स्वतः वृद्धि के साथ)",
+      "जन आधार लिंक्ड बैंक खाते के माध्यम से सीधे क्रेडिट"
+    ],
+    "documents_hi": [
+      "जन आधार कार्ड और भामाशाह / राशन कार्ड",
+      "आयु प्रमाण (वोटर आईडी / जन्म प्रमाण पत्र)",
+      "आय घोषणा / BPL प्रमाण पत्र",
+      "बैंक पासबुक और पासपोर्ट फोटो"
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eligibility Results — CivicConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo" aria-hidden="true">CC</div>
+        <div>
+          <div class="brand-title">CivicConnect</div>
+          <div class="brand-subtitle" data-i18n="brandSubtitle">Hyper-Local Civic &amp; Welfare Navigator</div>
+        </div>
+      </a>
+      <div class="nav-controls">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a class="nav-link" href="index.html" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="profile.html" data-i18n="navCheck">Check Eligibility</a>
+          <a class="nav-link active" href="results.html" data-i18n="navResults">Results</a>
+          <a class="nav-link" href="about.html" data-i18n="navAbout">About</a>
+          <a class="nav-link" id="nav-auth-link" href="auth.html" data-i18n="navAuth">Sign In / Register</a>
+          <div id="nav-user-menu" class="nav-user-menu" style="display: none;">
+            <span id="nav-user-name" class="nav-user-pill"></span>
+            <button type="button" id="nav-logout-btn" class="nav-link nav-logout-btn" data-i18n="navLogout">Sign Out</button>
+          </div>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 data-i18n="resultsHeading">Eligibility Screening Results</h2>
+          <p class="section-subtitle" data-i18n="resultsSubheading">
+            Evaluated using transparent rule-based conditions against verified scheme criteria.
+          </p>
+        </div>
+        <a href="profile.html" class="btn btn-secondary btn-sm" data-i18n="editProfileBtn">Edit Citizen Profile</a>
+      </div>
+
+      <div id="no-profile-state" class="empty-state" style="display: none;">
+        <h3 style="color: var(--primary); margin-bottom: 8px;" data-i18n="noProfileTitle">No citizen profile submitted yet</h3>
+        <p style="color: var(--text-muted); margin-bottom: 18px;" data-i18n="noProfileDesc">
+          Complete the citizen profile form to check scheme eligibility.
+        </p>
+        <a href="profile.html" class="btn btn-primary" data-i18n="heroStartBtn">Start Eligibility Check</a>
+      </div>
+
+      <div id="results-content" style="display: none;">
+        <section class="share-results-panel" aria-labelledby="share-results-heading">
+          <h3 id="share-results-heading">Acknowledgement Letter &amp; WhatsApp Redirect</h3>
+          <p>Send your indicative eligibility summary with official portal links to WhatsApp or download a PDF acknowledgement letter.</p>
+          <div class="share-results-actions">
+            <label class="sr-only" for="results-recipient">WhatsApp mobile number</label>
+            <input id="results-recipient" type="tel" inputmode="numeric" autocomplete="tel" maxlength="16" placeholder="WhatsApp 10-digit no. (optional)" />
+            <button type="button" id="send-whatsapp-btn" class="share-btn share-btn-whatsapp">Send to WhatsApp</button>
+            <button type="button" id="share-pdf-btn" class="share-btn share-btn-share">Share PDF</button>
+            <button type="button" id="download-pdf-btn" class="share-btn share-btn-download">Download PDF</button>
+          </div>
+          <div class="share-results-secondary">
+            <button type="button" id="acknowledgement-letter-btn" class="share-btn share-btn-letter">Acknowledgement Letter</button>
+          </div>
+          <p id="results-notification-status" class="share-results-status" role="status" aria-live="polite"></p>
+        </section>
+
+        <div class="profile-summary-bar">
+          <div id="profile-chips" class="profile-chips"></div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card match">
+            <div class="stat-value" id="count-match">0</div>
+            <div class="stat-label" data-i18n="statPotential">Potential Matches</div>
+          </div>
+          <div class="stat-card missing">
+            <div class="stat-value" id="count-missing">0</div>
+            <div class="stat-label" data-i18n="statMissing">Needs Information</div>
+          </div>
+          <div class="stat-card fail">
+            <div class="stat-value" id="count-fail">0</div>
+            <div class="stat-label" data-i18n="statNotMatching">Criteria Not Met</div>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist">
+          <button type="button" class="filter-tab active" data-filter="all" data-i18n="tabAll">All Schemes</button>
+          <button type="button" class="filter-tab" data-filter="potential_match" data-i18n="tabMatch">Potential Matches</button>
+          <button type="button" class="filter-tab" data-filter="needs_information" data-i18n="tabMissing">Needs Information</button>
+          <button type="button" class="filter-tab" data-filter="not_matching" data-i18n="tabFail">Not Matching</button>
+        </div>
+
+        <div class="catalogue-controls">
+          <input type="text" id="results-search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search schemes by name, benefit, or document..." />
+          <select id="results-region-filter" aria-label="Filter by region">
+            <option value="all" data-i18n="allRegionsOption">All Regions</option>
+          </select>
+          <select id="results-category-filter" aria-label="Filter by category">
+            <option value="all" data-i18n="allCategoriesOption">All Categories</option>
+          </select>
+        </div>
+
+        <div id="results-list"></div>
+
+        <div class="notice-banner notice-warning" data-i18n="disclaimerText">
+          Important: CivicConnect provides indicative screening only and never issues official approval. Always verify final eligibility with the concerned government department.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">CivicConnect MVP • Transparent Civic &amp; Welfare Navigator</span>
+      <span data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/results.js"></script>
+</body>
+</html>

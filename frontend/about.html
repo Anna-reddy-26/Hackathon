@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — CivicConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-logo" aria-hidden="true">CC</div>
+        <div>
+          <div class="brand-title">CivicConnect</div>
+          <div class="brand-subtitle" data-i18n="brandSubtitle">Hyper-Local Civic &amp; Welfare Navigator</div>
+        </div>
+      </a>
+      <div class="nav-controls">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a class="nav-link" href="index.html" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="profile.html" data-i18n="navCheck">Check Eligibility</a>
+          <a class="nav-link" href="results.html" data-i18n="navResults">Results</a>
+          <a class="nav-link active" href="about.html" data-i18n="navAbout">About</a>
+          <a class="nav-link" id="nav-auth-link" href="auth.html" data-i18n="navAuth">Sign In / Register</a>
+          <div id="nav-user-menu" class="nav-user-menu" style="display: none;">
+            <span id="nav-user-name" class="nav-user-pill"></span>
+            <button type="button" id="nav-logout-btn" class="nav-link nav-logout-btn" data-i18n="navLogout">Sign Out</button>
+          </div>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="te">తెలుగు</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero about-hero">
+        <div>
+          <span class="hero-badge" data-i18n="aboutBadge">Transparent Civic Public Utility</span>
+          <h1 data-i18n="aboutTitle">About CivicConnect</h1>
+          <p data-i18n="aboutLead">
+            CivicConnect helps citizens across India discover central and state welfare schemes they may qualify for, understand every eligibility rule in plain language, and prepare required application documents before visiting government portals or service centres.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="profile.html" data-i18n="heroStartBtn">Start Eligibility Check</a>
+            <a class="btn btn-ghost" href="index.html#schemes-catalogue" data-i18n="heroBrowseBtn">Browse Verified Schemes</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3 data-i18n="aboutStatsTitle">Platform Highlights</h3>
+          <ul class="hero-list">
+            <li><span>✓</span><span data-i18n="aboutStat1">49 verified Central &amp; State welfare schemes</span></li>
+            <li><span>✓</span><span data-i18n="aboutStat2">Trilingual interface: English, తెలుగు &amp; हिन्दी</span></li>
+            <li><span>✓</span><span data-i18n="aboutStat3">Per-scheme document checklists &amp; official portal links</span></li>
+            <li><span>✓</span><span data-i18n="aboutStat4">Privacy-first: no Aadhaar, PAN, or bank numbers collected</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="mission-heading" style="margin-bottom: 28px;">
+        <div class="section-header">
+          <div>
+            <h2 id="mission-heading" data-i18n="aboutMissionHeading">Why We Built CivicConnect</h2>
+            <p class="section-subtitle" data-i18n="aboutMissionSub">
+              Bridging the awareness gap between citizens and verified government welfare entitlements.
+            </p>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-number">1</div>
+            <h3 data-i18n="aboutCard1Title">Explainable Rules, Not Black-Box Guesses</h3>
+            <p data-i18n="aboutCard1Desc">
+              Every eligibility check uses deterministic Python rules so you see exactly which age, income, state, occupation, or category criteria passed, failed, or need more information.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">2</div>
+            <h3 data-i18n="aboutCard2Title">Document Readiness Up Front</h3>
+            <p data-i18n="aboutCard2Desc">
+              Each matched scheme displays an actionable checklist of required documents (ration card, income/caste certificate, bank passbook, land record) to avoid wasted trips.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-number">3</div>
+            <h3 data-i18n="aboutCard3Title">Privacy &amp; Official Portal Directness</h3>
+            <p data-i18n="aboutCard3Desc">
+              CivicConnect never collects Aadhaar or sensitive financial IDs and always routes citizens directly to official .gov.in / .nic.in portals for final verification and application.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="coverage-heading">
+        <h3 id="coverage-heading" style="margin-bottom: 12px;" data-i18n="aboutCoverageTitle">What Categories &amp; Citizens Are Covered?</h3>
+        <div class="grid-2">
+          <div>
+            <ul class="detail-list">
+              <li data-i18n="aboutCov1">Senior citizens, widows, and persons with disabilities (IGNOAPS, Aasara/Cheyutha, IGNWPS, IGNDPS, NTR Bharosa)</li>
+              <li data-i18n="aboutCov2">Farmers &amp; rural workers (PM-KISAN, PMFBY, KCC, PM-KMY, Rythu Bharosa, MGNREGS)</li>
+              <li data-i18n="aboutCov3">Students &amp; youth (NMMSS, PM-USP, SC/ST/OBC Post-Matric, AICTE Pragati, Telangana ePASS, PMKVY, Yuva Nidhi)</li>
+            </ul>
+          </div>
+          <div>
+            <ul class="detail-list">
+              <li data-i18n="aboutCov4">Women &amp; girl child welfare (Mahalakshmi, PMUY 2.0, PMMVY, JSY, Sukanya Samriddhi, Gruha Lakshmi, Majhi Ladki Bahin)</li>
+              <li data-i18n="aboutCov5">Artisans, street vendors &amp; self-employed (PM Vishwakarma, PM SVANidhi, PM Mudra, PM-SYM, Rajiv Yuva Vikasam)</li>
+              <li data-i18n="aboutCov6">Housing, healthcare &amp; insurance (AB PM-JAY, Rajiv Aarogyasri, PMAY-G, PMAY-U 2.0, Indiramma Indlu, Gruha Jyothi, PM Surya Ghar)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="notice-banner notice-warning" data-i18n="disclaimerText">
+        Important: CivicConnect provides indicative screening only and never issues official approval. Always verify final eligibility with the concerned government department.
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">CivicConnect MVP • Transparent Civic &amp; Welfare Navigator</span>
+      <span data-i18n="footerRight">No Aadhaar or sensitive IDs stored</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
